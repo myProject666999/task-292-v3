@@ -1,0 +1,78 @@
+{
+  "claim": "E7-peer-crash-fast-clear-exit",
+  "victim_rank": 2,
+  "victim_pid": 90435,
+  "rank_pids": {
+    "0": 90420,
+    "1": 90427,
+    "2": 90435,
+    "3": 90450
+  },
+  "max_detect_sec": 30.0,
+  "survivors": {
+    "rank0": {
+      "pid": 90420,
+      "exit_latency_sec": 0.61,
+      "within_30s": true,
+      "clear_error_markers": [
+        "FATAL",
+        "a peer rank failed",
+        "RuntimeError",
+        "gloo"
+      ],
+      "log_tail": "/home/admin1/tasks/task-292-v3/.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)\n  cpu = _conversion_method_template(device=torch.device(\"cpu\"))\n[Gloo] Rank 0 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3\n\n[trainlib] FATAL: a peer rank failed during distributed communication (suspected dead rank=None, heartbeat age=Nones; threshold 8s). Rank 0 (pid 90420) aborts with exit code 3 instead of hanging.\n[trainlib] underlying error: collective failure: RuntimeError: [/pytorch/third_party/gloo/gloo/transport/tcp/pair.cc:547] Connection closed by peer [fe80::216:3eff:fe6f:d845]:44698\n\n"
+    },
+    "rank1": {
+      "pid": 90427,
+      "exit_latency_sec": 0.81,
+      "within_30s": true,
+      "clear_error_markers": [
+        "FATAL",
+        "a peer rank failed",
+        "RuntimeError",
+        "gloo",
+        "Connection reset by peer"
+      ],
+      "log_tail": "/home/admin1/tasks/task-292-v3/.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)\n  cpu = _conversion_method_template(device=torch.device(\"cpu\"))\n[Gloo] Rank 1 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3\n\n[trainlib] FATAL: a peer rank failed during distributed communication (suspected dead rank=None, heartbeat age=Nones; threshold 8s). Rank 1 (pid 90427) aborts with exit code 3 instead of hanging.\n[trainlib] underlying error: collective failure: RuntimeError: [/pytorch/third_party/gloo/gloo/transport/tcp/pair.cc:538] Read error [fe80::216:3eff:fe6f:d845]:12702: Connection reset by peer\n\n"
+    },
+    "rank3": {
+      "pid": 90450,
+      "exit_latency_sec": 0.61,
+      "within_30s": true,
+      "clear_error_markers": [
+        "FATAL",
+        "a peer rank failed",
+        "RuntimeError",
+        "gloo",
+        "Connection reset by peer"
+      ],
+      "log_tail": "/home/admin1/tasks/task-292-v3/.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)\n  cpu = _conversion_method_template(device=torch.device(\"cpu\"))\n[Gloo] Rank 3 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3\n\n[trainlib] FATAL: a peer rank failed during distributed communication (suspected dead rank=None, heartbeat age=Nones; threshold 8s). Rank 3 (pid 90450) aborts with exit code 3 instead of hanging.\n[trainlib] underlying error: collective failure: RuntimeError: [/pytorch/third_party/gloo/gloo/transport/tcp/pair.cc:538] Read error [fe80::216:3eff:fe6f:d845]:12702: Connection reset by peer\n\n"
+    }
+  },
+  "failure_marker": {
+    "run_id": "launch-d84f990f0bf5-1796752598",
+    "dead_rank": null,
+    "detected_by_rank": 0,
+    "detected_by_pid": 90420,
+    "age_sec": null,
+    "wall_time": 1796752626.5466862,
+    "reason": "collective failure: RuntimeError: [/pytorch/third_party/gloo/gloo/transport/tcp/pair.cc:547] Connection closed by peer [fe80::216:3eff:fe6f:d845]:44698"
+  },
+  "failure_marker_present": true,
+  "root_returncode": 3,
+  "root_exited_nonzero": true,
+  "root_worker_codes": [
+    3,
+    3,
+    -9,
+    3
+  ],
+  "victim_worker_code": -9,
+  "watchdog_unit_probe": {
+    "pass": true,
+    "returncode": 3,
+    "stderr_tail": "/home/admin1/tasks/task-292-v3/.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)\n  cpu = _conversion_method_template(device=torch.device(\"cpu\"))\n\n[trainlib] FATAL: rank 1 heartbeat is stale for 30.0s (threshold 3s, run probe-90201); that process was killed or is hung. Rank 0 (pid 90201) is aborting with exit code 3 instead of waiting forever.\n\n"
+  },
+  "pass": true,
+  "note": "Two detectors cooperate: a per-second file heartbeat with an 8s stale threshold + watchdog os._exit(3), and a collective-error fail-fast wrapper that prints a clear FATAL and exits 3 when gloo reports a reset peer. Whichever fires first terminates the survivors; the measured latency includes host contention."
+}

@@ -1,0 +1,6 @@
+# trainlib runtime dependency.
+# The verification environment is Python 3.14 on linux x86_64; the CPU wheel
+# with a matching cp314 tag is fetched by scripts/fetch_torch_wheel.sh and
+# installed by setup_env.sh.  For other Python versions the standard CPU
+# index works:  pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch==2.9.1

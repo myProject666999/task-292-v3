@@ -1,0 +1,24 @@
+{
+  "claim": "E5-accumulation-peak-memory",
+  "method": "ru_maxrss high-water mark; identical micro shape m=32; base A=1 vs accum A=8",
+  "base": {
+    "label": "mem_base_m32_a1",
+    "returncode": 0,
+    "peak_rss_kb": 327184,
+    "peak_rss_mb": 319.5,
+    "rss_kb_max_sampled": 327788,
+    "step_time_median": 0.566761
+  },
+  "accum": {
+    "label": "mem_acc_m32_a8",
+    "returncode": 0,
+    "peak_rss_kb": 327496,
+    "peak_rss_mb": 319.8,
+    "rss_kb_max_sampled": 327944,
+    "step_time_median": 1.586786
+  },
+  "peak_rss_ratio": 1.001,
+  "sampled_rss_ratio": 1.0005,
+  "gate_ratio_max": 1.2,
+  "pass": true
+}

@@ -1,0 +1,38 @@
+{
+  "claim": "E6-checkpoint-retention-and-latency",
+  "steps_on_disk": [
+    20,
+    25,
+    30
+  ],
+  "expected": [
+    20,
+    25,
+    30
+  ],
+  "retention_exactly_last_3": true,
+  "temp_files_left": 0,
+  "no_temp_leftover": true,
+  "step_time_median_sec": 0.909879,
+  "ckpt_times_sec": [
+    0.189883,
+    0.17339,
+    0.111141,
+    0.261319,
+    0.134073,
+    0.186145
+  ],
+  "ckpt_time_median_sec": 0.1797675,
+  "ckpt_to_step_median_ratio": 0.19757297398884907,
+  "per_checkpoint_ratio_vs_step_median": [
+    0.20869038630411296,
+    0.19056380024157057,
+    0.12214920885084721,
+    0.2872019246515196,
+    0.14735256006567907,
+    0.20458214773612757
+  ],
+  "gate_ratio_max": 2.0,
+  "timing_pass": true,
+  "pass": true
+}

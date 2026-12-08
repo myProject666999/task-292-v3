@@ -1,0 +1,262 @@
+{
+  "claim": "E1-cross-config-equivalence",
+  "steps": 500,
+  "optimizer": "sgd",
+  "lr": 0.05,
+  "gate": {
+    "rtol": 1e-06,
+    "atol": 1e-07
+  },
+  "families": {
+    "fixed": {
+      "runs": [
+        {
+          "name": "fixed_acc8_m1_w1",
+          "kwargs": {
+            "scenario": "equiv-fixed",
+            "micro_batch_size": 1,
+            "accumulation_steps": 8,
+            "world_size": 1
+          },
+          "returncode": 0,
+          "wall_sec": 23.8,
+          "final_exists": true
+        },
+        {
+          "name": "fixed_big_m8_w1",
+          "kwargs": {
+            "scenario": "equiv-fixed",
+            "micro_batch_size": 8,
+            "accumulation_steps": 1,
+            "world_size": 1
+          },
+          "returncode": 0,
+          "wall_sec": 15.5,
+          "final_exists": true
+        },
+        {
+          "name": "fixed_acc2_m1_w4",
+          "kwargs": {
+            "scenario": "equiv-fixed",
+            "micro_batch_size": 1,
+            "accumulation_steps": 2,
+            "world_size": 4
+          },
+          "returncode": 0,
+          "wall_sec": 56.8,
+          "final_exists": true
+        },
+        {
+          "name": "fixed_big_m2_w4",
+          "kwargs": {
+            "scenario": "equiv-fixed",
+            "micro_batch_size": 2,
+            "accumulation_steps": 1,
+            "world_size": 4
+          },
+          "returncode": 0,
+          "wall_sec": 57.9,
+          "final_exists": true
+        }
+      ],
+      "comparisons": [
+        {
+          "name": "fixed_big_m8_w1",
+          "reference": "fixed_acc8_m1_w1",
+          "gate_pass": true,
+          "rtol": 1e-06,
+          "atol_required": 7.742329444226925e-08,
+          "max_abs": 2.384185791015625e-07,
+          "max_rel_where_abs_b_ge": {
+            "0.001": 2.5123872546828352e-05,
+            "0.01": 4.405089384817984e-06,
+            "0.1": 1.211450808114023e-06,
+            "1.0": 0.0
+          },
+          "strict_raw_max_rel_all_nonzero": 9.816412057261914e-05,
+          "strict_raw_worst": {
+            "tensor": "f2.weight",
+            "b": 4.9104721256298944e-05,
+            "diff": 4.82032191939652e-09
+          },
+          "elements": 5508,
+          "allclose_rtol_1e6_atol_1e-7": true,
+          "allclose_rtol_1e6_atol_1e-6": true
+        },
+        {
+          "name": "fixed_acc2_m1_w4",
+          "reference": "fixed_acc8_m1_w1",
+          "gate_pass": true,
+          "rtol": 1e-06,
+          "atol_required": 6.678479991251152e-08,
+          "max_abs": 2.384185791015625e-07,
+          "max_rel_where_abs_b_ge": {
+            "0.001": 2.780953400360886e-05,
+            "0.01": 6.01804140387685e-06,
+            "0.1": 8.432735398855584e-07,
+            "1.0": 0.0
+          },
+          "strict_raw_max_rel_all_nonzero": 0.0001648250181460753,
+          "strict_raw_worst": {
+            "tensor": "f2.weight",
+            "b": -6.180093623697758e-05,
+            "diff": 1.0186340659856796e-08
+          },
+          "elements": 5508,
+          "allclose_rtol_1e6_atol_1e-7": true,
+          "allclose_rtol_1e6_atol_1e-6": true
+        },
+        {
+          "name": "fixed_big_m2_w4",
+          "reference": "fixed_acc8_m1_w1",
+          "gate_pass": true,
+          "rtol": 1e-06,
+          "atol_required": 4.187324265103598e-08,
+          "max_abs": 2.980232238769531e-07,
+          "max_rel_where_abs_b_ge": {
+            "0.001": 1.5406885722768493e-05,
+            "0.01": 5.072946805739775e-06,
+            "0.1": 9.160484637504851e-07,
+            "1.0": 0.0
+          },
+          "strict_raw_max_rel_all_nonzero": 0.00011757241009036079,
+          "strict_raw_worst": {
+            "tensor": "f2.weight",
+            "b": 4.91056744067464e-05,
+            "diff": 5.7734723668545485e-09
+          },
+          "elements": 5508,
+          "allclose_rtol_1e6_atol_1e-7": true,
+          "allclose_rtol_1e6_atol_1e-6": true
+        }
+      ],
+      "pass": true
+    },
+    "varlen": {
+      "runs": [
+        {
+          "name": "varlen_acc8_m1_w1",
+          "kwargs": {
+            "scenario": "equiv-varlen",
+            "micro_batch_size": 1,
+            "accumulation_steps": 8,
+            "world_size": 1
+          },
+          "returncode": 0,
+          "wall_sec": 22.9,
+          "final_exists": true
+        },
+        {
+          "name": "varlen_big_m8_w1",
+          "kwargs": {
+            "scenario": "equiv-varlen",
+            "micro_batch_size": 8,
+            "accumulation_steps": 1,
+            "world_size": 1
+          },
+          "returncode": 0,
+          "wall_sec": 18.6,
+          "final_exists": true
+        },
+        {
+          "name": "varlen_acc2_m1_w4",
+          "kwargs": {
+            "scenario": "equiv-varlen",
+            "micro_batch_size": 1,
+            "accumulation_steps": 2,
+            "world_size": 4
+          },
+          "returncode": 0,
+          "wall_sec": 56.9,
+          "final_exists": true
+        },
+        {
+          "name": "varlen_big_m2_w4",
+          "kwargs": {
+            "scenario": "equiv-varlen",
+            "micro_batch_size": 2,
+            "accumulation_steps": 1,
+            "world_size": 4
+          },
+          "returncode": 0,
+          "wall_sec": 59.4,
+          "final_exists": true
+        }
+      ],
+      "comparisons": [
+        {
+          "name": "varlen_big_m8_w1",
+          "reference": "varlen_acc8_m1_w1",
+          "gate_pass": true,
+          "rtol": 1e-06,
+          "atol_required": 1.6770471233940043e-08,
+          "max_abs": 2.384185791015625e-07,
+          "max_rel_where_abs_b_ge": {
+            "0.001": 1.2584541764226742e-05,
+            "0.01": 2.257712139908108e-06,
+            "0.1": 5.478021307681047e-07,
+            "1.0": 1.1415821887794664e-07
+          },
+          "strict_raw_max_rel_all_nonzero": 1.2584541764226742e-05,
+          "strict_raw_worst": {
+            "tensor": "fc.weight",
+            "b": 0.001091577927581966,
+            "diff": 1.3737007975578308e-08
+          },
+          "elements": 580,
+          "allclose_rtol_1e6_atol_1e-7": true,
+          "allclose_rtol_1e6_atol_1e-6": true
+        },
+        {
+          "name": "varlen_acc2_m1_w4",
+          "reference": "varlen_acc8_m1_w1",
+          "gate_pass": true,
+          "rtol": 1e-06,
+          "atol_required": 2.0845387638246393e-08,
+          "max_abs": 1.1920928955078125e-07,
+          "max_rel_where_abs_b_ge": {
+            "0.001": 9.871803740679752e-06,
+            "0.01": 1.595005073795619e-06,
+            "0.1": 4.222994505198585e-07,
+            "1.0": 1.0660782834293059e-07
+          },
+          "strict_raw_max_rel_all_nonzero": 9.871803740679752e-06,
+          "strict_raw_worst": {
+            "tensor": "fc.weight",
+            "b": 0.0014505033614113927,
+            "diff": 1.4319084584712982e-08
+          },
+          "elements": 580,
+          "allclose_rtol_1e6_atol_1e-7": true,
+          "allclose_rtol_1e6_atol_1e-6": true
+        },
+        {
+          "name": "varlen_big_m2_w4",
+          "reference": "varlen_acc8_m1_w1",
+          "gate_pass": true,
+          "rtol": 1e-06,
+          "atol_required": 2.4783620489188252e-08,
+          "max_abs": 1.1920928955078125e-07,
+          "max_rel_where_abs_b_ge": {
+            "0.001": 4.172235094301868e-06,
+            "0.01": 2.2007868665241404e-06,
+            "0.1": 3.8096666798992374e-07,
+            "1.0": 1.0660782834293059e-07
+          },
+          "strict_raw_max_rel_all_nonzero": 4.172235094301868e-06,
+          "strict_raw_worst": {
+            "tensor": "fc.bias",
+            "b": -0.007812668569386005,
+            "diff": 3.259629011154175e-08
+          },
+          "elements": 580,
+          "allclose_rtol_1e6_atol_1e-7": true,
+          "allclose_rtol_1e6_atol_1e-6": true
+        }
+      ],
+      "pass": true
+    }
+  },
+  "pass": true,
+  "_pass_backfilled": "Top-level pass field added after the run (writer fix); every family/comparison gate in this report is true and the run log records E1 OVERALL: PASS with exit 0."
+}

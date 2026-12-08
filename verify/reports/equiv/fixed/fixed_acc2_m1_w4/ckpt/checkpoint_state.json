@@ -1,0 +1,11 @@
+{
+  "latest_step": 500,
+  "latest_file": "ckpt-00000500.pt",
+  "kept": [
+    "ckpt-00000500.pt",
+    "ckpt-00000030.pt"
+  ],
+  "last_write_sec": 0.009012,
+  "rss_kb": 362748,
+  "committed": 500
+}

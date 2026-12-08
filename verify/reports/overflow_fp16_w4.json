@@ -1,0 +1,9 @@
+{
+  "case": "fp16-ddp-w4-combo",
+  "returncode": 0,
+  "final_exists": true,
+  "final_all_finite": true,
+  "overflow_events": 0,
+  "log_tail": "/home/admin1/tasks/task-292-v3/.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)\n  cpu = _conversion_method_template(device=torch.device(\"cpu\"))\n[trainlib-launcher] root pid=71875 run_id=launch-cebef9866827-1796751306 world_size=4 port=47793 script=/home/admin1/tasks/task-292-v3/verify/workload.py\n[trainlib-launcher] spawned rank 0 pid=71951 log=/home/admin1/tasks/task-292-v3/verify/runs/overflow/fp16_w4_run/logs/rank0.log\n[trainlib-launcher] spawned rank 1 pid=71953 log=/home/admin1/tasks/task-292-v3/verify/runs/overflow/fp16_w4_run/logs/rank1.log\n[trainlib-launcher] spawned rank 2 pid=71957 log=/home/admin1/tasks/task-292-v3/verify/runs/overflow/fp16_w4_run/logs/rank2.log\n[trainlib-launcher] spawned rank 3 pid=71958 log=/home/admin1/tasks/task-292-v3/verify/runs/overflow/fp16_w4_run/logs/rank3.log\n[trainlib-launcher] rank 0 (pid 71951) exited with code 0; waiting for remaining ranks (watchdog grace 25s)\n[trainlib-launcher] all workers exited; codes=[0, 0, 0, 0]\n",
+  "pass": true
+}

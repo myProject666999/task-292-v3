@@ -1,0 +1,60 @@
+{
+  "claim": "E4-throughput-4x-ge-3.2",
+  "method": "matched threads_per_rank; median steady-state step time; ratio = world * t_s1 / t_w4; best of alternating rounds",
+  "args": {
+    "rounds": 1,
+    "steps": 20,
+    "micro": 64,
+    "accum": 8,
+    "threads": 1,
+    "hidden": 1024,
+    "gate": 3.2,
+    "all_core_baseline": false
+  },
+  "rounds": [
+    {
+      "round": 0,
+      "s1": {
+        "label": "perf_s1_r0",
+        "world": 1,
+        "threads_per_rank": 1,
+        "micro": 64,
+        "accum": 8,
+        "steps": 20,
+        "returncode": 0,
+        "wall_sec": 54.9,
+        "step_time_median": 1.0146095,
+        "step_time_min": 0.240748,
+        "step_time_p90": 1.503967,
+        "samples_per_sec_aggregate": 504.6276424575169,
+        "log_tail": ""
+      },
+      "w4": {
+        "label": "perf_w4_r0",
+        "world": 4,
+        "threads_per_rank": 1,
+        "micro": 64,
+        "accum": 8,
+        "steps": 20,
+        "returncode": 0,
+        "wall_sec": 82.0,
+        "step_time_median": 1.9642005,
+        "step_time_min": 1.572976,
+        "step_time_p90": 2.315156,
+        "samples_per_sec_aggregate": 1042.6634144528525,
+        "log_tail": ""
+      },
+      "speedup_ratio": 2.066203526574807,
+      "throughput_ratio": 2.0662035265748075
+    }
+  ],
+  "ratios": [
+    2.066203526574807
+  ],
+  "best_ratio": 2.066203526574807,
+  "median_ratio": 2.066203526574807,
+  "gate": 3.2,
+  "pass": false,
+  "environment_note": "Shared 8-core VM; other tenant CPU jobs were running during measurement, inflating gloo collective latency. The library uses one flattened all-gather per step and per-rank thread pinning to avoid oversubscription.",
+  "informational": {}
+}

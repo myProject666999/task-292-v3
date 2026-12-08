@@ -1,0 +1,1008 @@
+{"event": "start", "global_batch": 8, "precision": "fp32", "rank": 0, "seed": 1234, "threads": 1, "wall": 1796749320.8168647, "world": 4}
+{"attempt": 1, "committed": 0, "event": "step_start", "global_start": 0, "iter": 0, "wall": 1796749320.8213966}
+{"event": "step_end", "grad_norm": 0.5338795185089111, "iter": 0, "loss": 1.4102354049682617, "rank": 0, "rss_kb": 367468, "scale": 1.0, "step": 1, "step_time_sec": 0.06149, "wall": 1796749320.8860693}
+{"attempt": 2, "committed": 1, "event": "step_start", "global_start": 8, "iter": 1, "wall": 1796749320.8940754}
+{"event": "step_end", "grad_norm": 0.5419629216194153, "iter": 1, "loss": 1.3390476703643799, "rank": 0, "rss_kb": 367552, "scale": 1.0, "step": 2, "step_time_sec": 0.042698, "wall": 1796749320.942144}
+{"attempt": 3, "committed": 2, "event": "step_start", "global_start": 16, "iter": 2, "wall": 1796749320.9451835}
+{"event": "step_end", "grad_norm": 0.8114122152328491, "iter": 2, "loss": 1.4870128631591797, "rank": 0, "rss_kb": 367552, "scale": 1.0, "step": 3, "step_time_sec": 0.039737, "wall": 1796749320.9951844}
+{"attempt": 4, "committed": 3, "event": "step_start", "global_start": 24, "iter": 3, "wall": 1796749320.998562}
+{"event": "step_end", "grad_norm": 0.6710066795349121, "iter": 3, "loss": 1.527660608291626, "rank": 0, "rss_kb": 367552, "scale": 1.0, "step": 4, "step_time_sec": 0.056144, "wall": 1796749321.0584073}
+{"attempt": 5, "committed": 4, "event": "step_start", "global_start": 32, "iter": 4, "wall": 1796749321.066735}
+{"event": "step_end", "grad_norm": 0.6039236783981323, "iter": 4, "loss": 1.3344478607177734, "rank": 0, "rss_kb": 367552, "scale": 1.0, "step": 5, "step_time_sec": 0.093367, "wall": 1796749321.1650643}
+{"attempt": 6, "committed": 5, "event": "step_start", "global_start": 40, "iter": 5, "wall": 1796749321.1713052}
+{"event": "step_end", "grad_norm": 0.549656867980957, "iter": 5, "loss": 1.436467170715332, "rank": 0, "rss_kb": 367556, "scale": 1.0, "step": 6, "step_time_sec": 0.087982, "wall": 1796749321.262471}
+{"attempt": 7, "committed": 6, "event": "step_start", "global_start": 48, "iter": 6, "wall": 1796749321.2749455}
+{"event": "step_end", "grad_norm": 0.5496326088905334, "iter": 6, "loss": 1.2896132469177246, "rank": 0, "rss_kb": 367556, "scale": 1.0, "step": 7, "step_time_sec": 0.077159, "wall": 1796749321.3629074}
+{"attempt": 8, "committed": 7, "event": "step_start", "global_start": 56, "iter": 7, "wall": 1796749321.370984}
+{"event": "step_end", "grad_norm": 0.8870498538017273, "iter": 7, "loss": 1.4974321126937866, "rank": 0, "rss_kb": 367556, "scale": 1.0, "step": 8, "step_time_sec": 0.024099, "wall": 1796749321.3977842}
+{"attempt": 9, "committed": 8, "event": "step_start", "global_start": 64, "iter": 8, "wall": 1796749321.40291}
+{"event": "step_end", "grad_norm": 0.7221561074256897, "iter": 8, "loss": 1.2799875736236572, "rank": 0, "rss_kb": 367556, "scale": 1.0, "step": 9, "step_time_sec": 0.052251, "wall": 1796749321.4589586}
+{"attempt": 10, "committed": 9, "event": "step_start", "global_start": 72, "iter": 9, "wall": 1796749321.4684048}
+{"event": "step_end", "grad_norm": 0.541570246219635, "iter": 9, "loss": 1.3461664915084839, "rank": 0, "rss_kb": 367560, "scale": 1.0, "step": 10, "step_time_sec": 0.066893, "wall": 1796749321.5380576}
+{"attempt": 11, "committed": 10, "event": "step_start", "global_start": 80, "iter": 10, "wall": 1796749321.5444648}
+{"event": "step_end", "grad_norm": 0.7220205664634705, "iter": 10, "loss": 1.3652896881103516, "rank": 0, "rss_kb": 367560, "scale": 1.0, "step": 11, "step_time_sec": 0.053141, "wall": 1796749321.609079}
+{"attempt": 12, "committed": 11, "event": "step_start", "global_start": 88, "iter": 11, "wall": 1796749321.6174471}
+{"event": "step_end", "grad_norm": 0.5172593593597412, "iter": 11, "loss": 1.3634999990463257, "rank": 0, "rss_kb": 367560, "scale": 1.0, "step": 12, "step_time_sec": 0.058932, "wall": 1796749321.6786687}
+{"attempt": 13, "committed": 12, "event": "step_start", "global_start": 96, "iter": 12, "wall": 1796749321.684413}
+{"event": "step_end", "grad_norm": 0.6615314483642578, "iter": 12, "loss": 1.347764015197754, "rank": 0, "rss_kb": 367560, "scale": 1.0, "step": 13, "step_time_sec": 0.024313, "wall": 1796749321.7140937}
+{"attempt": 14, "committed": 13, "event": "step_start", "global_start": 104, "iter": 13, "wall": 1796749321.720399}
+{"event": "step_end", "grad_norm": 0.604197084903717, "iter": 13, "loss": 1.458974838256836, "rank": 0, "rss_kb": 367560, "scale": 1.0, "step": 14, "step_time_sec": 0.04051, "wall": 1796749321.765963}
+{"attempt": 15, "committed": 14, "event": "step_start", "global_start": 112, "iter": 14, "wall": 1796749321.779807}
+{"event": "step_end", "grad_norm": 0.7010499835014343, "iter": 14, "loss": 1.432338833808899, "rank": 0, "rss_kb": 367564, "scale": 1.0, "step": 15, "step_time_sec": 0.127932, "wall": 1796749321.9144087}
+{"attempt": 16, "committed": 15, "event": "step_start", "global_start": 120, "iter": 15, "wall": 1796749321.934422}
+{"event": "step_end", "grad_norm": 0.45642518997192383, "iter": 15, "loss": 1.3211731910705566, "rank": 0, "rss_kb": 367564, "scale": 1.0, "step": 16, "step_time_sec": 0.097864, "wall": 1796749322.0350244}
+{"attempt": 17, "committed": 16, "event": "step_start", "global_start": 128, "iter": 16, "wall": 1796749322.0464435}
+{"event": "step_end", "grad_norm": 0.5868775248527527, "iter": 16, "loss": 1.3521583080291748, "rank": 0, "rss_kb": 367564, "scale": 1.0, "step": 17, "step_time_sec": 0.086091, "wall": 1796749322.1412516}
+{"attempt": 18, "committed": 17, "event": "step_start", "global_start": 136, "iter": 17, "wall": 1796749322.1485765}
+{"event": "step_end", "grad_norm": 0.6813331246376038, "iter": 17, "loss": 1.428290605545044, "rank": 0, "rss_kb": 367568, "scale": 1.0, "step": 18, "step_time_sec": 0.101653, "wall": 1796749322.258166}
+{"attempt": 19, "committed": 18, "event": "step_start", "global_start": 144, "iter": 18, "wall": 1796749322.273446}
+{"event": "step_end", "grad_norm": 0.7070269584655762, "iter": 18, "loss": 1.33213210105896, "rank": 0, "rss_kb": 367568, "scale": 1.0, "step": 19, "step_time_sec": 0.063773, "wall": 1796749322.3432858}
+{"attempt": 20, "committed": 19, "event": "step_start", "global_start": 152, "iter": 19, "wall": 1796749322.3466878}
+{"event": "step_end", "grad_norm": 0.6703659296035767, "iter": 19, "loss": 1.4271485805511475, "rank": 0, "rss_kb": 367572, "scale": 1.0, "step": 20, "step_time_sec": 0.099298, "wall": 1796749322.4497492}
+{"attempt": 21, "committed": 20, "event": "step_start", "global_start": 160, "iter": 20, "wall": 1796749322.459629}
+{"event": "step_end", "grad_norm": 0.6740545630455017, "iter": 20, "loss": 1.373216152191162, "rank": 0, "rss_kb": 367572, "scale": 1.0, "step": 21, "step_time_sec": 0.085404, "wall": 1796749322.553553}
+{"attempt": 22, "committed": 21, "event": "step_start", "global_start": 168, "iter": 21, "wall": 1796749322.579617}
+{"event": "step_end", "grad_norm": 0.6318905353546143, "iter": 21, "loss": 1.2880935668945312, "rank": 0, "rss_kb": 367572, "scale": 1.0, "step": 22, "step_time_sec": 0.069967, "wall": 1796749322.655058}
+{"attempt": 23, "committed": 22, "event": "step_start", "global_start": 176, "iter": 22, "wall": 1796749322.6751058}
+{"event": "step_end", "grad_norm": 0.5229076147079468, "iter": 22, "loss": 1.347259283065796, "rank": 0, "rss_kb": 367572, "scale": 1.0, "step": 23, "step_time_sec": 0.053144, "wall": 1796749322.7410583}
+{"attempt": 24, "committed": 23, "event": "step_start", "global_start": 184, "iter": 23, "wall": 1796749322.750327}
+{"event": "step_end", "grad_norm": 0.7095484137535095, "iter": 23, "loss": 1.4506629705429077, "rank": 0, "rss_kb": 367572, "scale": 1.0, "step": 24, "step_time_sec": 0.103019, "wall": 1796749322.8564317}
+{"attempt": 25, "committed": 24, "event": "step_start", "global_start": 192, "iter": 24, "wall": 1796749322.8634808}
+{"event": "step_end", "grad_norm": 0.5084086656570435, "iter": 24, "loss": 1.3685494661331177, "rank": 0, "rss_kb": 367572, "scale": 1.0, "step": 25, "step_time_sec": 0.084269, "wall": 1796749322.9506989}
+{"attempt": 26, "committed": 25, "event": "step_start", "global_start": 200, "iter": 25, "wall": 1796749322.9624364}
+{"event": "step_end", "grad_norm": 0.5238041281700134, "iter": 25, "loss": 1.3409595489501953, "rank": 0, "rss_kb": 367572, "scale": 1.0, "step": 26, "step_time_sec": 0.042546, "wall": 1796749323.0073888}
+{"attempt": 27, "committed": 26, "event": "step_start", "global_start": 208, "iter": 26, "wall": 1796749323.014552}
+{"event": "step_end", "grad_norm": 0.4524519443511963, "iter": 26, "loss": 1.346628189086914, "rank": 0, "rss_kb": 367572, "scale": 1.0, "step": 27, "step_time_sec": 0.056559, "wall": 1796749323.0740187}
+{"attempt": 28, "committed": 27, "event": "step_start", "global_start": 216, "iter": 27, "wall": 1796749323.0844257}
+{"event": "step_end", "grad_norm": 0.6206989884376526, "iter": 27, "loss": 1.3287622928619385, "rank": 0, "rss_kb": 367580, "scale": 1.0, "step": 28, "step_time_sec": 0.080331, "wall": 1796749323.171109}
+{"attempt": 29, "committed": 28, "event": "step_start", "global_start": 224, "iter": 28, "wall": 1796749323.1936543}
+{"event": "step_end", "grad_norm": 0.532185971736908, "iter": 28, "loss": 1.3041818141937256, "rank": 0, "rss_kb": 367580, "scale": 1.0, "step": 29, "step_time_sec": 0.07921, "wall": 1796749323.2892554}
+{"attempt": 30, "committed": 29, "event": "step_start", "global_start": 232, "iter": 29, "wall": 1796749323.2986493}
+{"event": "step_end", "grad_norm": 0.7584090232849121, "iter": 29, "loss": 1.3593080043792725, "rank": 0, "rss_kb": 367580, "scale": 1.0, "step": 30, "step_time_sec": 0.053629, "wall": 1796749323.3629608}
+{"committed": 30, "event": "ckpt_start", "step": 30, "wall": 1796749323.3694777}
+{"committed": 30, "event": "ckpt_end", "path": "ckpt-00000030.pt", "rss_kb": 367644, "sec": 0.02804, "step": 30, "wall": 1796749323.4169755}
+{"attempts": 30, "committed": 30, "event": "done", "overflow_steps": 0, "step": 30, "wall": 1796749323.4289372}
+{"committed": 30, "event": "resume", "precision": "fp32", "rank": 0, "samples_consumed": 240, "step": 30, "wall": 1796749525.094386}
+{"attempt": 1, "committed": 30, "event": "step_start", "global_start": 240, "iter": 30, "wall": 1796749525.1055}
+{"event": "step_end", "grad_norm": 0.5436738133430481, "iter": 30, "loss": 1.2925753593444824, "rank": 0, "rss_kb": 367668, "scale": 1.0, "step": 31, "step_time_sec": 0.126396, "wall": 1796749525.2374773}
+{"attempt": 2, "committed": 31, "event": "step_start", "global_start": 248, "iter": 31, "wall": 1796749525.2465491}
+{"event": "step_end", "grad_norm": 0.6049292087554932, "iter": 31, "loss": 1.366108775138855, "rank": 0, "rss_kb": 367800, "scale": 1.0, "step": 32, "step_time_sec": 0.054977, "wall": 1796749525.311437}
+{"attempt": 3, "committed": 32, "event": "step_start", "global_start": 256, "iter": 32, "wall": 1796749525.3204792}
+{"event": "step_end", "grad_norm": 0.5421066284179688, "iter": 32, "loss": 1.3664722442626953, "rank": 0, "rss_kb": 367816, "scale": 1.0, "step": 33, "step_time_sec": 0.030178, "wall": 1796749525.3546226}
+{"attempt": 4, "committed": 33, "event": "step_start", "global_start": 264, "iter": 33, "wall": 1796749525.3627338}
+{"event": "step_end", "grad_norm": 1.0062260627746582, "iter": 33, "loss": 1.3428089618682861, "rank": 0, "rss_kb": 367816, "scale": 1.0, "step": 34, "step_time_sec": 0.06648, "wall": 1796749525.431764}
+{"attempt": 5, "committed": 34, "event": "step_start", "global_start": 272, "iter": 34, "wall": 1796749525.4384253}
+{"event": "step_end", "grad_norm": 0.5524899363517761, "iter": 34, "loss": 1.3365260362625122, "rank": 0, "rss_kb": 367820, "scale": 1.0, "step": 35, "step_time_sec": 0.069494, "wall": 1796749525.515003}
+{"attempt": 6, "committed": 35, "event": "step_start", "global_start": 280, "iter": 35, "wall": 1796749525.532545}
+{"event": "step_end", "grad_norm": 0.5942254662513733, "iter": 35, "loss": 1.3203513622283936, "rank": 0, "rss_kb": 367820, "scale": 1.0, "step": 36, "step_time_sec": 0.058794, "wall": 1796749525.5943332}
+{"attempt": 7, "committed": 36, "event": "step_start", "global_start": 288, "iter": 36, "wall": 1796749525.6014302}
+{"event": "step_end", "grad_norm": 0.8809518814086914, "iter": 36, "loss": 1.3424761295318604, "rank": 0, "rss_kb": 367820, "scale": 1.0, "step": 37, "step_time_sec": 0.043403, "wall": 1796749525.6478636}
+{"attempt": 8, "committed": 37, "event": "step_start", "global_start": 296, "iter": 37, "wall": 1796749525.652745}
+{"event": "step_end", "grad_norm": 0.545365571975708, "iter": 37, "loss": 1.3128900527954102, "rank": 0, "rss_kb": 367820, "scale": 1.0, "step": 38, "step_time_sec": 0.073568, "wall": 1796749525.7311153}
+{"attempt": 9, "committed": 38, "event": "step_start", "global_start": 304, "iter": 38, "wall": 1796749525.744938}
+{"event": "step_end", "grad_norm": 0.5902991890907288, "iter": 38, "loss": 1.2700960636138916, "rank": 0, "rss_kb": 367820, "scale": 1.0, "step": 39, "step_time_sec": 0.028604, "wall": 1796749525.783248}
+{"attempt": 10, "committed": 39, "event": "step_start", "global_start": 312, "iter": 39, "wall": 1796749525.7905006}
+{"event": "step_end", "grad_norm": 0.8218218684196472, "iter": 39, "loss": 1.34080171585083, "rank": 0, "rss_kb": 367820, "scale": 1.0, "step": 40, "step_time_sec": 0.058451, "wall": 1796749525.8528924}
+{"attempt": 11, "committed": 40, "event": "step_start", "global_start": 320, "iter": 40, "wall": 1796749525.880734}
+{"event": "step_end", "grad_norm": 0.6113102436065674, "iter": 40, "loss": 1.225700855255127, "rank": 0, "rss_kb": 367820, "scale": 1.0, "step": 41, "step_time_sec": 0.051348, "wall": 1796749525.9378996}
+{"attempt": 12, "committed": 41, "event": "step_start", "global_start": 328, "iter": 41, "wall": 1796749525.979522}
+{"event": "step_end", "grad_norm": 0.5584279894828796, "iter": 41, "loss": 1.4230680465698242, "rank": 0, "rss_kb": 367824, "scale": 1.0, "step": 42, "step_time_sec": 0.179566, "wall": 1796749526.167116}
+{"attempt": 13, "committed": 42, "event": "step_start", "global_start": 336, "iter": 42, "wall": 1796749526.2035182}
+{"event": "step_end", "grad_norm": 1.1147054433822632, "iter": 42, "loss": 1.2139039039611816, "rank": 0, "rss_kb": 367824, "scale": 1.0, "step": 43, "step_time_sec": 0.065391, "wall": 1796749526.2716966}
+{"attempt": 14, "committed": 43, "event": "step_start", "global_start": 344, "iter": 43, "wall": 1796749526.2782984}
+{"event": "step_end", "grad_norm": 0.780220091342926, "iter": 43, "loss": 1.2958273887634277, "rank": 0, "rss_kb": 367824, "scale": 1.0, "step": 44, "step_time_sec": 0.041673, "wall": 1796749526.324857}
+{"attempt": 15, "committed": 44, "event": "step_start", "global_start": 352, "iter": 44, "wall": 1796749526.3344378}
+{"event": "step_end", "grad_norm": 0.881278395652771, "iter": 44, "loss": 1.4344100952148438, "rank": 0, "rss_kb": 367824, "scale": 1.0, "step": 45, "step_time_sec": 0.059144, "wall": 1796749526.396644}
+{"attempt": 16, "committed": 45, "event": "step_start", "global_start": 360, "iter": 45, "wall": 1796749526.4076042}
+{"event": "step_end", "grad_norm": 0.7582282423973083, "iter": 45, "loss": 1.447320580482483, "rank": 0, "rss_kb": 367824, "scale": 1.0, "step": 46, "step_time_sec": 0.064077, "wall": 1796749526.476723}
+{"attempt": 17, "committed": 46, "event": "step_start", "global_start": 368, "iter": 46, "wall": 1796749526.4844234}
+{"event": "step_end", "grad_norm": 0.7081742286682129, "iter": 46, "loss": 1.544556975364685, "rank": 0, "rss_kb": 367824, "scale": 1.0, "step": 47, "step_time_sec": 0.029724, "wall": 1796749526.5171666}
+{"attempt": 18, "committed": 47, "event": "step_start", "global_start": 376, "iter": 47, "wall": 1796749526.5274363}
+{"event": "step_end", "grad_norm": 0.7102025747299194, "iter": 47, "loss": 1.222307801246643, "rank": 0, "rss_kb": 367824, "scale": 1.0, "step": 48, "step_time_sec": 0.047499, "wall": 1796749526.5771885}
+{"attempt": 19, "committed": 48, "event": "step_start", "global_start": 384, "iter": 48, "wall": 1796749526.5866969}
+{"event": "step_end", "grad_norm": 0.6666913032531738, "iter": 48, "loss": 1.369003176689148, "rank": 0, "rss_kb": 367828, "scale": 1.0, "step": 49, "step_time_sec": 0.099945, "wall": 1796749526.6906211}
+{"attempt": 20, "committed": 49, "event": "step_start", "global_start": 392, "iter": 49, "wall": 1796749526.6994216}
+{"event": "step_end", "grad_norm": 0.8306513428688049, "iter": 49, "loss": 1.2633039951324463, "rank": 0, "rss_kb": 367828, "scale": 1.0, "step": 50, "step_time_sec": 0.074738, "wall": 1796749526.7771878}
+{"attempt": 21, "committed": 50, "event": "step_start", "global_start": 400, "iter": 50, "wall": 1796749526.7947392}
+{"event": "step_end", "grad_norm": 0.7451838850975037, "iter": 50, "loss": 1.3867993354797363, "rank": 0, "rss_kb": 367828, "scale": 1.0, "step": 51, "step_time_sec": 0.047345, "wall": 1796749526.8458529}
+{"attempt": 22, "committed": 51, "event": "step_start", "global_start": 408, "iter": 51, "wall": 1796749526.8539972}
+{"event": "step_end", "grad_norm": 0.6138446927070618, "iter": 51, "loss": 1.1899795532226562, "rank": 0, "rss_kb": 367828, "scale": 1.0, "step": 52, "step_time_sec": 0.033952, "wall": 1796749526.8954}
+{"attempt": 23, "committed": 52, "event": "step_start", "global_start": 416, "iter": 52, "wall": 1796749526.9052858}
+{"event": "step_end", "grad_norm": 0.6759997606277466, "iter": 52, "loss": 1.338733196258545, "rank": 0, "rss_kb": 367828, "scale": 1.0, "step": 53, "step_time_sec": 0.051885, "wall": 1796749526.9623883}
+{"attempt": 24, "committed": 53, "event": "step_start", "global_start": 424, "iter": 53, "wall": 1796749526.9687421}
+{"event": "step_end", "grad_norm": 0.6894886493682861, "iter": 53, "loss": 1.4408338069915771, "rank": 0, "rss_kb": 367828, "scale": 1.0, "step": 54, "step_time_sec": 0.041798, "wall": 1796749527.0125365}
+{"attempt": 25, "committed": 54, "event": "step_start", "global_start": 432, "iter": 54, "wall": 1796749527.0173566}
+{"event": "step_end", "grad_norm": 0.6456391215324402, "iter": 54, "loss": 1.4960758686065674, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 55, "step_time_sec": 0.083597, "wall": 1796749527.1039348}
+{"attempt": 26, "committed": 55, "event": "step_start", "global_start": 440, "iter": 55, "wall": 1796749527.1116438}
+{"event": "step_end", "grad_norm": 0.670440673828125, "iter": 55, "loss": 1.3184258937835693, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 56, "step_time_sec": 0.061633, "wall": 1796749527.1770778}
+{"attempt": 27, "committed": 56, "event": "step_start", "global_start": 448, "iter": 56, "wall": 1796749527.1841857}
+{"event": "step_end", "grad_norm": 0.7918978929519653, "iter": 56, "loss": 1.0851469039916992, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 57, "step_time_sec": 0.02966, "wall": 1796749527.2171147}
+{"attempt": 28, "committed": 57, "event": "step_start", "global_start": 456, "iter": 57, "wall": 1796749527.2216208}
+{"event": "step_end", "grad_norm": 1.0175464153289795, "iter": 57, "loss": 1.4246721267700195, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 58, "step_time_sec": 0.084624, "wall": 1796749527.3086393}
+{"attempt": 29, "committed": 58, "event": "step_start", "global_start": 464, "iter": 58, "wall": 1796749527.315368}
+{"event": "step_end", "grad_norm": 0.8037328720092773, "iter": 58, "loss": 1.1516780853271484, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 59, "step_time_sec": 0.049305, "wall": 1796749527.3677485}
+{"attempt": 30, "committed": 59, "event": "step_start", "global_start": 472, "iter": 59, "wall": 1796749527.373832}
+{"event": "step_end", "grad_norm": 0.618958592414856, "iter": 59, "loss": 1.5080161094665527, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 60, "step_time_sec": 0.035848, "wall": 1796749527.4119804}
+{"attempt": 31, "committed": 60, "event": "step_start", "global_start": 480, "iter": 60, "wall": 1796749527.4183247}
+{"event": "step_end", "grad_norm": 0.6038756370544434, "iter": 60, "loss": 1.3275429010391235, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 61, "step_time_sec": 0.038459, "wall": 1796749527.4588938}
+{"attempt": 32, "committed": 61, "event": "step_start", "global_start": 488, "iter": 61, "wall": 1796749527.4654074}
+{"event": "step_end", "grad_norm": 1.0165669918060303, "iter": 61, "loss": 1.3938632011413574, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 62, "step_time_sec": 0.04944, "wall": 1796749527.51895}
+{"attempt": 33, "committed": 62, "event": "step_start", "global_start": 496, "iter": 62, "wall": 1796749527.529345}
+{"event": "step_end", "grad_norm": 0.6795687079429626, "iter": 62, "loss": 1.10472571849823, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 63, "step_time_sec": 0.045099, "wall": 1796749527.5826604}
+{"attempt": 34, "committed": 63, "event": "step_start", "global_start": 504, "iter": 63, "wall": 1796749527.592351}
+{"event": "step_end", "grad_norm": 0.8913666605949402, "iter": 63, "loss": 1.317331075668335, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 64, "step_time_sec": 0.043663, "wall": 1796749527.6410654}
+{"attempt": 35, "committed": 64, "event": "step_start", "global_start": 512, "iter": 64, "wall": 1796749527.6496263}
+{"event": "step_end", "grad_norm": 0.725893497467041, "iter": 64, "loss": 1.0647064447402954, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 65, "step_time_sec": 0.039404, "wall": 1796749527.6940763}
+{"attempt": 36, "committed": 65, "event": "step_start", "global_start": 520, "iter": 65, "wall": 1796749527.702512}
+{"event": "step_end", "grad_norm": 0.9499107003211975, "iter": 65, "loss": 1.3625175952911377, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 66, "step_time_sec": 0.040444, "wall": 1796749527.7509074}
+{"attempt": 37, "committed": 66, "event": "step_start", "global_start": 528, "iter": 66, "wall": 1796749527.7574065}
+{"event": "step_end", "grad_norm": 0.5973955988883972, "iter": 66, "loss": 1.3463435173034668, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 67, "step_time_sec": 0.056643, "wall": 1796749527.817096}
+{"attempt": 38, "committed": 67, "event": "step_start", "global_start": 536, "iter": 67, "wall": 1796749527.8269017}
+{"event": "step_end", "grad_norm": 1.0144717693328857, "iter": 67, "loss": 1.2748048305511475, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 68, "step_time_sec": 0.058284, "wall": 1796749527.8954892}
+{"attempt": 39, "committed": 68, "event": "step_start", "global_start": 544, "iter": 68, "wall": 1796749527.9096167}
+{"event": "step_end", "grad_norm": 0.8480715751647949, "iter": 68, "loss": 1.261461615562439, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 69, "step_time_sec": 0.07087, "wall": 1796749527.9843848}
+{"attempt": 40, "committed": 69, "event": "step_start", "global_start": 552, "iter": 69, "wall": 1796749527.9930367}
+{"event": "step_end", "grad_norm": 0.7786694169044495, "iter": 69, "loss": 1.4024343490600586, "rank": 0, "rss_kb": 367832, "scale": 1.0, "step": 70, "step_time_sec": 0.045078, "wall": 1796749528.0446193}
+{"attempt": 41, "committed": 70, "event": "step_start", "global_start": 560, "iter": 70, "wall": 1796749528.0494003}
+{"event": "step_end", "grad_norm": 0.7801513075828552, "iter": 70, "loss": 1.6192853450775146, "rank": 0, "rss_kb": 367836, "scale": 1.0, "step": 71, "step_time_sec": 0.026025, "wall": 1796749528.0804844}
+{"attempt": 42, "committed": 71, "event": "step_start", "global_start": 568, "iter": 71, "wall": 1796749528.0831757}
+{"event": "step_end", "grad_norm": 0.5924925804138184, "iter": 71, "loss": 1.0816054344177246, "rank": 0, "rss_kb": 367836, "scale": 1.0, "step": 72, "step_time_sec": 0.041037, "wall": 1796749528.1300857}
+{"attempt": 43, "committed": 72, "event": "step_start", "global_start": 576, "iter": 72, "wall": 1796749528.1402977}
+{"event": "step_end", "grad_norm": 0.69173264503479, "iter": 72, "loss": 1.0117921829223633, "rank": 0, "rss_kb": 367836, "scale": 1.0, "step": 73, "step_time_sec": 0.065113, "wall": 1796749528.2116375}
+{"attempt": 44, "committed": 73, "event": "step_start", "global_start": 584, "iter": 73, "wall": 1796749528.2176702}
+{"event": "step_end", "grad_norm": 0.9562244415283203, "iter": 73, "loss": 1.4232895374298096, "rank": 0, "rss_kb": 367836, "scale": 1.0, "step": 74, "step_time_sec": 0.065188, "wall": 1796749528.2967277}
+{"attempt": 45, "committed": 74, "event": "step_start", "global_start": 592, "iter": 74, "wall": 1796749528.3137498}
+{"event": "step_end", "grad_norm": 0.7464078068733215, "iter": 74, "loss": 1.1470682621002197, "rank": 0, "rss_kb": 367836, "scale": 1.0, "step": 75, "step_time_sec": 0.057439, "wall": 1796749528.3773658}
+{"attempt": 46, "committed": 75, "event": "step_start", "global_start": 600, "iter": 75, "wall": 1796749528.3820822}
+{"event": "step_end", "grad_norm": 0.7932851314544678, "iter": 75, "loss": 1.2041206359863281, "rank": 0, "rss_kb": 367836, "scale": 1.0, "step": 76, "step_time_sec": 0.071445, "wall": 1796749528.456994}
+{"attempt": 47, "committed": 76, "event": "step_start", "global_start": 608, "iter": 76, "wall": 1796749528.4680438}
+{"event": "step_end", "grad_norm": 0.8757358193397522, "iter": 76, "loss": 1.1699035167694092, "rank": 0, "rss_kb": 367836, "scale": 1.0, "step": 77, "step_time_sec": 0.052807, "wall": 1796749528.5267239}
+{"attempt": 48, "committed": 77, "event": "step_start", "global_start": 616, "iter": 77, "wall": 1796749528.5361354}
+{"event": "step_end", "grad_norm": 0.7687209844589233, "iter": 77, "loss": 1.3143651485443115, "rank": 0, "rss_kb": 367836, "scale": 1.0, "step": 78, "step_time_sec": 0.044473, "wall": 1796749528.583118}
+{"attempt": 49, "committed": 78, "event": "step_start", "global_start": 624, "iter": 78, "wall": 1796749528.5862513}
+{"event": "step_end", "grad_norm": 0.6838145852088928, "iter": 78, "loss": 1.1983802318572998, "rank": 0, "rss_kb": 367836, "scale": 1.0, "step": 79, "step_time_sec": 0.030033, "wall": 1796749528.6200566}
+{"attempt": 50, "committed": 79, "event": "step_start", "global_start": 632, "iter": 79, "wall": 1796749528.6266341}
+{"event": "step_end", "grad_norm": 0.679641842842102, "iter": 79, "loss": 1.4948210716247559, "rank": 0, "rss_kb": 367840, "scale": 1.0, "step": 80, "step_time_sec": 0.075408, "wall": 1796749528.706448}
+{"attempt": 51, "committed": 80, "event": "step_start", "global_start": 640, "iter": 80, "wall": 1796749528.7133455}
+{"event": "step_end", "grad_norm": 0.9239751100540161, "iter": 80, "loss": 1.4197008609771729, "rank": 0, "rss_kb": 367840, "scale": 1.0, "step": 81, "step_time_sec": 0.084107, "wall": 1796749528.8011534}
+{"attempt": 52, "committed": 81, "event": "step_start", "global_start": 648, "iter": 81, "wall": 1796749528.8461535}
+{"event": "step_end", "grad_norm": 0.970831573009491, "iter": 81, "loss": 1.3283042907714844, "rank": 0, "rss_kb": 367840, "scale": 1.0, "step": 82, "step_time_sec": 0.072071, "wall": 1796749528.9222548}
+{"attempt": 53, "committed": 82, "event": "step_start", "global_start": 656, "iter": 82, "wall": 1796749528.9351072}
+{"event": "step_end", "grad_norm": 0.7980832457542419, "iter": 82, "loss": 1.314695954322815, "rank": 0, "rss_kb": 367840, "scale": 1.0, "step": 83, "step_time_sec": 0.084221, "wall": 1796749529.0227098}
+{"attempt": 54, "committed": 83, "event": "step_start", "global_start": 664, "iter": 83, "wall": 1796749529.0250888}
+{"event": "step_end", "grad_norm": 0.968776524066925, "iter": 83, "loss": 1.283388614654541, "rank": 0, "rss_kb": 367840, "scale": 1.0, "step": 84, "step_time_sec": 0.04656, "wall": 1796749529.0737238}
+{"attempt": 55, "committed": 84, "event": "step_start", "global_start": 672, "iter": 84, "wall": 1796749529.0804093}
+{"event": "step_end", "grad_norm": 0.8424596190452576, "iter": 84, "loss": 1.1641147136688232, "rank": 0, "rss_kb": 367840, "scale": 1.0, "step": 85, "step_time_sec": 0.062172, "wall": 1796749529.1456192}
+{"attempt": 56, "committed": 85, "event": "step_start", "global_start": 680, "iter": 85, "wall": 1796749529.1491458}
+{"event": "step_end", "grad_norm": 0.7597358226776123, "iter": 85, "loss": 1.2944674491882324, "rank": 0, "rss_kb": 367840, "scale": 1.0, "step": 86, "step_time_sec": 0.037437, "wall": 1796749529.1905594}
+{"attempt": 57, "committed": 86, "event": "step_start", "global_start": 688, "iter": 86, "wall": 1796749529.1980226}
+{"event": "step_end", "grad_norm": 0.91584712266922, "iter": 86, "loss": 1.1982206106185913, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 87, "step_time_sec": 0.053993, "wall": 1796749529.2591286}
+{"attempt": 58, "committed": 87, "event": "step_start", "global_start": 696, "iter": 87, "wall": 1796749529.265453}
+{"event": "step_end", "grad_norm": 1.123562216758728, "iter": 87, "loss": 1.1895626783370972, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 88, "step_time_sec": 0.028284, "wall": 1796749529.2986548}
+{"attempt": 59, "committed": 88, "event": "step_start", "global_start": 704, "iter": 88, "wall": 1796749529.31251}
+{"event": "step_end", "grad_norm": 1.4114090204238892, "iter": 88, "loss": 1.0662213563919067, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 89, "step_time_sec": 0.055052, "wall": 1796749529.3781488}
+{"attempt": 60, "committed": 89, "event": "step_start", "global_start": 712, "iter": 89, "wall": 1796749529.3844151}
+{"event": "step_end", "grad_norm": 1.2293058633804321, "iter": 89, "loss": 1.3535993099212646, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 90, "step_time_sec": 0.03543, "wall": 1796749529.4228714}
+{"attempt": 61, "committed": 90, "event": "step_start", "global_start": 720, "iter": 90, "wall": 1796749529.4380102}
+{"event": "step_end", "grad_norm": 0.8023191094398499, "iter": 90, "loss": 1.165540337562561, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 91, "step_time_sec": 0.051815, "wall": 1796749529.4942746}
+{"attempt": 62, "committed": 91, "event": "step_start", "global_start": 728, "iter": 91, "wall": 1796749529.4994829}
+{"event": "step_end", "grad_norm": 0.9122198820114136, "iter": 91, "loss": 1.149388313293457, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 92, "step_time_sec": 0.036815, "wall": 1796749529.5422616}
+{"attempt": 63, "committed": 92, "event": "step_start", "global_start": 736, "iter": 92, "wall": 1796749529.5539443}
+{"event": "step_end", "grad_norm": 0.700628399848938, "iter": 92, "loss": 0.9764695763587952, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 93, "step_time_sec": 0.047012, "wall": 1796749529.6133344}
+{"attempt": 64, "committed": 93, "event": "step_start", "global_start": 744, "iter": 93, "wall": 1796749529.6183805}
+{"event": "step_end", "grad_norm": 1.0208113193511963, "iter": 93, "loss": 1.2540562152862549, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 94, "step_time_sec": 0.120741, "wall": 1796749529.744187}
+{"attempt": 65, "committed": 94, "event": "step_start", "global_start": 752, "iter": 94, "wall": 1796749529.7514348}
+{"event": "step_end", "grad_norm": 0.9626051187515259, "iter": 94, "loss": 1.0524256229400635, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 95, "step_time_sec": 0.067937, "wall": 1796749529.8224063}
+{"attempt": 66, "committed": 95, "event": "step_start", "global_start": 760, "iter": 95, "wall": 1796749529.8384118}
+{"event": "step_end", "grad_norm": 0.9598312377929688, "iter": 95, "loss": 1.2665386199951172, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 96, "step_time_sec": 0.077458, "wall": 1796749529.9220495}
+{"attempt": 67, "committed": 96, "event": "step_start", "global_start": 768, "iter": 96, "wall": 1796749529.9454942}
+{"event": "step_end", "grad_norm": 1.0405552387237549, "iter": 96, "loss": 1.162752628326416, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 97, "step_time_sec": 0.041939, "wall": 1796749529.9920917}
+{"attempt": 68, "committed": 97, "event": "step_start", "global_start": 776, "iter": 97, "wall": 1796749529.9997249}
+{"event": "step_end", "grad_norm": 0.7926791310310364, "iter": 97, "loss": 1.0464627742767334, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 98, "step_time_sec": 0.059862, "wall": 1796749530.065332}
+{"attempt": 69, "committed": 98, "event": "step_start", "global_start": 784, "iter": 98, "wall": 1796749530.0704103}
+{"event": "step_end", "grad_norm": 1.0432052612304688, "iter": 98, "loss": 1.2873421907424927, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 99, "step_time_sec": 0.059318, "wall": 1796749530.1318874}
+{"attempt": 70, "committed": 99, "event": "step_start", "global_start": 792, "iter": 99, "wall": 1796749530.1396327}
+{"event": "step_end", "grad_norm": 1.4181326627731323, "iter": 99, "loss": 0.9607658386230469, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 100, "step_time_sec": 0.026337, "wall": 1796749530.1699638}
+{"attempt": 71, "committed": 100, "event": "step_start", "global_start": 800, "iter": 100, "wall": 1796749530.1834366}
+{"event": "step_end", "grad_norm": 0.7457754015922546, "iter": 100, "loss": 1.298152208328247, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 101, "step_time_sec": 0.076369, "wall": 1796749530.263834}
+{"attempt": 72, "committed": 101, "event": "step_start", "global_start": 808, "iter": 101, "wall": 1796749530.2693958}
+{"event": "step_end", "grad_norm": 1.1166894435882568, "iter": 101, "loss": 1.3844887018203735, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 102, "step_time_sec": 0.03252, "wall": 1796749530.3048308}
+{"attempt": 73, "committed": 102, "event": "step_start", "global_start": 816, "iter": 102, "wall": 1796749530.309399}
+{"event": "step_end", "grad_norm": 1.0603708028793335, "iter": 102, "loss": 0.9615521430969238, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 103, "step_time_sec": 0.068743, "wall": 1796749530.3821805}
+{"attempt": 74, "committed": 103, "event": "step_start", "global_start": 824, "iter": 103, "wall": 1796749530.385034}
+{"event": "step_end", "grad_norm": 0.8347102403640747, "iter": 103, "loss": 1.1362977027893066, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 104, "step_time_sec": 0.046175, "wall": 1796749530.4348583}
+{"attempt": 75, "committed": 104, "event": "step_start", "global_start": 832, "iter": 104, "wall": 1796749530.4424124}
+{"event": "step_end", "grad_norm": 1.032240390777588, "iter": 104, "loss": 1.231511116027832, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 105, "step_time_sec": 0.042425, "wall": 1796749530.4888897}
+{"attempt": 76, "committed": 105, "event": "step_start", "global_start": 840, "iter": 105, "wall": 1796749530.4937024}
+{"event": "step_end", "grad_norm": 1.0538045167922974, "iter": 105, "loss": 1.2476773262023926, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 106, "step_time_sec": 0.071525, "wall": 1796749530.5673807}
+{"attempt": 77, "committed": 106, "event": "step_start", "global_start": 848, "iter": 106, "wall": 1796749530.573445}
+{"event": "step_end", "grad_norm": 1.0389692783355713, "iter": 106, "loss": 1.0168311595916748, "rank": 0, "rss_kb": 367844, "scale": 1.0, "step": 107, "step_time_sec": 0.036997, "wall": 1796749530.613582}
+{"attempt": 78, "committed": 107, "event": "step_start", "global_start": 856, "iter": 107, "wall": 1796749530.6338747}
+{"event": "step_end", "grad_norm": 0.8269089460372925, "iter": 107, "loss": 1.125415325164795, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 108, "step_time_sec": 0.052595, "wall": 1796749530.6922898}
+{"attempt": 79, "committed": 108, "event": "step_start", "global_start": 864, "iter": 108, "wall": 1796749530.695401}
+{"event": "step_end", "grad_norm": 1.0445592403411865, "iter": 108, "loss": 1.2885398864746094, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 109, "step_time_sec": 0.081406, "wall": 1796749530.7790797}
+{"attempt": 80, "committed": 109, "event": "step_start", "global_start": 872, "iter": 109, "wall": 1796749530.7824807}
+{"event": "step_end", "grad_norm": 0.9213511347770691, "iter": 109, "loss": 1.4318293333053589, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 110, "step_time_sec": 0.014926, "wall": 1796749530.8000178}
+{"attempt": 81, "committed": 110, "event": "step_start", "global_start": 880, "iter": 110, "wall": 1796749530.8029041}
+{"event": "step_end", "grad_norm": 0.9126523733139038, "iter": 110, "loss": 1.1866331100463867, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 111, "step_time_sec": 0.061342, "wall": 1796749530.8779032}
+{"attempt": 82, "committed": 111, "event": "step_start", "global_start": 888, "iter": 111, "wall": 1796749530.8808084}
+{"event": "step_end", "grad_norm": 1.1577768325805664, "iter": 111, "loss": 0.9179444313049316, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 112, "step_time_sec": 0.030057, "wall": 1796749530.9141197}
+{"attempt": 83, "committed": 112, "event": "step_start", "global_start": 896, "iter": 112, "wall": 1796749530.917546}
+{"event": "step_end", "grad_norm": 1.2159615755081177, "iter": 112, "loss": 1.076209545135498, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 113, "step_time_sec": 0.081181, "wall": 1796749531.0048456}
+{"attempt": 84, "committed": 113, "event": "step_start", "global_start": 904, "iter": 113, "wall": 1796749531.0124388}
+{"event": "step_end", "grad_norm": 0.8943338990211487, "iter": 113, "loss": 0.9114019870758057, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 114, "step_time_sec": 0.042036, "wall": 1796749531.0605762}
+{"attempt": 85, "committed": 114, "event": "step_start", "global_start": 912, "iter": 114, "wall": 1796749531.0736425}
+{"event": "step_end", "grad_norm": 0.9631763100624084, "iter": 114, "loss": 0.9408271312713623, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 115, "step_time_sec": 0.064779, "wall": 1796749531.1442752}
+{"attempt": 86, "committed": 115, "event": "step_start", "global_start": 920, "iter": 115, "wall": 1796749531.1499963}
+{"event": "step_end", "grad_norm": 1.1965935230255127, "iter": 115, "loss": 0.9767931699752808, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 116, "step_time_sec": 0.046419, "wall": 1796749531.200915}
+{"attempt": 87, "committed": 116, "event": "step_start", "global_start": 928, "iter": 116, "wall": 1796749531.2050762}
+{"event": "step_end", "grad_norm": 1.0912973880767822, "iter": 116, "loss": 1.0680079460144043, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 117, "step_time_sec": 0.068524, "wall": 1796749531.2772}
+{"attempt": 88, "committed": 117, "event": "step_start", "global_start": 936, "iter": 117, "wall": 1796749531.2847764}
+{"event": "step_end", "grad_norm": 0.8847633600234985, "iter": 117, "loss": 0.6597672700881958, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 118, "step_time_sec": 0.036527, "wall": 1796749531.3249986}
+{"attempt": 89, "committed": 118, "event": "step_start", "global_start": 944, "iter": 118, "wall": 1796749531.3329835}
+{"event": "step_end", "grad_norm": 0.9159302711486816, "iter": 118, "loss": 0.8412908315658569, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 119, "step_time_sec": 0.042539, "wall": 1796749531.380991}
+{"attempt": 90, "committed": 119, "event": "step_start", "global_start": 952, "iter": 119, "wall": 1796749531.3869288}
+{"event": "step_end", "grad_norm": 1.0856717824935913, "iter": 119, "loss": 0.9831568002700806, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 120, "step_time_sec": 0.038472, "wall": 1796749531.4276054}
+{"attempt": 91, "committed": 120, "event": "step_start", "global_start": 960, "iter": 120, "wall": 1796749531.434248}
+{"event": "step_end", "grad_norm": 1.452141284942627, "iter": 120, "loss": 1.1659610271453857, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 121, "step_time_sec": 0.028106, "wall": 1796749531.467697}
+{"attempt": 92, "committed": 121, "event": "step_start", "global_start": 968, "iter": 121, "wall": 1796749531.4761324}
+{"event": "step_end", "grad_norm": 1.7692829370498657, "iter": 121, "loss": 1.5295761823654175, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 122, "step_time_sec": 0.046295, "wall": 1796749531.5258465}
+{"attempt": 93, "committed": 122, "event": "step_start", "global_start": 976, "iter": 122, "wall": 1796749531.5334952}
+{"event": "step_end", "grad_norm": 1.0987379550933838, "iter": 122, "loss": 0.7025107741355896, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 123, "step_time_sec": 0.071028, "wall": 1796749531.6225626}
+{"attempt": 94, "committed": 123, "event": "step_start", "global_start": 984, "iter": 123, "wall": 1796749531.6259866}
+{"event": "step_end", "grad_norm": 1.2031329870224, "iter": 123, "loss": 1.2983055114746094, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 124, "step_time_sec": 0.058983, "wall": 1796749531.687145}
+{"attempt": 95, "committed": 124, "event": "step_start", "global_start": 992, "iter": 124, "wall": 1796749531.690398}
+{"event": "step_end", "grad_norm": 1.3007124662399292, "iter": 124, "loss": 1.0695232152938843, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 125, "step_time_sec": 0.073489, "wall": 1796749531.7669206}
+{"attempt": 96, "committed": 125, "event": "step_start", "global_start": 1000, "iter": 125, "wall": 1796749531.7718618}
+{"event": "step_end", "grad_norm": 1.3659874200820923, "iter": 125, "loss": 1.3959285020828247, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 126, "step_time_sec": 0.112848, "wall": 1796749531.8903778}
+{"attempt": 97, "committed": 126, "event": "step_start", "global_start": 1008, "iter": 126, "wall": 1796749531.9127667}
+{"event": "step_end", "grad_norm": 0.9541077613830566, "iter": 126, "loss": 0.8708362579345703, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 127, "step_time_sec": 0.058441, "wall": 1796749531.976901}
+{"attempt": 98, "committed": 127, "event": "step_start", "global_start": 1016, "iter": 127, "wall": 1796749531.9820886}
+{"event": "step_end", "grad_norm": 0.8608846664428711, "iter": 127, "loss": 0.9178453683853149, "rank": 0, "rss_kb": 367852, "scale": 1.0, "step": 128, "step_time_sec": 0.041334, "wall": 1796749532.0258617}
+{"attempt": 99, "committed": 128, "event": "step_start", "global_start": 1024, "iter": 128, "wall": 1796749532.030404}
+{"event": "step_end", "grad_norm": 0.9260244965553284, "iter": 128, "loss": 0.9487260580062866, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 129, "step_time_sec": 0.057531, "wall": 1796749532.0909553}
+{"attempt": 100, "committed": 129, "event": "step_start", "global_start": 1032, "iter": 129, "wall": 1796749532.0962863}
+{"event": "step_end", "grad_norm": 0.944647490978241, "iter": 129, "loss": 0.8086864352226257, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 130, "step_time_sec": 0.03842, "wall": 1796749532.1381938}
+{"attempt": 101, "committed": 130, "event": "step_start", "global_start": 1040, "iter": 130, "wall": 1796749532.1503136}
+{"event": "step_end", "grad_norm": 1.1280959844589233, "iter": 130, "loss": 0.9627810120582581, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 131, "step_time_sec": 0.081466, "wall": 1796749532.2369337}
+{"attempt": 102, "committed": 131, "event": "step_start", "global_start": 1048, "iter": 131, "wall": 1796749532.240454}
+{"event": "step_end", "grad_norm": 1.1706563234329224, "iter": 131, "loss": 0.8491520881652832, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 132, "step_time_sec": 0.039456, "wall": 1796749532.2849267}
+{"attempt": 103, "committed": 132, "event": "step_start", "global_start": 1056, "iter": 132, "wall": 1796749532.293876}
+{"event": "step_end", "grad_norm": 1.0322258472442627, "iter": 132, "loss": 1.5470987558364868, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 133, "step_time_sec": 0.040998, "wall": 1796749532.340514}
+{"attempt": 104, "committed": 133, "event": "step_start", "global_start": 1064, "iter": 133, "wall": 1796749532.3485143}
+{"event": "step_end", "grad_norm": 1.42599356174469, "iter": 133, "loss": 1.25242280960083, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 134, "step_time_sec": 0.08962, "wall": 1796749532.4422553}
+{"attempt": 105, "committed": 134, "event": "step_start", "global_start": 1072, "iter": 134, "wall": 1796749532.4482973}
+{"event": "step_end", "grad_norm": 1.091242790222168, "iter": 134, "loss": 1.0649237632751465, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 135, "step_time_sec": 0.049902, "wall": 1796749532.505322}
+{"attempt": 106, "committed": 135, "event": "step_start", "global_start": 1080, "iter": 135, "wall": 1796749532.5149956}
+{"event": "step_end", "grad_norm": 0.9124017953872681, "iter": 135, "loss": 0.4272032380104065, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 136, "step_time_sec": 0.02416, "wall": 1796749532.5432484}
+{"attempt": 107, "committed": 136, "event": "step_start", "global_start": 1088, "iter": 136, "wall": 1796749532.5504258}
+{"event": "step_end", "grad_norm": 1.30341374874115, "iter": 136, "loss": 0.5454351902008057, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 137, "step_time_sec": 0.063712, "wall": 1796749532.6191819}
+{"attempt": 108, "committed": 137, "event": "step_start", "global_start": 1096, "iter": 137, "wall": 1796749532.6264422}
+{"event": "step_end", "grad_norm": 1.3622872829437256, "iter": 137, "loss": 0.9063209295272827, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 138, "step_time_sec": 0.079893, "wall": 1796749532.7114093}
+{"attempt": 109, "committed": 138, "event": "step_start", "global_start": 1104, "iter": 138, "wall": 1796749532.7164116}
+{"event": "step_end", "grad_norm": 1.1589901447296143, "iter": 138, "loss": 1.2513675689697266, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 139, "step_time_sec": 0.079763, "wall": 1796749532.8072927}
+{"attempt": 110, "committed": 139, "event": "step_start", "global_start": 1112, "iter": 139, "wall": 1796749532.822133}
+{"event": "step_end", "grad_norm": 1.2235455513000488, "iter": 139, "loss": 1.0690512657165527, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 140, "step_time_sec": 0.031428, "wall": 1796749532.8557682}
+{"attempt": 111, "committed": 140, "event": "step_start", "global_start": 1120, "iter": 140, "wall": 1796749532.8650277}
+{"event": "step_end", "grad_norm": 1.0282630920410156, "iter": 140, "loss": 0.8228693008422852, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 141, "step_time_sec": 0.031643, "wall": 1796749532.9000843}
+{"attempt": 112, "committed": 141, "event": "step_start", "global_start": 1128, "iter": 141, "wall": 1796749532.9066834}
+{"event": "step_end", "grad_norm": 0.96133953332901, "iter": 141, "loss": 0.9009906053543091, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 142, "step_time_sec": 0.050144, "wall": 1796749532.9729273}
+{"attempt": 113, "committed": 142, "event": "step_start", "global_start": 1136, "iter": 142, "wall": 1796749532.9814103}
+{"event": "step_end", "grad_norm": 1.1621065139770508, "iter": 142, "loss": 0.6816158294677734, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 143, "step_time_sec": 0.025046, "wall": 1796749533.0094862}
+{"attempt": 114, "committed": 143, "event": "step_start", "global_start": 1144, "iter": 143, "wall": 1796749533.0181305}
+{"event": "step_end", "grad_norm": 1.0156525373458862, "iter": 143, "loss": 0.6385668516159058, "rank": 0, "rss_kb": 367856, "scale": 1.0, "step": 144, "step_time_sec": 0.071962, "wall": 1796749533.100187}
+{"attempt": 115, "committed": 144, "event": "step_start", "global_start": 1152, "iter": 144, "wall": 1796749533.1043108}
+{"event": "step_end", "grad_norm": 1.1463264226913452, "iter": 144, "loss": 1.0692394971847534, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 145, "step_time_sec": 0.092709, "wall": 1796749533.202179}
+{"attempt": 116, "committed": 145, "event": "step_start", "global_start": 1160, "iter": 145, "wall": 1796749533.206741}
+{"event": "step_end", "grad_norm": 1.1699477434158325, "iter": 145, "loss": 0.8623619675636292, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 146, "step_time_sec": 0.0675, "wall": 1796749533.2789433}
+{"attempt": 117, "committed": 146, "event": "step_start", "global_start": 1168, "iter": 146, "wall": 1796749533.2834022}
+{"event": "step_end", "grad_norm": 1.189693808555603, "iter": 146, "loss": 1.0686427354812622, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 147, "step_time_sec": 0.045391, "wall": 1796749533.3323166}
+{"attempt": 118, "committed": 147, "event": "step_start", "global_start": 1176, "iter": 147, "wall": 1796749533.3367138}
+{"event": "step_end", "grad_norm": 1.0784910917282104, "iter": 147, "loss": 1.0394989252090454, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 148, "step_time_sec": 0.032218, "wall": 1796749533.370946}
+{"attempt": 119, "committed": 148, "event": "step_start", "global_start": 1184, "iter": 148, "wall": 1796749533.378092}
+{"event": "step_end", "grad_norm": 1.1139670610427856, "iter": 148, "loss": 0.7630978226661682, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 149, "step_time_sec": 0.056885, "wall": 1796749533.4465911}
+{"attempt": 120, "committed": 149, "event": "step_start", "global_start": 1192, "iter": 149, "wall": 1796749533.4669855}
+{"event": "step_end", "grad_norm": 1.0432912111282349, "iter": 149, "loss": 0.8027170896530151, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 150, "step_time_sec": 0.035789, "wall": 1796749533.5092974}
+{"attempt": 121, "committed": 150, "event": "step_start", "global_start": 1200, "iter": 150, "wall": 1796749533.5215333}
+{"event": "step_end", "grad_norm": 1.1569017171859741, "iter": 150, "loss": 1.1373666524887085, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 151, "step_time_sec": 0.068731, "wall": 1796749533.5930338}
+{"attempt": 122, "committed": 151, "event": "step_start", "global_start": 1208, "iter": 151, "wall": 1796749533.6014056}
+{"event": "step_end", "grad_norm": 0.9324204325675964, "iter": 151, "loss": 0.8058211207389832, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 152, "step_time_sec": 0.025271, "wall": 1796749533.6319692}
+{"attempt": 123, "committed": 152, "event": "step_start", "global_start": 1216, "iter": 152, "wall": 1796749533.6384113}
+{"event": "step_end", "grad_norm": 1.8903425931930542, "iter": 152, "loss": 0.741607666015625, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 153, "step_time_sec": 0.028206, "wall": 1796749533.669649}
+{"attempt": 124, "committed": 153, "event": "step_start", "global_start": 1224, "iter": 153, "wall": 1796749533.6744223}
+{"event": "step_end", "grad_norm": 1.4037843942642212, "iter": 153, "loss": 0.8217384815216064, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 154, "step_time_sec": 0.027853, "wall": 1796749533.7086976}
+{"attempt": 125, "committed": 154, "event": "step_start", "global_start": 1232, "iter": 154, "wall": 1796749533.7188952}
+{"event": "step_end", "grad_norm": 1.3454548120498657, "iter": 154, "loss": 0.6260948181152344, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 155, "step_time_sec": 0.041073, "wall": 1796749533.7640383}
+{"attempt": 126, "committed": 155, "event": "step_start", "global_start": 1240, "iter": 155, "wall": 1796749533.7754087}
+{"event": "step_end", "grad_norm": 1.209072232246399, "iter": 155, "loss": 0.6961696147918701, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 156, "step_time_sec": 0.03747, "wall": 1796749533.8158543}
+{"attempt": 127, "committed": 156, "event": "step_start", "global_start": 1248, "iter": 156, "wall": 1796749533.8216665}
+{"event": "step_end", "grad_norm": 1.126168131828308, "iter": 156, "loss": 1.1235469579696655, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 157, "step_time_sec": 0.057193, "wall": 1796749533.8821514}
+{"attempt": 128, "committed": 157, "event": "step_start", "global_start": 1256, "iter": 157, "wall": 1796749533.8893445}
+{"event": "step_end", "grad_norm": 1.372060775756836, "iter": 157, "loss": 0.9906477332115173, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 158, "step_time_sec": 0.120083, "wall": 1796749534.0152676}
+{"attempt": 129, "committed": 158, "event": "step_start", "global_start": 1264, "iter": 158, "wall": 1796749534.0214913}
+{"event": "step_end", "grad_norm": 1.2825623750686646, "iter": 158, "loss": 1.0279642343521118, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 159, "step_time_sec": 0.079576, "wall": 1796749534.104231}
+{"attempt": 130, "committed": 159, "event": "step_start", "global_start": 1272, "iter": 159, "wall": 1796749534.1136303}
+{"event": "step_end", "grad_norm": 1.2792961597442627, "iter": 159, "loss": 0.5579692125320435, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 160, "step_time_sec": 0.047982, "wall": 1796749534.1639888}
+{"attempt": 131, "committed": 160, "event": "step_start", "global_start": 1280, "iter": 160, "wall": 1796749534.1776655}
+{"event": "step_end", "grad_norm": 1.2005207538604736, "iter": 160, "loss": 0.5492694973945618, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 161, "step_time_sec": 0.056895, "wall": 1796749534.24242}
+{"attempt": 132, "committed": 161, "event": "step_start", "global_start": 1288, "iter": 161, "wall": 1796749534.258357}
+{"event": "step_end", "grad_norm": 1.230627417564392, "iter": 161, "loss": 1.0368783473968506, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 162, "step_time_sec": 0.061428, "wall": 1796749534.3229496}
+{"attempt": 133, "committed": 162, "event": "step_start", "global_start": 1296, "iter": 162, "wall": 1796749534.3345888}
+{"event": "step_end", "grad_norm": 1.2425588369369507, "iter": 162, "loss": 0.8822211623191833, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 163, "step_time_sec": 0.033927, "wall": 1796749534.3713439}
+{"attempt": 134, "committed": 163, "event": "step_start", "global_start": 1304, "iter": 163, "wall": 1796749534.3756921}
+{"event": "step_end", "grad_norm": 1.273801326751709, "iter": 163, "loss": 0.4831826686859131, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 164, "step_time_sec": 0.038169, "wall": 1796749534.4180374}
+{"attempt": 135, "committed": 164, "event": "step_start", "global_start": 1312, "iter": 164, "wall": 1796749534.4314024}
+{"event": "step_end", "grad_norm": 1.11562180519104, "iter": 164, "loss": 0.4935068190097809, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 165, "step_time_sec": 0.058273, "wall": 1796749534.495721}
+{"attempt": 136, "committed": 165, "event": "step_start", "global_start": 1320, "iter": 165, "wall": 1796749534.5057163}
+{"event": "step_end", "grad_norm": 1.4942389726638794, "iter": 165, "loss": 0.802472710609436, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 166, "step_time_sec": 0.040166, "wall": 1796749534.550255}
+{"attempt": 137, "committed": 166, "event": "step_start", "global_start": 1328, "iter": 166, "wall": 1796749534.557411}
+{"event": "step_end", "grad_norm": 1.3189373016357422, "iter": 166, "loss": 0.6917921304702759, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 167, "step_time_sec": 0.05823, "wall": 1796749534.6196349}
+{"attempt": 138, "committed": 167, "event": "step_start", "global_start": 1336, "iter": 167, "wall": 1796749534.6269438}
+{"event": "step_end", "grad_norm": 0.9137747287750244, "iter": 167, "loss": 0.41384926438331604, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 168, "step_time_sec": 0.128248, "wall": 1796749534.7618585}
+{"attempt": 139, "committed": 168, "event": "step_start", "global_start": 1344, "iter": 168, "wall": 1796749534.7677069}
+{"event": "step_end", "grad_norm": 1.2453019618988037, "iter": 168, "loss": 0.5485080480575562, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 169, "step_time_sec": 0.039844, "wall": 1796749534.8123653}
+{"attempt": 140, "committed": 169, "event": "step_start", "global_start": 1352, "iter": 169, "wall": 1796749534.8230767}
+{"event": "step_end", "grad_norm": 1.5443270206451416, "iter": 169, "loss": 1.0868899822235107, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 170, "step_time_sec": 0.135571, "wall": 1796749534.9620688}
+{"attempt": 141, "committed": 170, "event": "step_start", "global_start": 1360, "iter": 170, "wall": 1796749534.9734006}
+{"event": "step_end", "grad_norm": 1.2694920301437378, "iter": 170, "loss": 0.8436432480812073, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 171, "step_time_sec": 0.033268, "wall": 1796749535.01209}
+{"attempt": 142, "committed": 171, "event": "step_start", "global_start": 1368, "iter": 171, "wall": 1796749535.0245261}
+{"event": "step_end", "grad_norm": 1.2940773963928223, "iter": 171, "loss": 0.5940468311309814, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 172, "step_time_sec": 0.028799, "wall": 1796749535.056717}
+{"attempt": 143, "committed": 172, "event": "step_start", "global_start": 1376, "iter": 172, "wall": 1796749535.0613081}
+{"event": "step_end", "grad_norm": 1.177484154701233, "iter": 172, "loss": 0.6840544939041138, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 173, "step_time_sec": 0.062682, "wall": 1796749535.1326313}
+{"attempt": 144, "committed": 173, "event": "step_start", "global_start": 1384, "iter": 173, "wall": 1796749535.1413796}
+{"event": "step_end", "grad_norm": 1.5212368965148926, "iter": 173, "loss": 0.6514973044395447, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 174, "step_time_sec": 0.055721, "wall": 1796749535.2016892}
+{"attempt": 145, "committed": 174, "event": "step_start", "global_start": 1392, "iter": 174, "wall": 1796749535.2114131}
+{"event": "step_end", "grad_norm": 1.334775447845459, "iter": 174, "loss": 0.16263161599636078, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 175, "step_time_sec": 0.101266, "wall": 1796749535.3178983}
+{"attempt": 146, "committed": 175, "event": "step_start", "global_start": 1400, "iter": 175, "wall": 1796749535.3293421}
+{"event": "step_end", "grad_norm": 1.3756226301193237, "iter": 175, "loss": 0.47538596391677856, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 176, "step_time_sec": 0.060925, "wall": 1796749535.3974082}
+{"attempt": 147, "committed": 176, "event": "step_start", "global_start": 1408, "iter": 176, "wall": 1796749535.4079745}
+{"event": "step_end", "grad_norm": 0.92458575963974, "iter": 176, "loss": 1.012050986289978, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 177, "step_time_sec": 0.04899, "wall": 1796749535.4614954}
+{"attempt": 148, "committed": 177, "event": "step_start", "global_start": 1416, "iter": 177, "wall": 1796749535.474318}
+{"event": "step_end", "grad_norm": 0.9763829708099365, "iter": 177, "loss": 0.6949979662895203, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 178, "step_time_sec": 0.033033, "wall": 1796749535.5105205}
+{"attempt": 149, "committed": 178, "event": "step_start", "global_start": 1424, "iter": 178, "wall": 1796749535.513536}
+{"event": "step_end", "grad_norm": 1.20754873752594, "iter": 178, "loss": 0.5393924713134766, "rank": 0, "rss_kb": 367860, "scale": 1.0, "step": 179, "step_time_sec": 0.125806, "wall": 1796749535.6562965}
+{"attempt": 150, "committed": 179, "event": "step_start", "global_start": 1432, "iter": 179, "wall": 1796749535.673272}
+{"event": "step_end", "grad_norm": 1.076168417930603, "iter": 179, "loss": 0.6697515249252319, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 180, "step_time_sec": 0.062267, "wall": 1796749535.7387745}
+{"attempt": 151, "committed": 180, "event": "step_start", "global_start": 1440, "iter": 180, "wall": 1796749535.744873}
+{"event": "step_end", "grad_norm": 1.3577971458435059, "iter": 180, "loss": 0.8910676836967468, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 181, "step_time_sec": 0.049032, "wall": 1796749535.800928}
+{"attempt": 152, "committed": 181, "event": "step_start", "global_start": 1448, "iter": 181, "wall": 1796749535.8088574}
+{"event": "step_end", "grad_norm": 1.5313760042190552, "iter": 181, "loss": 0.7499330043792725, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 182, "step_time_sec": 0.081597, "wall": 1796749535.8926766}
+{"attempt": 153, "committed": 182, "event": "step_start", "global_start": 1456, "iter": 182, "wall": 1796749535.8984811}
+{"event": "step_end", "grad_norm": 1.10048246383667, "iter": 182, "loss": 0.8198390603065491, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 183, "step_time_sec": 0.108907, "wall": 1796749536.0096228}
+{"attempt": 154, "committed": 183, "event": "step_start", "global_start": 1464, "iter": 183, "wall": 1796749536.0245435}
+{"event": "step_end", "grad_norm": 2.009354591369629, "iter": 183, "loss": 1.3444045782089233, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 184, "step_time_sec": 0.05032, "wall": 1796749536.0836332}
+{"attempt": 155, "committed": 184, "event": "step_start", "global_start": 1472, "iter": 184, "wall": 1796749536.086405}
+{"event": "step_end", "grad_norm": 1.2172740697860718, "iter": 184, "loss": 1.00749933719635, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 185, "step_time_sec": 0.03352, "wall": 1796749536.1239817}
+{"attempt": 156, "committed": 185, "event": "step_start", "global_start": 1480, "iter": 185, "wall": 1796749536.1293972}
+{"event": "step_end", "grad_norm": 1.3546119928359985, "iter": 185, "loss": 0.7165360450744629, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 186, "step_time_sec": 0.069473, "wall": 1796749536.2021065}
+{"attempt": 157, "committed": 186, "event": "step_start", "global_start": 1488, "iter": 186, "wall": 1796749536.2114336}
+{"event": "step_end", "grad_norm": 1.9217424392700195, "iter": 186, "loss": 1.0268182754516602, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 187, "step_time_sec": 0.056731, "wall": 1796749536.271538}
+{"attempt": 158, "committed": 187, "event": "step_start", "global_start": 1496, "iter": 187, "wall": 1796749536.2776794}
+{"event": "step_end", "grad_norm": 1.4532958269119263, "iter": 187, "loss": 0.7566674947738647, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 188, "step_time_sec": 0.064945, "wall": 1796749536.34815}
+{"attempt": 159, "committed": 188, "event": "step_start", "global_start": 1504, "iter": 188, "wall": 1796749536.3525462}
+{"event": "step_end", "grad_norm": 1.6150662899017334, "iter": 188, "loss": 0.5676425695419312, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 189, "step_time_sec": 0.019111, "wall": 1796749536.3740835}
+{"attempt": 160, "committed": 189, "event": "step_start", "global_start": 1512, "iter": 189, "wall": 1796749536.3795624}
+{"event": "step_end", "grad_norm": 1.5718944072723389, "iter": 189, "loss": 0.4905772805213928, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 190, "step_time_sec": 0.036871, "wall": 1796749536.4187353}
+{"attempt": 161, "committed": 190, "event": "step_start", "global_start": 1520, "iter": 190, "wall": 1796749536.4317648}
+{"event": "step_end", "grad_norm": 1.6750437021255493, "iter": 190, "loss": 0.6425163745880127, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 191, "step_time_sec": 0.038416, "wall": 1796749536.4732893}
+{"attempt": 162, "committed": 191, "event": "step_start", "global_start": 1528, "iter": 191, "wall": 1796749536.480131}
+{"event": "step_end", "grad_norm": 1.4112952947616577, "iter": 191, "loss": 0.4420994818210602, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 192, "step_time_sec": 0.075799, "wall": 1796749536.5618641}
+{"attempt": 163, "committed": 192, "event": "step_start", "global_start": 1536, "iter": 192, "wall": 1796749536.5672636}
+{"event": "step_end", "grad_norm": 2.0566272735595703, "iter": 192, "loss": 0.577541708946228, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 193, "step_time_sec": 0.030007, "wall": 1796749536.6004727}
+{"attempt": 164, "committed": 193, "event": "step_start", "global_start": 1544, "iter": 193, "wall": 1796749536.6076841}
+{"event": "step_end", "grad_norm": 1.256225347518921, "iter": 193, "loss": 0.7310551404953003, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 194, "step_time_sec": 0.029343, "wall": 1796749536.6398454}
+{"attempt": 165, "committed": 194, "event": "step_start", "global_start": 1552, "iter": 194, "wall": 1796749536.6464293}
+{"event": "step_end", "grad_norm": 1.447695016860962, "iter": 194, "loss": 0.48532557487487793, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 195, "step_time_sec": 0.034604, "wall": 1796749536.6845114}
+{"attempt": 166, "committed": 195, "event": "step_start", "global_start": 1560, "iter": 195, "wall": 1796749536.6890726}
+{"event": "step_end", "grad_norm": 1.7815312147140503, "iter": 195, "loss": 0.692140519618988, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 196, "step_time_sec": 0.061122, "wall": 1796749536.7579818}
+{"attempt": 167, "committed": 196, "event": "step_start", "global_start": 1568, "iter": 196, "wall": 1796749536.764399}
+{"event": "step_end", "grad_norm": 1.0394773483276367, "iter": 196, "loss": 0.7255213856697083, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 197, "step_time_sec": 0.034919, "wall": 1796749536.8020177}
+{"attempt": 168, "committed": 197, "event": "step_start", "global_start": 1576, "iter": 197, "wall": 1796749536.8094268}
+{"event": "step_end", "grad_norm": 1.3643378019332886, "iter": 197, "loss": 0.6208347082138062, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 198, "step_time_sec": 0.049515, "wall": 1796749536.8630157}
+{"attempt": 169, "committed": 198, "event": "step_start", "global_start": 1584, "iter": 198, "wall": 1796749536.8724189}
+{"event": "step_end", "grad_norm": 1.3408458232879639, "iter": 198, "loss": 0.38744956254959106, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 199, "step_time_sec": 0.050042, "wall": 1796749536.9298615}
+{"attempt": 170, "committed": 199, "event": "step_start", "global_start": 1592, "iter": 199, "wall": 1796749536.9367836}
+{"event": "step_end", "grad_norm": 1.5225838422775269, "iter": 199, "loss": 0.642121434211731, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 200, "step_time_sec": 0.039859, "wall": 1796749536.9804957}
+{"attempt": 171, "committed": 200, "event": "step_start", "global_start": 1600, "iter": 200, "wall": 1796749536.9925613}
+{"event": "step_end", "grad_norm": 1.0006681680679321, "iter": 200, "loss": 0.4020286798477173, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 201, "step_time_sec": 0.065909, "wall": 1796749537.0651212}
+{"attempt": 172, "committed": 201, "event": "step_start", "global_start": 1608, "iter": 201, "wall": 1796749537.0713918}
+{"event": "step_end", "grad_norm": 1.4302318096160889, "iter": 201, "loss": 0.7729620933532715, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 202, "step_time_sec": 0.08677, "wall": 1796749537.1601927}
+{"attempt": 173, "committed": 202, "event": "step_start", "global_start": 1616, "iter": 202, "wall": 1796749537.1774879}
+{"event": "step_end", "grad_norm": 2.0388262271881104, "iter": 202, "loss": 0.839184045791626, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 203, "step_time_sec": 0.046903, "wall": 1796749537.2279692}
+{"attempt": 174, "committed": 203, "event": "step_start", "global_start": 1624, "iter": 203, "wall": 1796749537.2363698}
+{"event": "step_end", "grad_norm": 0.8514543771743774, "iter": 203, "loss": 0.16933119297027588, "rank": 0, "rss_kb": 367864, "scale": 1.0, "step": 204, "step_time_sec": 0.081046, "wall": 1796749537.3205378}
+{"attempt": 175, "committed": 204, "event": "step_start", "global_start": 1632, "iter": 204, "wall": 1796749537.326653}
+{"event": "step_end", "grad_norm": 1.5685139894485474, "iter": 204, "loss": 0.9653674364089966, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 205, "step_time_sec": 0.04411, "wall": 1796749537.3766158}
+{"attempt": 176, "committed": 205, "event": "step_start", "global_start": 1640, "iter": 205, "wall": 1796749537.3805127}
+{"event": "step_end", "grad_norm": 1.47589910030365, "iter": 205, "loss": 0.5536865592002869, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 206, "step_time_sec": 0.057509, "wall": 1796749537.4440014}
+{"attempt": 177, "committed": 206, "event": "step_start", "global_start": 1648, "iter": 206, "wall": 1796749537.448419}
+{"event": "step_end", "grad_norm": 1.6300650835037231, "iter": 206, "loss": 0.6816471219062805, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 207, "step_time_sec": 0.047181, "wall": 1796749537.4977987}
+{"attempt": 178, "committed": 207, "event": "step_start", "global_start": 1656, "iter": 207, "wall": 1796749537.5055714}
+{"event": "step_end", "grad_norm": 1.4440664052963257, "iter": 207, "loss": 1.0063799619674683, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 208, "step_time_sec": 0.043216, "wall": 1796749537.551762}
+{"attempt": 179, "committed": 208, "event": "step_start", "global_start": 1664, "iter": 208, "wall": 1796749537.558919}
+{"event": "step_end", "grad_norm": 1.4688910245895386, "iter": 208, "loss": 0.4171392321586609, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 209, "step_time_sec": 0.076436, "wall": 1796749537.6408787}
+{"attempt": 180, "committed": 209, "event": "step_start", "global_start": 1672, "iter": 209, "wall": 1796749537.6465075}
+{"event": "step_end", "grad_norm": 1.1888370513916016, "iter": 209, "loss": 0.6107542514801025, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 210, "step_time_sec": 0.077145, "wall": 1796749537.7270641}
+{"attempt": 181, "committed": 210, "event": "step_start", "global_start": 1680, "iter": 210, "wall": 1796749537.7324152}
+{"event": "step_end", "grad_norm": 1.4520411491394043, "iter": 210, "loss": 0.8631831407546997, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 211, "step_time_sec": 0.094872, "wall": 1796749537.8333795}
+{"attempt": 182, "committed": 211, "event": "step_start", "global_start": 1688, "iter": 211, "wall": 1796749537.8464513}
+{"event": "step_end", "grad_norm": 1.607458472251892, "iter": 211, "loss": 0.7889893651008606, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 212, "step_time_sec": 0.040079, "wall": 1796749537.8929255}
+{"attempt": 183, "committed": 212, "event": "step_start", "global_start": 1696, "iter": 212, "wall": 1796749537.9075313}
+{"event": "step_end", "grad_norm": 1.334376573562622, "iter": 212, "loss": 0.27004092931747437, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 213, "step_time_sec": 0.046946, "wall": 1796749537.9594402}
+{"attempt": 184, "committed": 213, "event": "step_start", "global_start": 1704, "iter": 213, "wall": 1796749537.9695153}
+{"event": "step_end", "grad_norm": 1.2324044704437256, "iter": 213, "loss": 0.5641981959342957, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 214, "step_time_sec": 0.081211, "wall": 1796749538.054676}
+{"attempt": 185, "committed": 214, "event": "step_start", "global_start": 1712, "iter": 214, "wall": 1796749538.0606124}
+{"event": "step_end", "grad_norm": 1.4795887470245361, "iter": 214, "loss": 0.5878740549087524, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 215, "step_time_sec": 0.049971, "wall": 1796749538.1130564}
+{"attempt": 186, "committed": 215, "event": "step_start", "global_start": 1720, "iter": 215, "wall": 1796749538.119257}
+{"event": "step_end", "grad_norm": 1.1535793542861938, "iter": 215, "loss": 0.16669997572898865, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 216, "step_time_sec": 0.049962, "wall": 1796749538.1761644}
+{"attempt": 187, "committed": 216, "event": "step_start", "global_start": 1728, "iter": 216, "wall": 1796749538.1850119}
+{"event": "step_end", "grad_norm": 1.8056741952896118, "iter": 216, "loss": 0.9771688580513, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 217, "step_time_sec": 0.025524, "wall": 1796749538.2128322}
+{"attempt": 188, "committed": 217, "event": "step_start", "global_start": 1736, "iter": 217, "wall": 1796749538.216141}
+{"event": "step_end", "grad_norm": 1.7124158143997192, "iter": 217, "loss": 0.3058813214302063, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 218, "step_time_sec": 0.04971, "wall": 1796749538.2678008}
+{"attempt": 189, "committed": 218, "event": "step_start", "global_start": 1744, "iter": 218, "wall": 1796749538.279687}
+{"event": "step_end", "grad_norm": 1.4333914518356323, "iter": 218, "loss": 0.8972870707511902, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 219, "step_time_sec": 0.046903, "wall": 1796749538.3322458}
+{"attempt": 190, "committed": 219, "event": "step_start", "global_start": 1752, "iter": 219, "wall": 1796749538.3408139}
+{"event": "step_end", "grad_norm": 1.4176136255264282, "iter": 219, "loss": 0.5428534150123596, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 220, "step_time_sec": 0.057403, "wall": 1796749538.402853}
+{"attempt": 191, "committed": 220, "event": "step_start", "global_start": 1760, "iter": 220, "wall": 1796749538.4473536}
+{"event": "step_end", "grad_norm": 1.579456090927124, "iter": 220, "loss": 0.3437514901161194, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 221, "step_time_sec": 0.072917, "wall": 1796749538.5290778}
+{"attempt": 192, "committed": 221, "event": "step_start", "global_start": 1768, "iter": 221, "wall": 1796749538.5364401}
+{"event": "step_end", "grad_norm": 1.5245046615600586, "iter": 221, "loss": 0.853965163230896, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 222, "step_time_sec": 0.092462, "wall": 1796749538.6313086}
+{"attempt": 193, "committed": 222, "event": "step_start", "global_start": 1776, "iter": 222, "wall": 1796749538.635746}
+{"event": "step_end", "grad_norm": 1.1202064752578735, "iter": 222, "loss": 0.6052677631378174, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 223, "step_time_sec": 0.05594, "wall": 1796749538.6963856}
+{"attempt": 194, "committed": 223, "event": "step_start", "global_start": 1784, "iter": 223, "wall": 1796749538.7171907}
+{"event": "step_end", "grad_norm": 2.0861902236938477, "iter": 223, "loss": 0.4810802638530731, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 224, "step_time_sec": 0.0475, "wall": 1796749538.7698824}
+{"attempt": 195, "committed": 224, "event": "step_start", "global_start": 1792, "iter": 224, "wall": 1796749538.774134}
+{"event": "step_end", "grad_norm": 2.326885938644409, "iter": 224, "loss": 1.4000499248504639, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 225, "step_time_sec": 0.048293, "wall": 1796749538.8277867}
+{"attempt": 196, "committed": 225, "event": "step_start", "global_start": 1800, "iter": 225, "wall": 1796749538.8348687}
+{"event": "step_end", "grad_norm": 1.632247805595398, "iter": 225, "loss": 0.14646755158901215, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 226, "step_time_sec": 0.048346, "wall": 1796749538.8873754}
+{"attempt": 197, "committed": 226, "event": "step_start", "global_start": 1808, "iter": 226, "wall": 1796749538.9054208}
+{"event": "step_end", "grad_norm": 2.494459629058838, "iter": 226, "loss": 0.40290218591690063, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 227, "step_time_sec": 0.096824, "wall": 1796749539.005099}
+{"attempt": 198, "committed": 227, "event": "step_start", "global_start": 1816, "iter": 227, "wall": 1796749539.0143127}
+{"event": "step_end", "grad_norm": 1.3406729698181152, "iter": 227, "loss": 0.35121774673461914, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 228, "step_time_sec": 0.044468, "wall": 1796749539.0648823}
+{"attempt": 199, "committed": 228, "event": "step_start", "global_start": 1824, "iter": 228, "wall": 1796749539.08462}
+{"event": "step_end", "grad_norm": 1.2963521480560303, "iter": 228, "loss": 0.17499525845050812, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 229, "step_time_sec": 0.095909, "wall": 1796749539.186445}
+{"attempt": 200, "committed": 229, "event": "step_start", "global_start": 1832, "iter": 229, "wall": 1796749539.1958208}
+{"event": "step_end", "grad_norm": 1.3249561786651611, "iter": 229, "loss": 0.16204828023910522, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 230, "step_time_sec": 0.03945, "wall": 1796749539.2400284}
+{"attempt": 201, "committed": 230, "event": "step_start", "global_start": 1840, "iter": 230, "wall": 1796749539.2509987}
+{"event": "step_end", "grad_norm": 1.208230972290039, "iter": 230, "loss": 0.4120728373527527, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 231, "step_time_sec": 0.053556, "wall": 1796749539.3107312}
+{"attempt": 202, "committed": 231, "event": "step_start", "global_start": 1848, "iter": 231, "wall": 1796749539.3145967}
+{"event": "step_end", "grad_norm": 1.920884609222412, "iter": 231, "loss": 0.2328103929758072, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 232, "step_time_sec": 0.059554, "wall": 1796749539.3762627}
+{"attempt": 203, "committed": 232, "event": "step_start", "global_start": 1856, "iter": 232, "wall": 1796749539.3942947}
+{"event": "step_end", "grad_norm": 1.547569751739502, "iter": 232, "loss": 0.9310503005981445, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 233, "step_time_sec": 0.097736, "wall": 1796749539.4956422}
+{"attempt": 204, "committed": 233, "event": "step_start", "global_start": 1864, "iter": 233, "wall": 1796749539.509012}
+{"event": "step_end", "grad_norm": 1.62874436378479, "iter": 233, "loss": 0.39197590947151184, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 234, "step_time_sec": 0.033043, "wall": 1796749539.5483875}
+{"attempt": 205, "committed": 234, "event": "step_start", "global_start": 1872, "iter": 234, "wall": 1796749539.555008}
+{"event": "step_end", "grad_norm": 1.457991600036621, "iter": 234, "loss": 0.591580867767334, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 235, "step_time_sec": 0.069119, "wall": 1796749539.6305544}
+{"attempt": 206, "committed": 235, "event": "step_start", "global_start": 1880, "iter": 235, "wall": 1796749539.6474319}
+{"event": "step_end", "grad_norm": 1.8711363077163696, "iter": 235, "loss": 0.6882184743881226, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 236, "step_time_sec": 0.097167, "wall": 1796749539.749667}
+{"attempt": 207, "committed": 236, "event": "step_start", "global_start": 1888, "iter": 236, "wall": 1796749539.7615063}
+{"event": "step_end", "grad_norm": 1.4100542068481445, "iter": 236, "loss": 0.17762663960456848, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 237, "step_time_sec": 0.048299, "wall": 1796749539.815348}
+{"attempt": 208, "committed": 237, "event": "step_start", "global_start": 1896, "iter": 237, "wall": 1796749539.8257399}
+{"event": "step_end", "grad_norm": 1.1721903085708618, "iter": 237, "loss": 0.574285626411438, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 238, "step_time_sec": 0.060042, "wall": 1796749539.8910782}
+{"attempt": 209, "committed": 238, "event": "step_start", "global_start": 1904, "iter": 238, "wall": 1796749539.9003267}
+{"event": "step_end", "grad_norm": 1.8463293313980103, "iter": 238, "loss": 0.7390850782394409, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 239, "step_time_sec": 0.047546, "wall": 1796749539.9507046}
+{"attempt": 210, "committed": 239, "event": "step_start", "global_start": 1912, "iter": 239, "wall": 1796749539.9581232}
+{"event": "step_end", "grad_norm": 1.6686195135116577, "iter": 239, "loss": 0.3772267699241638, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 240, "step_time_sec": 0.064147, "wall": 1796749540.0282593}
+{"attempt": 211, "committed": 240, "event": "step_start", "global_start": 1920, "iter": 240, "wall": 1796749540.03579}
+{"event": "step_end", "grad_norm": 1.006515622138977, "iter": 240, "loss": 0.32737237215042114, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 241, "step_time_sec": 0.050216, "wall": 1796749540.0906565}
+{"attempt": 212, "committed": 241, "event": "step_start", "global_start": 1928, "iter": 241, "wall": 1796749540.0974412}
+{"event": "step_end", "grad_norm": 1.5073596239089966, "iter": 241, "loss": 0.055331893265247345, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 242, "step_time_sec": 0.042183, "wall": 1796749540.1426387}
+{"attempt": 213, "committed": 242, "event": "step_start", "global_start": 1936, "iter": 242, "wall": 1796749540.1483965}
+{"event": "step_end", "grad_norm": 1.8361035585403442, "iter": 242, "loss": 1.0305896997451782, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 243, "step_time_sec": 0.035999, "wall": 1796749540.1874433}
+{"attempt": 214, "committed": 243, "event": "step_start", "global_start": 1944, "iter": 243, "wall": 1796749540.1991844}
+{"event": "step_end", "grad_norm": 0.8348589539527893, "iter": 243, "loss": 0.04296448454260826, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 244, "step_time_sec": 0.055352, "wall": 1796749540.2583036}
+{"attempt": 215, "committed": 244, "event": "step_start", "global_start": 1952, "iter": 244, "wall": 1796749540.2643502}
+{"event": "step_end", "grad_norm": 1.1189402341842651, "iter": 244, "loss": 0.3981890380382538, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 245, "step_time_sec": 0.036389, "wall": 1796749540.3039215}
+{"attempt": 216, "committed": 245, "event": "step_start", "global_start": 1960, "iter": 245, "wall": 1796749540.3127775}
+{"event": "step_end", "grad_norm": 1.3951956033706665, "iter": 245, "loss": 0.3240179419517517, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 246, "step_time_sec": 0.072777, "wall": 1796749540.3922484}
+{"attempt": 217, "committed": 246, "event": "step_start", "global_start": 1968, "iter": 246, "wall": 1796749540.3961868}
+{"event": "step_end", "grad_norm": 1.059452772140503, "iter": 246, "loss": 0.5188983678817749, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 247, "step_time_sec": 0.047144, "wall": 1796749540.449677}
+{"attempt": 218, "committed": 247, "event": "step_start", "global_start": 1976, "iter": 247, "wall": 1796749540.456012}
+{"event": "step_end", "grad_norm": 1.6193010807037354, "iter": 247, "loss": 0.5798695683479309, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 248, "step_time_sec": 0.063259, "wall": 1796749540.5234718}
+{"attempt": 219, "committed": 248, "event": "step_start", "global_start": 1984, "iter": 248, "wall": 1796749540.5293376}
+{"event": "step_end", "grad_norm": 1.313227653503418, "iter": 248, "loss": 0.26241058111190796, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 249, "step_time_sec": 0.024464, "wall": 1796749540.555853}
+{"attempt": 220, "committed": 249, "event": "step_start", "global_start": 1992, "iter": 249, "wall": 1796749540.560406}
+{"event": "step_end", "grad_norm": 1.4278814792633057, "iter": 249, "loss": 0.024377021938562393, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 250, "step_time_sec": 0.074521, "wall": 1796749540.6378686}
+{"attempt": 221, "committed": 250, "event": "step_start", "global_start": 2000, "iter": 250, "wall": 1796749540.6418076}
+{"event": "step_end", "grad_norm": 1.0166804790496826, "iter": 250, "loss": 0.21517261862754822, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 251, "step_time_sec": 0.040395, "wall": 1796749540.6848502}
+{"attempt": 222, "committed": 251, "event": "step_start", "global_start": 2008, "iter": 251, "wall": 1796749540.6929424}
+{"event": "step_end", "grad_norm": 1.6148508787155151, "iter": 251, "loss": 0.35964956879615784, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 252, "step_time_sec": 0.143834, "wall": 1796749540.8420033}
+{"attempt": 223, "committed": 252, "event": "step_start", "global_start": 2016, "iter": 252, "wall": 1796749540.8544822}
+{"event": "step_end", "grad_norm": 1.021649718284607, "iter": 252, "loss": 0.3000956177711487, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 253, "step_time_sec": 0.042924, "wall": 1796749540.9004786}
+{"attempt": 224, "committed": 253, "event": "step_start", "global_start": 2024, "iter": 253, "wall": 1796749540.918453}
+{"event": "step_end", "grad_norm": 1.1487271785736084, "iter": 253, "loss": 0.3060540556907654, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 254, "step_time_sec": 0.06069, "wall": 1796749540.9822357}
+{"attempt": 225, "committed": 254, "event": "step_start", "global_start": 2032, "iter": 254, "wall": 1796749540.9980302}
+{"event": "step_end", "grad_norm": 0.7772282361984253, "iter": 254, "loss": 0.20943328738212585, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 255, "step_time_sec": 0.057983, "wall": 1796749541.060651}
+{"attempt": 226, "committed": 255, "event": "step_start", "global_start": 2040, "iter": 255, "wall": 1796749541.0944836}
+{"event": "step_end", "grad_norm": 1.0166103839874268, "iter": 255, "loss": 0.27108117938041687, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 256, "step_time_sec": 0.111048, "wall": 1796749541.2101548}
+{"attempt": 227, "committed": 256, "event": "step_start", "global_start": 2048, "iter": 256, "wall": 1796749541.2156043}
+{"event": "step_end", "grad_norm": 1.657677412033081, "iter": 256, "loss": 0.4946287274360657, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 257, "step_time_sec": 0.049895, "wall": 1796749541.2813134}
+{"attempt": 228, "committed": 257, "event": "step_start", "global_start": 2056, "iter": 257, "wall": 1796749541.287994}
+{"event": "step_end", "grad_norm": 1.0874124765396118, "iter": 257, "loss": 0.007439462933689356, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 258, "step_time_sec": 0.029577, "wall": 1796749541.32456}
+{"attempt": 229, "committed": 258, "event": "step_start", "global_start": 2064, "iter": 258, "wall": 1796749541.3394816}
+{"event": "step_end", "grad_norm": 0.8303408622741699, "iter": 258, "loss": 0.287891149520874, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 259, "step_time_sec": 0.045817, "wall": 1796749541.3874993}
+{"attempt": 230, "committed": 259, "event": "step_start", "global_start": 2072, "iter": 259, "wall": 1796749541.4004805}
+{"event": "step_end", "grad_norm": 1.5256454944610596, "iter": 259, "loss": 0.6472288370132446, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 260, "step_time_sec": 0.059612, "wall": 1796749541.4635148}
+{"attempt": 231, "committed": 260, "event": "step_start", "global_start": 2080, "iter": 260, "wall": 1796749541.472445}
+{"event": "step_end", "grad_norm": 1.3726915121078491, "iter": 260, "loss": 0.7870393991470337, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 261, "step_time_sec": 0.045897, "wall": 1796749541.521067}
+{"attempt": 232, "committed": 261, "event": "step_start", "global_start": 2088, "iter": 261, "wall": 1796749541.535108}
+{"event": "step_end", "grad_norm": 1.4757068157196045, "iter": 261, "loss": 0.4438958764076233, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 262, "step_time_sec": 0.052526, "wall": 1796749541.5908117}
+{"attempt": 233, "committed": 262, "event": "step_start", "global_start": 2096, "iter": 262, "wall": 1796749541.597408}
+{"event": "step_end", "grad_norm": 1.9047224521636963, "iter": 262, "loss": 0.5440961122512817, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 263, "step_time_sec": 0.044482, "wall": 1796749541.6458845}
+{"attempt": 234, "committed": 263, "event": "step_start", "global_start": 2104, "iter": 263, "wall": 1796749541.665575}
+{"event": "step_end", "grad_norm": 1.677018404006958, "iter": 263, "loss": 0.4669535160064697, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 264, "step_time_sec": 0.058136, "wall": 1796749541.7266564}
+{"attempt": 235, "committed": 264, "event": "step_start", "global_start": 2112, "iter": 264, "wall": 1796749541.7410002}
+{"event": "step_end", "grad_norm": 1.746909737586975, "iter": 264, "loss": 0.5303307771682739, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 265, "step_time_sec": 0.053673, "wall": 1796749541.802144}
+{"attempt": 236, "committed": 265, "event": "step_start", "global_start": 2120, "iter": 265, "wall": 1796749541.808429}
+{"event": "step_end", "grad_norm": 1.6001200675964355, "iter": 265, "loss": 0.3891921937465668, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 266, "step_time_sec": 0.069548, "wall": 1796749541.8830142}
+{"attempt": 237, "committed": 266, "event": "step_start", "global_start": 2128, "iter": 266, "wall": 1796749541.8894289}
+{"event": "step_end", "grad_norm": 1.3702081441879272, "iter": 266, "loss": 0.6214622259140015, "rank": 0, "rss_kb": 367868, "scale": 1.0, "step": 267, "step_time_sec": 0.057959, "wall": 1796749541.950021}
+{"attempt": 238, "committed": 267, "event": "step_start", "global_start": 2136, "iter": 267, "wall": 1796749541.9528415}
+{"event": "step_end", "grad_norm": 3.364673137664795, "iter": 267, "loss": 1.0839554071426392, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 268, "step_time_sec": 0.109082, "wall": 1796749542.064728}
+{"attempt": 239, "committed": 268, "event": "step_start", "global_start": 2144, "iter": 268, "wall": 1796749542.075408}
+{"event": "step_end", "grad_norm": 1.8473200798034668, "iter": 268, "loss": 0.5087742209434509, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 269, "step_time_sec": 0.062454, "wall": 1796749542.146008}
+{"attempt": 240, "committed": 269, "event": "step_start", "global_start": 2152, "iter": 269, "wall": 1796749542.1484463}
+{"event": "step_end", "grad_norm": 1.44893217086792, "iter": 269, "loss": 0.34752321243286133, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 270, "step_time_sec": 0.027274, "wall": 1796749542.180708}
+{"attempt": 241, "committed": 270, "event": "step_start", "global_start": 2160, "iter": 270, "wall": 1796749542.1918972}
+{"event": "step_end", "grad_norm": 1.532532811164856, "iter": 270, "loss": 0.3225398063659668, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 271, "step_time_sec": 0.047993, "wall": 1796749542.2484844}
+{"attempt": 242, "committed": 271, "event": "step_start", "global_start": 2168, "iter": 271, "wall": 1796749542.255891}
+{"event": "step_end", "grad_norm": 1.2487640380859375, "iter": 271, "loss": 0.11200924962759018, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 272, "step_time_sec": 0.120739, "wall": 1796749542.4007075}
+{"attempt": 243, "committed": 272, "event": "step_start", "global_start": 2176, "iter": 272, "wall": 1796749542.4097621}
+{"event": "step_end", "grad_norm": 1.5714428424835205, "iter": 272, "loss": 0.2615374028682709, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 273, "step_time_sec": 0.056082, "wall": 1796749542.4743464}
+{"attempt": 244, "committed": 273, "event": "step_start", "global_start": 2184, "iter": 273, "wall": 1796749542.4868457}
+{"event": "step_end", "grad_norm": 1.2466108798980713, "iter": 273, "loss": 0.1717420071363449, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 274, "step_time_sec": 0.055206, "wall": 1796749542.5521953}
+{"attempt": 245, "committed": 274, "event": "step_start", "global_start": 2192, "iter": 274, "wall": 1796749542.560892}
+{"event": "step_end", "grad_norm": 1.5480526685714722, "iter": 274, "loss": 0.4241762161254883, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 275, "step_time_sec": 0.057637, "wall": 1796749542.625108}
+{"attempt": 246, "committed": 275, "event": "step_start", "global_start": 2200, "iter": 275, "wall": 1796749542.6273131}
+{"event": "step_end", "grad_norm": 1.5296885967254639, "iter": 275, "loss": 0.18607982993125916, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 276, "step_time_sec": 0.067828, "wall": 1796749542.6992881}
+{"attempt": 247, "committed": 276, "event": "step_start", "global_start": 2208, "iter": 276, "wall": 1796749542.7068315}
+{"event": "step_end", "grad_norm": 1.0549050569534302, "iter": 276, "loss": 0.8753331899642944, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 277, "step_time_sec": 0.027557, "wall": 1796749542.741016}
+{"attempt": 248, "committed": 277, "event": "step_start", "global_start": 2216, "iter": 277, "wall": 1796749542.7444367}
+{"event": "step_end", "grad_norm": 1.7268614768981934, "iter": 277, "loss": 0.6461622714996338, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 278, "step_time_sec": 0.050696, "wall": 1796749542.7991338}
+{"attempt": 249, "committed": 278, "event": "step_start", "global_start": 2224, "iter": 278, "wall": 1796749542.8067412}
+{"event": "step_end", "grad_norm": 1.7277007102966309, "iter": 278, "loss": 0.7023018598556519, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 279, "step_time_sec": 0.033042, "wall": 1796749542.8434987}
+{"attempt": 250, "committed": 279, "event": "step_start", "global_start": 2232, "iter": 279, "wall": 1796749542.8464851}
+{"event": "step_end", "grad_norm": 1.4109278917312622, "iter": 279, "loss": 0.3681570589542389, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 280, "step_time_sec": 0.07085, "wall": 1796749542.9204364}
+{"attempt": 251, "committed": 280, "event": "step_start", "global_start": 2240, "iter": 280, "wall": 1796749542.9259102}
+{"event": "step_end", "grad_norm": 0.9013832211494446, "iter": 280, "loss": 0.29013240337371826, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 281, "step_time_sec": 0.027138, "wall": 1796749542.9589322}
+{"attempt": 252, "committed": 281, "event": "step_start", "global_start": 2248, "iter": 281, "wall": 1796749542.9614038}
+{"event": "step_end", "grad_norm": 1.426503300666809, "iter": 281, "loss": 0.0380835235118866, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 282, "step_time_sec": 0.056122, "wall": 1796749543.0280375}
+{"attempt": 253, "committed": 282, "event": "step_start", "global_start": 2256, "iter": 282, "wall": 1796749543.0334227}
+{"event": "step_end", "grad_norm": 1.7223097085952759, "iter": 282, "loss": 0.33184289932250977, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 283, "step_time_sec": 0.076085, "wall": 1796749543.1123075}
+{"attempt": 254, "committed": 283, "event": "step_start", "global_start": 2264, "iter": 283, "wall": 1796749543.1194937}
+{"event": "step_end", "grad_norm": 1.4646670818328857, "iter": 283, "loss": 0.46345463395118713, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 284, "step_time_sec": 0.057467, "wall": 1796749543.18103}
+{"attempt": 255, "committed": 284, "event": "step_start", "global_start": 2272, "iter": 284, "wall": 1796749543.184421}
+{"event": "step_end", "grad_norm": 1.7856565713882446, "iter": 284, "loss": 0.8120284080505371, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 285, "step_time_sec": 0.078734, "wall": 1796749543.2661936}
+{"attempt": 256, "committed": 285, "event": "step_start", "global_start": 2280, "iter": 285, "wall": 1796749543.2744303}
+{"event": "step_end", "grad_norm": 0.758296012878418, "iter": 285, "loss": 0.36503100395202637, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 286, "step_time_sec": 0.104159, "wall": 1796749543.3816473}
+{"attempt": 257, "committed": 286, "event": "step_start", "global_start": 2288, "iter": 286, "wall": 1796749543.390415}
+{"event": "step_end", "grad_norm": 1.9910472631454468, "iter": 286, "loss": 0.5734567046165466, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 287, "step_time_sec": 0.038225, "wall": 1796749543.4315166}
+{"attempt": 258, "committed": 287, "event": "step_start", "global_start": 2296, "iter": 287, "wall": 1796749543.4364111}
+{"event": "step_end", "grad_norm": 1.256313443183899, "iter": 287, "loss": 0.2594486474990845, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 288, "step_time_sec": 0.076425, "wall": 1796749543.5171492}
+{"attempt": 259, "committed": 288, "event": "step_start", "global_start": 2304, "iter": 288, "wall": 1796749543.5210607}
+{"event": "step_end", "grad_norm": 2.1108739376068115, "iter": 288, "loss": 0.6403369903564453, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 289, "step_time_sec": 0.08396, "wall": 1796749543.6070597}
+{"attempt": 260, "committed": 289, "event": "step_start", "global_start": 2312, "iter": 289, "wall": 1796749543.616757}
+{"event": "step_end", "grad_norm": 1.22885262966156, "iter": 289, "loss": 0.21106693148612976, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 290, "step_time_sec": 0.059967, "wall": 1796749543.6789136}
+{"attempt": 261, "committed": 290, "event": "step_start", "global_start": 2320, "iter": 290, "wall": 1796749543.6821408}
+{"event": "step_end", "grad_norm": 1.0889111757278442, "iter": 290, "loss": 0.5117080211639404, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 291, "step_time_sec": 0.063485, "wall": 1796749543.762059}
+{"attempt": 262, "committed": 291, "event": "step_start", "global_start": 2328, "iter": 291, "wall": 1796749543.7725546}
+{"event": "step_end", "grad_norm": 0.3894282579421997, "iter": 291, "loss": 0.011518030427396297, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 292, "step_time_sec": 0.072662, "wall": 1796749543.8491657}
+{"attempt": 263, "committed": 292, "event": "step_start", "global_start": 2336, "iter": 292, "wall": 1796749543.8564339}
+{"event": "step_end", "grad_norm": 1.4825007915496826, "iter": 292, "loss": 0.06457705050706863, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 293, "step_time_sec": 0.045994, "wall": 1796749543.9069781}
+{"attempt": 264, "committed": 293, "event": "step_start", "global_start": 2344, "iter": 293, "wall": 1796749543.9264529}
+{"event": "step_end", "grad_norm": 1.572802186012268, "iter": 293, "loss": 0.057581305503845215, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 294, "step_time_sec": 0.082957, "wall": 1796749544.01748}
+{"attempt": 265, "committed": 294, "event": "step_start", "global_start": 2352, "iter": 294, "wall": 1796749544.0250876}
+{"event": "step_end", "grad_norm": 1.1233869791030884, "iter": 294, "loss": 0.43492043018341064, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 295, "step_time_sec": 0.043768, "wall": 1796749544.0742557}
+{"attempt": 266, "committed": 295, "event": "step_start", "global_start": 2360, "iter": 295, "wall": 1796749544.0832093}
+{"event": "step_end", "grad_norm": 2.1247856616973877, "iter": 295, "loss": 0.4052095413208008, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 296, "step_time_sec": 0.042173, "wall": 1796749544.1314414}
+{"attempt": 267, "committed": 296, "event": "step_start", "global_start": 2368, "iter": 296, "wall": 1796749544.143847}
+{"event": "step_end", "grad_norm": 2.4235589504241943, "iter": 296, "loss": 0.008257186971604824, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 297, "step_time_sec": 0.045703, "wall": 1796749544.1932945}
+{"attempt": 268, "committed": 297, "event": "step_start", "global_start": 2376, "iter": 297, "wall": 1796749544.197922}
+{"event": "step_end", "grad_norm": 2.0721323490142822, "iter": 297, "loss": 0.20068006217479706, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 298, "step_time_sec": 0.058027, "wall": 1796749544.2597806}
+{"attempt": 269, "committed": 298, "event": "step_start", "global_start": 2384, "iter": 298, "wall": 1796749544.265013}
+{"event": "step_end", "grad_norm": 1.3384981155395508, "iter": 298, "loss": 0.15603642165660858, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 299, "step_time_sec": 0.087946, "wall": 1796749544.3575253}
+{"attempt": 270, "committed": 299, "event": "step_start", "global_start": 2392, "iter": 299, "wall": 1796749544.3654153}
+{"event": "step_end", "grad_norm": 1.2653954029083252, "iter": 299, "loss": 0.005922661628574133, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 300, "step_time_sec": 0.035472, "wall": 1796749544.4045236}
+{"attempt": 271, "committed": 300, "event": "step_start", "global_start": 2400, "iter": 300, "wall": 1796749544.4096096}
+{"event": "step_end", "grad_norm": 1.6857974529266357, "iter": 300, "loss": 0.019075334072113037, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 301, "step_time_sec": 0.043486, "wall": 1796749544.4580226}
+{"attempt": 272, "committed": 301, "event": "step_start", "global_start": 2408, "iter": 301, "wall": 1796749544.4627457}
+{"event": "step_end", "grad_norm": 1.8375639915466309, "iter": 301, "loss": 0.24248214066028595, "rank": 0, "rss_kb": 367872, "scale": 1.0, "step": 302, "step_time_sec": 0.043526, "wall": 1796749544.5130367}
+{"attempt": 273, "committed": 302, "event": "step_start", "global_start": 2416, "iter": 302, "wall": 1796749544.5213997}
+{"event": "step_end", "grad_norm": 1.4154893159866333, "iter": 302, "loss": 0.9644243717193604, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 303, "step_time_sec": 0.031267, "wall": 1796749544.5597413}
+{"attempt": 274, "committed": 303, "event": "step_start", "global_start": 2424, "iter": 303, "wall": 1796749544.5729938}
+{"event": "step_end", "grad_norm": 1.9158170223236084, "iter": 303, "loss": 0.24003180861473083, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 304, "step_time_sec": 0.058359, "wall": 1796749544.6348476}
+{"attempt": 275, "committed": 304, "event": "step_start", "global_start": 2432, "iter": 304, "wall": 1796749544.6451728}
+{"event": "step_end", "grad_norm": 1.2627077102661133, "iter": 304, "loss": 0.29970982670783997, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 305, "step_time_sec": 0.03043, "wall": 1796749544.6839495}
+{"attempt": 276, "committed": 305, "event": "step_start", "global_start": 2440, "iter": 305, "wall": 1796749544.6933815}
+{"event": "step_end", "grad_norm": 1.2462687492370605, "iter": 305, "loss": 0.404504656791687, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 306, "step_time_sec": 0.031564, "wall": 1796749544.7309778}
+{"attempt": 277, "committed": 306, "event": "step_start", "global_start": 2448, "iter": 306, "wall": 1796749544.7393994}
+{"event": "step_end", "grad_norm": 1.3913414478302002, "iter": 306, "loss": 0.11466190963983536, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 307, "step_time_sec": 0.049285, "wall": 1796749544.7938278}
+{"attempt": 278, "committed": 307, "event": "step_start", "global_start": 2456, "iter": 307, "wall": 1796749544.7994735}
+{"event": "step_end", "grad_norm": 0.9641196727752686, "iter": 307, "loss": 0.32538384199142456, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 308, "step_time_sec": 0.075322, "wall": 1796749544.878179}
+{"attempt": 279, "committed": 308, "event": "step_start", "global_start": 2464, "iter": 308, "wall": 1796749544.8807108}
+{"event": "step_end", "grad_norm": 1.6675386428833008, "iter": 308, "loss": 0.21836748719215393, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 309, "step_time_sec": 0.036966, "wall": 1796749544.9234147}
+{"attempt": 280, "committed": 309, "event": "step_start", "global_start": 2472, "iter": 309, "wall": 1796749544.9276073}
+{"event": "step_end", "grad_norm": 1.2427746057510376, "iter": 309, "loss": 0.473908007144928, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 310, "step_time_sec": 0.063753, "wall": 1796749544.9982421}
+{"attempt": 281, "committed": 310, "event": "step_start", "global_start": 2480, "iter": 310, "wall": 1796749545.003878}
+{"event": "step_end", "grad_norm": 1.8227403163909912, "iter": 310, "loss": 0.21076041460037231, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 311, "step_time_sec": 0.043672, "wall": 1796749545.050081}
+{"attempt": 282, "committed": 311, "event": "step_start", "global_start": 2488, "iter": 311, "wall": 1796749545.0548017}
+{"event": "step_end", "grad_norm": 1.0604263544082642, "iter": 311, "loss": 0.16282108426094055, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 312, "step_time_sec": 0.105735, "wall": 1796749545.1675596}
+{"attempt": 283, "committed": 312, "event": "step_start", "global_start": 2496, "iter": 312, "wall": 1796749545.1714423}
+{"event": "step_end", "grad_norm": 1.6837013959884644, "iter": 312, "loss": 0.5776225924491882, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 313, "step_time_sec": 0.069571, "wall": 1796749545.2439954}
+{"attempt": 284, "committed": 313, "event": "step_start", "global_start": 2504, "iter": 313, "wall": 1796749545.2485166}
+{"event": "step_end", "grad_norm": 2.1376378536224365, "iter": 313, "loss": 0.2941006124019623, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 314, "step_time_sec": 0.046025, "wall": 1796749545.2985241}
+{"attempt": 285, "committed": 314, "event": "step_start", "global_start": 2512, "iter": 314, "wall": 1796749545.3044057}
+{"event": "step_end", "grad_norm": 0.7316411137580872, "iter": 314, "loss": 0.10988396406173706, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 315, "step_time_sec": 0.078331, "wall": 1796749545.385403}
+{"attempt": 286, "committed": 315, "event": "step_start", "global_start": 2520, "iter": 315, "wall": 1796749545.391933}
+{"event": "step_end", "grad_norm": 2.475301504135132, "iter": 315, "loss": 0.35123196244239807, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 316, "step_time_sec": 0.044424, "wall": 1796749545.4448714}
+{"attempt": 287, "committed": 316, "event": "step_start", "global_start": 2528, "iter": 316, "wall": 1796749545.4490387}
+{"event": "step_end", "grad_norm": 1.8717701435089111, "iter": 316, "loss": 0.951162576675415, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 317, "step_time_sec": 0.028247, "wall": 1796749545.4797413}
+{"attempt": 288, "committed": 317, "event": "step_start", "global_start": 2536, "iter": 317, "wall": 1796749545.4882727}
+{"event": "step_end", "grad_norm": 1.0686861276626587, "iter": 317, "loss": 0.01960667409002781, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 318, "step_time_sec": 0.0413, "wall": 1796749545.5328982}
+{"attempt": 289, "committed": 318, "event": "step_start", "global_start": 2544, "iter": 318, "wall": 1796749545.536413}
+{"event": "step_end", "grad_norm": 1.2082768678665161, "iter": 318, "loss": 0.19230611622333527, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 319, "step_time_sec": 0.034666, "wall": 1796749545.5761135}
+{"attempt": 290, "committed": 319, "event": "step_start", "global_start": 2552, "iter": 319, "wall": 1796749545.5838552}
+{"event": "step_end", "grad_norm": 1.5254982709884644, "iter": 319, "loss": 0.01664617471396923, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 320, "step_time_sec": 0.046222, "wall": 1796749545.6368136}
+{"attempt": 291, "committed": 320, "event": "step_start", "global_start": 2560, "iter": 320, "wall": 1796749545.641432}
+{"event": "step_end", "grad_norm": 0.9230400919914246, "iter": 320, "loss": 0.024090919643640518, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 321, "step_time_sec": 0.048189, "wall": 1796749545.6926312}
+{"attempt": 292, "committed": 321, "event": "step_start", "global_start": 2568, "iter": 321, "wall": 1796749545.696389}
+{"event": "step_end", "grad_norm": 2.0414559841156006, "iter": 321, "loss": 0.3264755606651306, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 322, "step_time_sec": 0.07519, "wall": 1796749545.7738917}
+{"attempt": 293, "committed": 322, "event": "step_start", "global_start": 2576, "iter": 322, "wall": 1796749545.7844005}
+{"event": "step_end", "grad_norm": 1.447367787361145, "iter": 322, "loss": 0.6620060205459595, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 323, "step_time_sec": 0.03959, "wall": 1796749545.8341038}
+{"attempt": 294, "committed": 323, "event": "step_start", "global_start": 2584, "iter": 323, "wall": 1796749545.8400512}
+{"event": "step_end", "grad_norm": 1.2986717224121094, "iter": 323, "loss": 0.12172460556030273, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 324, "step_time_sec": 0.03479, "wall": 1796749545.8792377}
+{"attempt": 295, "committed": 324, "event": "step_start", "global_start": 2592, "iter": 324, "wall": 1796749545.8918421}
+{"event": "step_end", "grad_norm": 1.5015007257461548, "iter": 324, "loss": 0.04285968467593193, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 325, "step_time_sec": 0.057097, "wall": 1796749545.953586}
+{"attempt": 296, "committed": 325, "event": "step_start", "global_start": 2600, "iter": 325, "wall": 1796749545.9613886}
+{"event": "step_end", "grad_norm": 1.1711512804031372, "iter": 325, "loss": 0.13865312933921814, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 326, "step_time_sec": 0.037904, "wall": 1796749546.0047712}
+{"attempt": 297, "committed": 326, "event": "step_start", "global_start": 2608, "iter": 326, "wall": 1796749546.0113683}
+{"event": "step_end", "grad_norm": 1.4643375873565674, "iter": 326, "loss": 0.4772016704082489, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 327, "step_time_sec": 0.045111, "wall": 1796749546.058528}
+{"attempt": 298, "committed": 327, "event": "step_start", "global_start": 2616, "iter": 327, "wall": 1796749546.0633593}
+{"event": "step_end", "grad_norm": 1.2261631488800049, "iter": 327, "loss": 0.2662617564201355, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 328, "step_time_sec": 0.035114, "wall": 1796749546.1041875}
+{"attempt": 299, "committed": 328, "event": "step_start", "global_start": 2624, "iter": 328, "wall": 1796749546.109431}
+{"event": "step_end", "grad_norm": 1.7222706079483032, "iter": 328, "loss": 0.41190192103385925, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 329, "step_time_sec": 0.039334, "wall": 1796749546.1555443}
+{"attempt": 300, "committed": 329, "event": "step_start", "global_start": 2632, "iter": 329, "wall": 1796749546.176047}
+{"event": "step_end", "grad_norm": 2.375988006591797, "iter": 329, "loss": 0.16638755798339844, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 330, "step_time_sec": 0.146589, "wall": 1796749546.327112}
+{"attempt": 301, "committed": 330, "event": "step_start", "global_start": 2640, "iter": 330, "wall": 1796749546.3344724}
+{"event": "step_end", "grad_norm": 0.7435760498046875, "iter": 330, "loss": 0.037964921444654465, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 331, "step_time_sec": 0.073217, "wall": 1796749546.4112918}
+{"attempt": 302, "committed": 331, "event": "step_start", "global_start": 2648, "iter": 331, "wall": 1796749546.4174726}
+{"event": "step_end", "grad_norm": 1.318289875984192, "iter": 331, "loss": 0.35623306035995483, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 332, "step_time_sec": 0.033985, "wall": 1796749546.4575925}
+{"attempt": 303, "committed": 332, "event": "step_start", "global_start": 2656, "iter": 332, "wall": 1796749546.4646266}
+{"event": "step_end", "grad_norm": 1.1782841682434082, "iter": 332, "loss": 0.02375182881951332, "rank": 0, "rss_kb": 367876, "scale": 1.0, "step": 333, "step_time_sec": 0.050717, "wall": 1796749546.5184052}
+{"attempt": 304, "committed": 333, "event": "step_start", "global_start": 2664, "iter": 333, "wall": 1796749546.5213983}
+{"event": "step_end", "grad_norm": 1.1850721836090088, "iter": 333, "loss": 0.23829427361488342, "rank": 0, "rss_kb": 367880, "scale": 1.0, "step": 334, "step_time_sec": 0.052871, "wall": 1796749546.5783072}
+{"attempt": 305, "committed": 334, "event": "step_start", "global_start": 2672, "iter": 334, "wall": 1796749546.5854254}
+{"event": "step_end", "grad_norm": 1.7528613805770874, "iter": 334, "loss": 0.06141873821616173, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 335, "step_time_sec": 0.07891, "wall": 1796749546.6683679}
+{"attempt": 306, "committed": 335, "event": "step_start", "global_start": 2680, "iter": 335, "wall": 1796749546.6754038}
+{"event": "step_end", "grad_norm": 1.26388680934906, "iter": 335, "loss": 0.0046583809889853, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 336, "step_time_sec": 0.091196, "wall": 1796749546.7701766}
+{"attempt": 307, "committed": 336, "event": "step_start", "global_start": 2688, "iter": 336, "wall": 1796749546.7808053}
+{"event": "step_end", "grad_norm": 1.8728488683700562, "iter": 336, "loss": 0.4429299235343933, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 337, "step_time_sec": 0.035792, "wall": 1796749546.8202975}
+{"attempt": 308, "committed": 337, "event": "step_start", "global_start": 2696, "iter": 337, "wall": 1796749546.8293762}
+{"event": "step_end", "grad_norm": 1.3634668588638306, "iter": 337, "loss": 0.21595343947410583, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 338, "step_time_sec": 0.050476, "wall": 1796749546.8860126}
+{"attempt": 309, "committed": 338, "event": "step_start", "global_start": 2704, "iter": 338, "wall": 1796749546.8958888}
+{"event": "step_end", "grad_norm": 1.3802911043167114, "iter": 338, "loss": 0.2620021104812622, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 339, "step_time_sec": 0.066658, "wall": 1796749546.96768}
+{"attempt": 310, "committed": 339, "event": "step_start", "global_start": 2712, "iter": 339, "wall": 1796749546.9749906}
+{"event": "step_end", "grad_norm": 1.158726692199707, "iter": 339, "loss": 0.24452537298202515, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 340, "step_time_sec": 0.027174, "wall": 1796749547.008559}
+{"attempt": 311, "committed": 340, "event": "step_start", "global_start": 2720, "iter": 340, "wall": 1796749547.018664}
+{"event": "step_end", "grad_norm": 0.6046487092971802, "iter": 340, "loss": 0.018612952902913094, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 341, "step_time_sec": 0.044423, "wall": 1796749547.0699847}
+{"attempt": 312, "committed": 341, "event": "step_start", "global_start": 2728, "iter": 341, "wall": 1796749547.0803356}
+{"event": "step_end", "grad_norm": 1.3523168563842773, "iter": 341, "loss": 0.32930782437324524, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 342, "step_time_sec": 0.057906, "wall": 1796749547.1454217}
+{"attempt": 313, "committed": 342, "event": "step_start", "global_start": 2736, "iter": 342, "wall": 1796749547.1519334}
+{"event": "step_end", "grad_norm": 1.677666187286377, "iter": 342, "loss": 0.09187187254428864, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 343, "step_time_sec": 0.048753, "wall": 1796749547.2163224}
+{"attempt": 314, "committed": 343, "event": "step_start", "global_start": 2744, "iter": 343, "wall": 1796749547.2214315}
+{"event": "step_end", "grad_norm": 1.588687777519226, "iter": 343, "loss": 0.3893548846244812, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 344, "step_time_sec": 0.085114, "wall": 1796749547.312606}
+{"attempt": 315, "committed": 344, "event": "step_start", "global_start": 2752, "iter": 344, "wall": 1796749547.3204958}
+{"event": "step_end", "grad_norm": 1.2773292064666748, "iter": 344, "loss": 0.18739521503448486, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 345, "step_time_sec": 0.085176, "wall": 1796749547.4086397}
+{"attempt": 316, "committed": 345, "event": "step_start", "global_start": 2760, "iter": 345, "wall": 1796749547.4124267}
+{"event": "step_end", "grad_norm": 1.3423407077789307, "iter": 345, "loss": 0.4906266927719116, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 346, "step_time_sec": 0.051988, "wall": 1796749547.4684343}
+{"attempt": 317, "committed": 346, "event": "step_start", "global_start": 2768, "iter": 346, "wall": 1796749547.474256}
+{"event": "step_end", "grad_norm": 1.3902024030685425, "iter": 346, "loss": 0.3647282123565674, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 347, "step_time_sec": 0.069755, "wall": 1796749547.5490727}
+{"attempt": 318, "committed": 347, "event": "step_start", "global_start": 2776, "iter": 347, "wall": 1796749547.560453}
+{"event": "step_end", "grad_norm": 1.653416633605957, "iter": 347, "loss": 0.5513701438903809, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 348, "step_time_sec": 0.061769, "wall": 1796749547.6252956}
+{"attempt": 319, "committed": 348, "event": "step_start", "global_start": 2784, "iter": 348, "wall": 1796749547.6305416}
+{"event": "step_end", "grad_norm": 1.2625495195388794, "iter": 348, "loss": 0.10431699454784393, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 349, "step_time_sec": 0.049706, "wall": 1796749547.684655}
+{"attempt": 320, "committed": 349, "event": "step_start", "global_start": 2792, "iter": 349, "wall": 1796749547.6918774}
+{"event": "step_end", "grad_norm": 1.706060767173767, "iter": 349, "loss": 0.47367995977401733, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 350, "step_time_sec": 0.061444, "wall": 1796749547.7569044}
+{"attempt": 321, "committed": 350, "event": "step_start", "global_start": 2800, "iter": 350, "wall": 1796749547.7704706}
+{"event": "step_end", "grad_norm": 1.913883924484253, "iter": 350, "loss": 0.09585444629192352, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 351, "step_time_sec": 0.04394, "wall": 1796749547.8228695}
+{"attempt": 322, "committed": 351, "event": "step_start", "global_start": 2808, "iter": 351, "wall": 1796749547.8283494}
+{"event": "step_end", "grad_norm": 0.8294550776481628, "iter": 351, "loss": 0.15725043416023254, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 352, "step_time_sec": 0.119732, "wall": 1796749547.9619195}
+{"attempt": 323, "committed": 352, "event": "step_start", "global_start": 2816, "iter": 352, "wall": 1796749547.96807}
+{"event": "step_end", "grad_norm": 1.8395692110061646, "iter": 352, "loss": 0.4945334196090698, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 353, "step_time_sec": 0.08846, "wall": 1796749548.0599217}
+{"attempt": 324, "committed": 353, "event": "step_start", "global_start": 2824, "iter": 353, "wall": 1796749548.0691314}
+{"event": "step_end", "grad_norm": 1.6229647397994995, "iter": 353, "loss": 0.1062229722738266, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 354, "step_time_sec": 0.041007, "wall": 1796749548.1146421}
+{"attempt": 325, "committed": 354, "event": "step_start", "global_start": 2832, "iter": 354, "wall": 1796749548.1174066}
+{"event": "step_end", "grad_norm": 1.2338368892669678, "iter": 354, "loss": 0.36815088987350464, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 355, "step_time_sec": 0.064105, "wall": 1796749548.1840863}
+{"attempt": 326, "committed": 355, "event": "step_start", "global_start": 2840, "iter": 355, "wall": 1796749548.1904252}
+{"event": "step_end", "grad_norm": 1.1895599365234375, "iter": 355, "loss": 0.06131228804588318, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 356, "step_time_sec": 0.057533, "wall": 1796749548.2499833}
+{"attempt": 327, "committed": 356, "event": "step_start", "global_start": 2848, "iter": 356, "wall": 1796749548.2521048}
+{"event": "step_end", "grad_norm": 1.5078070163726807, "iter": 356, "loss": 0.059222251176834106, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 357, "step_time_sec": 0.058112, "wall": 1796749548.3139155}
+{"attempt": 328, "committed": 357, "event": "step_start", "global_start": 2856, "iter": 357, "wall": 1796749548.3284948}
+{"event": "step_end", "grad_norm": 0.4942740201950073, "iter": 357, "loss": 0.16003727912902832, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 358, "step_time_sec": 0.053866, "wall": 1796749548.3906012}
+{"attempt": 329, "committed": 358, "event": "step_start", "global_start": 2864, "iter": 358, "wall": 1796749548.4054928}
+{"event": "step_end", "grad_norm": 2.7960896492004395, "iter": 358, "loss": 0.0896158516407013, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 359, "step_time_sec": 0.053795, "wall": 1796749548.4614444}
+{"attempt": 330, "committed": 359, "event": "step_start", "global_start": 2872, "iter": 359, "wall": 1796749548.4733207}
+{"event": "step_end", "grad_norm": 1.6516149044036865, "iter": 359, "loss": 0.6700245141983032, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 360, "step_time_sec": 0.025703, "wall": 1796749548.5166}
+{"attempt": 331, "committed": 360, "event": "step_start", "global_start": 2880, "iter": 360, "wall": 1796749548.5325062}
+{"event": "step_end", "grad_norm": 1.658010721206665, "iter": 360, "loss": 0.009010002948343754, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 361, "step_time_sec": 0.07644, "wall": 1796749548.6118448}
+{"attempt": 332, "committed": 361, "event": "step_start", "global_start": 2888, "iter": 361, "wall": 1796749548.618443}
+{"event": "step_end", "grad_norm": 1.2745845317840576, "iter": 361, "loss": 0.3972681760787964, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 362, "step_time_sec": 0.034816, "wall": 1796749548.6593244}
+{"attempt": 333, "committed": 362, "event": "step_start", "global_start": 2896, "iter": 362, "wall": 1796749548.6654212}
+{"event": "step_end", "grad_norm": 1.1392855644226074, "iter": 362, "loss": 0.5354102849960327, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 363, "step_time_sec": 0.046232, "wall": 1796749548.7150166}
+{"attempt": 334, "committed": 363, "event": "step_start", "global_start": 2904, "iter": 363, "wall": 1796749548.7174015}
+{"event": "step_end", "grad_norm": 1.5119341611862183, "iter": 363, "loss": 0.40768542885780334, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 364, "step_time_sec": 0.051402, "wall": 1796749548.7718508}
+{"attempt": 335, "committed": 364, "event": "step_start", "global_start": 2912, "iter": 364, "wall": 1796749548.7754211}
+{"event": "step_end", "grad_norm": 0.7462049722671509, "iter": 364, "loss": 0.010977592319250107, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 365, "step_time_sec": 0.040062, "wall": 1796749548.8185284}
+{"attempt": 336, "committed": 365, "event": "step_start", "global_start": 2920, "iter": 365, "wall": 1796749548.825711}
+{"event": "step_end", "grad_norm": 1.047443151473999, "iter": 365, "loss": 0.03177989274263382, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 366, "step_time_sec": 0.034672, "wall": 1796749548.8661134}
+{"attempt": 337, "committed": 366, "event": "step_start", "global_start": 2928, "iter": 366, "wall": 1796749548.8724127}
+{"event": "step_end", "grad_norm": 3.0542960166931152, "iter": 366, "loss": 0.5919486284255981, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 367, "step_time_sec": 0.050634, "wall": 1796749548.928434}
+{"attempt": 338, "committed": 367, "event": "step_start", "global_start": 2936, "iter": 367, "wall": 1796749548.9312644}
+{"event": "step_end", "grad_norm": 1.6474794149398804, "iter": 367, "loss": 0.062248654663562775, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 368, "step_time_sec": 0.072334, "wall": 1796749549.0071537}
+{"attempt": 339, "committed": 368, "event": "step_start", "global_start": 2944, "iter": 368, "wall": 1796749549.0184345}
+{"event": "step_end", "grad_norm": 2.165024518966675, "iter": 368, "loss": 0.0204387828707695, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 369, "step_time_sec": 0.05308, "wall": 1796749549.0746772}
+{"attempt": 340, "committed": 369, "event": "step_start", "global_start": 2952, "iter": 369, "wall": 1796749549.0853662}
+{"event": "step_end", "grad_norm": 2.432600736618042, "iter": 369, "loss": 0.20312020182609558, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 370, "step_time_sec": 0.028336, "wall": 1796749549.1167965}
+{"attempt": 341, "committed": 370, "event": "step_start", "global_start": 2960, "iter": 370, "wall": 1796749549.1258538}
+{"event": "step_end", "grad_norm": 1.0952825546264648, "iter": 370, "loss": 0.31622496247291565, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 371, "step_time_sec": 0.075923, "wall": 1796749549.208377}
+{"attempt": 342, "committed": 371, "event": "step_start", "global_start": 2968, "iter": 371, "wall": 1796749549.21898}
+{"event": "step_end", "grad_norm": 1.9607120752334595, "iter": 371, "loss": 0.1183265671133995, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 372, "step_time_sec": 0.064736, "wall": 1796749549.2962441}
+{"attempt": 343, "committed": 372, "event": "step_start", "global_start": 2976, "iter": 372, "wall": 1796749549.3039455}
+{"event": "step_end", "grad_norm": 0.8675752282142639, "iter": 372, "loss": 0.12313578277826309, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 373, "step_time_sec": 0.057733, "wall": 1796749549.3656828}
+{"attempt": 344, "committed": 373, "event": "step_start", "global_start": 2984, "iter": 373, "wall": 1796749549.3701556}
+{"event": "step_end", "grad_norm": 1.839477777481079, "iter": 373, "loss": 0.7631552219390869, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 374, "step_time_sec": 0.058122, "wall": 1796749549.4386394}
+{"attempt": 345, "committed": 374, "event": "step_start", "global_start": 2992, "iter": 374, "wall": 1796749549.4494364}
+{"event": "step_end", "grad_norm": 0.572084903717041, "iter": 374, "loss": 0.011365871876478195, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 375, "step_time_sec": 0.030513, "wall": 1796749549.4820714}
+{"attempt": 346, "committed": 375, "event": "step_start", "global_start": 3000, "iter": 375, "wall": 1796749549.494525}
+{"event": "step_end", "grad_norm": 2.5095303058624268, "iter": 375, "loss": 0.26083892583847046, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 376, "step_time_sec": 0.076164, "wall": 1796749549.5754893}
+{"attempt": 347, "committed": 376, "event": "step_start", "global_start": 3008, "iter": 376, "wall": 1796749549.5833273}
+{"event": "step_end", "grad_norm": 0.6814669370651245, "iter": 376, "loss": 0.11407627165317535, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 377, "step_time_sec": 0.039658, "wall": 1796749549.6307027}
+{"attempt": 348, "committed": 377, "event": "step_start", "global_start": 3016, "iter": 377, "wall": 1796749549.6384308}
+{"event": "step_end", "grad_norm": 1.3366127014160156, "iter": 377, "loss": 0.1370859593153, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 378, "step_time_sec": 0.079406, "wall": 1796749549.7230666}
+{"attempt": 349, "committed": 378, "event": "step_start", "global_start": 3024, "iter": 378, "wall": 1796749549.7344804}
+{"event": "step_end", "grad_norm": 2.198185920715332, "iter": 378, "loss": 0.7883299589157104, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 379, "step_time_sec": 0.039591, "wall": 1796749549.7770762}
+{"attempt": 350, "committed": 379, "event": "step_start", "global_start": 3032, "iter": 379, "wall": 1796749549.7844224}
+{"event": "step_end", "grad_norm": 2.038360357284546, "iter": 379, "loss": 0.8481305241584778, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 380, "step_time_sec": 0.081094, "wall": 1796749549.870538}
+{"attempt": 351, "committed": 380, "event": "step_start", "global_start": 3040, "iter": 380, "wall": 1796749549.8804045}
+{"event": "step_end", "grad_norm": 1.9238160848617554, "iter": 380, "loss": 0.04990032687783241, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 381, "step_time_sec": 0.047394, "wall": 1796749549.9338334}
+{"attempt": 352, "committed": 381, "event": "step_start", "global_start": 3048, "iter": 381, "wall": 1796749549.9477692}
+{"event": "step_end", "grad_norm": 1.155673623085022, "iter": 381, "loss": 0.06648781895637512, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 382, "step_time_sec": 0.051804, "wall": 1796749550.0045786}
+{"attempt": 353, "committed": 382, "event": "step_start", "global_start": 3056, "iter": 382, "wall": 1796749550.0109172}
+{"event": "step_end", "grad_norm": 2.4672465324401855, "iter": 382, "loss": 0.4162490963935852, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 383, "step_time_sec": 0.098514, "wall": 1796749550.1119719}
+{"attempt": 354, "committed": 383, "event": "step_start", "global_start": 3064, "iter": 383, "wall": 1796749550.1203763}
+{"event": "step_end", "grad_norm": 2.2032105922698975, "iter": 383, "loss": 0.5547848343849182, "rank": 0, "rss_kb": 367884, "scale": 1.0, "step": 384, "step_time_sec": 0.027808, "wall": 1796749550.1523323}
+{"attempt": 355, "committed": 384, "event": "step_start", "global_start": 3072, "iter": 384, "wall": 1796749550.1584716}
+{"event": "step_end", "grad_norm": 2.1959502696990967, "iter": 384, "loss": 0.7386844754219055, "rank": 0, "rss_kb": 367892, "scale": 1.0, "step": 385, "step_time_sec": 0.08167, "wall": 1796749550.2439106}
+{"attempt": 356, "committed": 385, "event": "step_start", "global_start": 3080, "iter": 385, "wall": 1796749550.2534525}
+{"event": "step_end", "grad_norm": 0.8653128147125244, "iter": 385, "loss": 0.002590315416455269, "rank": 0, "rss_kb": 367896, "scale": 1.0, "step": 386, "step_time_sec": 0.050087, "wall": 1796749550.3136072}
+{"attempt": 357, "committed": 386, "event": "step_start", "global_start": 3088, "iter": 386, "wall": 1796749550.3220918}
+{"event": "step_end", "grad_norm": 2.907780647277832, "iter": 386, "loss": 0.9697930812835693, "rank": 0, "rss_kb": 367896, "scale": 1.0, "step": 387, "step_time_sec": 0.039572, "wall": 1796749550.367092}
+{"attempt": 358, "committed": 387, "event": "step_start", "global_start": 3096, "iter": 387, "wall": 1796749550.3784735}
+{"event": "step_end", "grad_norm": 1.0519179105758667, "iter": 387, "loss": 0.2655391991138458, "rank": 0, "rss_kb": 367896, "scale": 1.0, "step": 388, "step_time_sec": 0.046878, "wall": 1796749550.4282837}
+{"attempt": 359, "committed": 388, "event": "step_start", "global_start": 3104, "iter": 388, "wall": 1796749550.4334233}
+{"event": "step_end", "grad_norm": 0.2398754209280014, "iter": 388, "loss": 0.0031324918381869793, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 389, "step_time_sec": 0.060733, "wall": 1796749550.500363}
+{"attempt": 360, "committed": 389, "event": "step_start", "global_start": 3112, "iter": 389, "wall": 1796749550.5449088}
+{"event": "step_end", "grad_norm": 1.2811505794525146, "iter": 389, "loss": 0.15479117631912231, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 390, "step_time_sec": 0.047364, "wall": 1796749550.5952528}
+{"attempt": 361, "committed": 390, "event": "step_start", "global_start": 3120, "iter": 390, "wall": 1796749550.6054223}
+{"event": "step_end", "grad_norm": 1.5846596956253052, "iter": 390, "loss": 0.30059367418289185, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 391, "step_time_sec": 0.027854, "wall": 1796749550.6383073}
+{"attempt": 362, "committed": 391, "event": "step_start", "global_start": 3128, "iter": 391, "wall": 1796749550.660576}
+{"event": "step_end", "grad_norm": 1.3623583316802979, "iter": 391, "loss": 0.5556838512420654, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 392, "step_time_sec": 0.059491, "wall": 1796749550.72408}
+{"attempt": 363, "committed": 392, "event": "step_start", "global_start": 3136, "iter": 392, "wall": 1796749550.7445216}
+{"event": "step_end", "grad_norm": 1.8860887289047241, "iter": 392, "loss": 0.3499756157398224, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 393, "step_time_sec": 0.066434, "wall": 1796749550.8169756}
+{"attempt": 364, "committed": 393, "event": "step_start", "global_start": 3144, "iter": 393, "wall": 1796749550.8244123}
+{"event": "step_end", "grad_norm": 2.9805431365966797, "iter": 393, "loss": 0.35233479738235474, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 394, "step_time_sec": 0.080758, "wall": 1796749550.9094574}
+{"attempt": 365, "committed": 394, "event": "step_start", "global_start": 3152, "iter": 394, "wall": 1796749550.923456}
+{"event": "step_end", "grad_norm": 0.8827484250068665, "iter": 394, "loss": 0.10941558331251144, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 395, "step_time_sec": 0.066911, "wall": 1796749550.9984453}
+{"attempt": 366, "committed": 395, "event": "step_start", "global_start": 3160, "iter": 395, "wall": 1796749551.0074298}
+{"event": "step_end", "grad_norm": 1.1334319114685059, "iter": 395, "loss": 0.24137869477272034, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 396, "step_time_sec": 0.041413, "wall": 1796749551.0539224}
+{"attempt": 367, "committed": 396, "event": "step_start", "global_start": 3168, "iter": 396, "wall": 1796749551.0628324}
+{"event": "step_end", "grad_norm": 1.7575352191925049, "iter": 396, "loss": 0.41352933645248413, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 397, "step_time_sec": 0.0615, "wall": 1796749551.1309903}
+{"attempt": 368, "committed": 397, "event": "step_start", "global_start": 3176, "iter": 397, "wall": 1796749551.1370199}
+{"event": "step_end", "grad_norm": 1.3393610715866089, "iter": 397, "loss": 0.2029540240764618, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 398, "step_time_sec": 0.05449, "wall": 1796749551.200128}
+{"attempt": 369, "committed": 398, "event": "step_start", "global_start": 3184, "iter": 398, "wall": 1796749551.2150683}
+{"event": "step_end", "grad_norm": 1.2414928674697876, "iter": 398, "loss": 0.06639973819255829, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 399, "step_time_sec": 0.071953, "wall": 1796749551.2935705}
+{"attempt": 370, "committed": 399, "event": "step_start", "global_start": 3192, "iter": 399, "wall": 1796749551.3000538}
+{"event": "step_end", "grad_norm": 1.2939860820770264, "iter": 399, "loss": 0.016251228749752045, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 400, "step_time_sec": 0.059159, "wall": 1796749551.3636599}
+{"attempt": 371, "committed": 400, "event": "step_start", "global_start": 3200, "iter": 400, "wall": 1796749551.365854}
+{"event": "step_end", "grad_norm": 1.3911126852035522, "iter": 400, "loss": 0.2053202986717224, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 401, "step_time_sec": 0.068203, "wall": 1796749551.4435554}
+{"attempt": 372, "committed": 401, "event": "step_start", "global_start": 3208, "iter": 401, "wall": 1796749551.452749}
+{"event": "step_end", "grad_norm": 1.7194997072219849, "iter": 401, "loss": 0.00011043564882129431, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 402, "step_time_sec": 0.055702, "wall": 1796749551.5161636}
+{"attempt": 373, "committed": 402, "event": "step_start", "global_start": 3216, "iter": 402, "wall": 1796749551.5203996}
+{"event": "step_end", "grad_norm": 2.2662668228149414, "iter": 402, "loss": 0.22736230492591858, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 403, "step_time_sec": 0.091377, "wall": 1796749551.6193693}
+{"attempt": 374, "committed": 403, "event": "step_start", "global_start": 3224, "iter": 403, "wall": 1796749551.6283681}
+{"event": "step_end", "grad_norm": 1.4880743026733398, "iter": 403, "loss": 0.3077015280723572, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 404, "step_time_sec": 0.10872, "wall": 1796749551.7431707}
+{"attempt": 375, "committed": 404, "event": "step_start", "global_start": 3232, "iter": 404, "wall": 1796749551.750626}
+{"event": "step_end", "grad_norm": 1.3938990831375122, "iter": 404, "loss": 0.1580733358860016, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 405, "step_time_sec": 0.054536, "wall": 1796749551.813035}
+{"attempt": 376, "committed": 405, "event": "step_start", "global_start": 3240, "iter": 405, "wall": 1796749551.8194046}
+{"event": "step_end", "grad_norm": 1.0799496173858643, "iter": 405, "loss": 0.14672470092773438, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 406, "step_time_sec": 0.028514, "wall": 1796749551.8509874}
+{"attempt": 377, "committed": 406, "event": "step_start", "global_start": 3248, "iter": 406, "wall": 1796749551.862023}
+{"event": "step_end", "grad_norm": 1.2529067993164062, "iter": 406, "loss": 0.23020607233047485, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 407, "step_time_sec": 0.023244, "wall": 1796749551.8918753}
+{"attempt": 378, "committed": 407, "event": "step_start", "global_start": 3256, "iter": 407, "wall": 1796749551.8992345}
+{"event": "step_end", "grad_norm": 0.8153671622276306, "iter": 407, "loss": 0.002391704125329852, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 408, "step_time_sec": 0.065531, "wall": 1796749551.969019}
+{"attempt": 379, "committed": 408, "event": "step_start", "global_start": 3264, "iter": 408, "wall": 1796749551.9796193}
+{"event": "step_end", "grad_norm": 2.385678291320801, "iter": 408, "loss": 0.314441055059433, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 409, "step_time_sec": 0.041272, "wall": 1796749552.0257804}
+{"attempt": 380, "committed": 409, "event": "step_start", "global_start": 3272, "iter": 409, "wall": 1796749552.0331757}
+{"event": "step_end", "grad_norm": 0.6324813365936279, "iter": 409, "loss": 0.10430730134248734, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 410, "step_time_sec": 0.077752, "wall": 1796749552.1152027}
+{"attempt": 381, "committed": 410, "event": "step_start", "global_start": 3280, "iter": 410, "wall": 1796749552.1276484}
+{"event": "step_end", "grad_norm": 1.490787148475647, "iter": 410, "loss": 0.598670244216919, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 411, "step_time_sec": 0.051164, "wall": 1796749552.1836526}
+{"attempt": 382, "committed": 411, "event": "step_start", "global_start": 3288, "iter": 411, "wall": 1796749552.1984487}
+{"event": "step_end", "grad_norm": 1.0908619165420532, "iter": 411, "loss": 0.015816474333405495, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 412, "step_time_sec": 0.104744, "wall": 1796749552.3056247}
+{"attempt": 383, "committed": 412, "event": "step_start", "global_start": 3296, "iter": 412, "wall": 1796749552.3219295}
+{"event": "step_end", "grad_norm": 1.323427438735962, "iter": 412, "loss": 0.09232699871063232, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 413, "step_time_sec": 0.064085, "wall": 1796749552.3935921}
+{"attempt": 384, "committed": 413, "event": "step_start", "global_start": 3304, "iter": 413, "wall": 1796749552.4001424}
+{"event": "step_end", "grad_norm": 3.1772093772888184, "iter": 413, "loss": 0.8331009149551392, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 414, "step_time_sec": 0.088025, "wall": 1796749552.4929771}
+{"attempt": 385, "committed": 414, "event": "step_start", "global_start": 3312, "iter": 414, "wall": 1796749552.4994326}
+{"event": "step_end", "grad_norm": 1.0245534181594849, "iter": 414, "loss": 0.21571682393550873, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 415, "step_time_sec": 0.079515, "wall": 1796749552.5842502}
+{"attempt": 386, "committed": 415, "event": "step_start", "global_start": 3320, "iter": 415, "wall": 1796749552.5886583}
+{"event": "step_end", "grad_norm": 0.3068210184574127, "iter": 415, "loss": 0.00746813602745533, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 416, "step_time_sec": 0.073081, "wall": 1796749552.6656103}
+{"attempt": 387, "committed": 416, "event": "step_start", "global_start": 3328, "iter": 416, "wall": 1796749552.68273}
+{"event": "step_end", "grad_norm": 1.1205201148986816, "iter": 416, "loss": 0.06870822608470917, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 417, "step_time_sec": 0.042359, "wall": 1796749552.7282486}
+{"attempt": 388, "committed": 417, "event": "step_start", "global_start": 3336, "iter": 417, "wall": 1796749552.733416}
+{"event": "step_end", "grad_norm": 2.0592339038848877, "iter": 417, "loss": 0.21492664515972137, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 418, "step_time_sec": 0.082683, "wall": 1796749552.8211124}
+{"attempt": 389, "committed": 418, "event": "step_start", "global_start": 3344, "iter": 418, "wall": 1796749552.8264484}
+{"event": "step_end", "grad_norm": 2.560236692428589, "iter": 418, "loss": 0.016616424545645714, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 419, "step_time_sec": 0.060038, "wall": 1796749552.8914917}
+{"attempt": 390, "committed": 419, "event": "step_start", "global_start": 3352, "iter": 419, "wall": 1796749552.8975596}
+{"event": "step_end", "grad_norm": 2.0073282718658447, "iter": 419, "loss": 0.0296846404671669, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 420, "step_time_sec": 0.052408, "wall": 1796749552.9528499}
+{"attempt": 391, "committed": 420, "event": "step_start", "global_start": 3360, "iter": 420, "wall": 1796749552.9607847}
+{"event": "step_end", "grad_norm": 1.3334426879882812, "iter": 420, "loss": 0.15295282006263733, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 421, "step_time_sec": 0.092656, "wall": 1796749553.0571012}
+{"attempt": 392, "committed": 421, "event": "step_start", "global_start": 3368, "iter": 421, "wall": 1796749553.0623252}
+{"event": "step_end", "grad_norm": 1.6562612056732178, "iter": 421, "loss": 0.3429310917854309, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 422, "step_time_sec": 0.066801, "wall": 1796749553.13233}
+{"attempt": 393, "committed": 422, "event": "step_start", "global_start": 3376, "iter": 422, "wall": 1796749553.143403}
+{"event": "step_end", "grad_norm": 1.7648850679397583, "iter": 422, "loss": 0.48741668462753296, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 423, "step_time_sec": 0.041198, "wall": 1796749553.1886518}
+{"attempt": 394, "committed": 423, "event": "step_start", "global_start": 3384, "iter": 423, "wall": 1796749553.1987267}
+{"event": "step_end", "grad_norm": 1.719010353088379, "iter": 423, "loss": 0.0052475715056061745, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 424, "step_time_sec": 0.058979, "wall": 1796749553.2604063}
+{"attempt": 395, "committed": 424, "event": "step_start", "global_start": 3392, "iter": 424, "wall": 1796749553.266667}
+{"event": "step_end", "grad_norm": 0.9914339184761047, "iter": 424, "loss": 0.2801488935947418, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 425, "step_time_sec": 0.083651, "wall": 1796749553.3571484}
+{"attempt": 396, "committed": 425, "event": "step_start", "global_start": 3400, "iter": 425, "wall": 1796749553.3839593}
+{"event": "step_end", "grad_norm": 1.249415397644043, "iter": 425, "loss": 0.02064189687371254, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 426, "step_time_sec": 0.061174, "wall": 1796749553.447312}
+{"attempt": 397, "committed": 426, "event": "step_start", "global_start": 3408, "iter": 426, "wall": 1796749553.45342}
+{"event": "step_end", "grad_norm": 1.5386128425598145, "iter": 426, "loss": 0.2901957631111145, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 427, "step_time_sec": 0.083417, "wall": 1796749553.5389102}
+{"attempt": 398, "committed": 427, "event": "step_start", "global_start": 3416, "iter": 427, "wall": 1796749553.544679}
+{"event": "step_end", "grad_norm": 1.3183268308639526, "iter": 427, "loss": 0.010670515708625317, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 428, "step_time_sec": 0.156471, "wall": 1796749553.7031689}
+{"attempt": 399, "committed": 428, "event": "step_start", "global_start": 3424, "iter": 428, "wall": 1796749553.7120998}
+{"event": "step_end", "grad_norm": 1.474470615386963, "iter": 428, "loss": 0.566787838935852, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 429, "step_time_sec": 0.031816, "wall": 1796749553.7474387}
+{"attempt": 400, "committed": 429, "event": "step_start", "global_start": 3432, "iter": 429, "wall": 1796749553.7574372}
+{"event": "step_end", "grad_norm": 1.2776888608932495, "iter": 429, "loss": 0.18639415502548218, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 430, "step_time_sec": 0.036375, "wall": 1796749553.7978976}
+{"attempt": 401, "committed": 430, "event": "step_start", "global_start": 3440, "iter": 430, "wall": 1796749553.8074365}
+{"event": "step_end", "grad_norm": 0.6586161851882935, "iter": 430, "loss": 0.10563035309314728, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 431, "step_time_sec": 0.055045, "wall": 1796749553.8689296}
+{"attempt": 402, "committed": 431, "event": "step_start", "global_start": 3448, "iter": 431, "wall": 1796749553.878659}
+{"event": "step_end", "grad_norm": 1.0975483655929565, "iter": 431, "loss": 0.21204617619514465, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 432, "step_time_sec": 0.116528, "wall": 1796749553.9985757}
+{"attempt": 403, "committed": 432, "event": "step_start", "global_start": 3456, "iter": 432, "wall": 1796749554.010339}
+{"event": "step_end", "grad_norm": 1.6493860483169556, "iter": 432, "loss": 0.020702216774225235, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 433, "step_time_sec": 0.102353, "wall": 1796749554.117888}
+{"attempt": 404, "committed": 433, "event": "step_start", "global_start": 3464, "iter": 433, "wall": 1796749554.1343625}
+{"event": "step_end", "grad_norm": 0.5152952075004578, "iter": 433, "loss": 0.012816322967410088, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 434, "step_time_sec": 0.100879, "wall": 1796749554.2383962}
+{"attempt": 405, "committed": 434, "event": "step_start", "global_start": 3472, "iter": 434, "wall": 1796749554.2444587}
+{"event": "step_end", "grad_norm": 2.017118215560913, "iter": 434, "loss": 0.3432556390762329, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 435, "step_time_sec": 0.053051, "wall": 1796749554.3077152}
+{"attempt": 406, "committed": 435, "event": "step_start", "global_start": 3480, "iter": 435, "wall": 1796749554.3101254}
+{"event": "step_end", "grad_norm": 1.010151982307434, "iter": 435, "loss": 0.37476152181625366, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 436, "step_time_sec": 0.040275, "wall": 1796749554.3537147}
+{"attempt": 407, "committed": 436, "event": "step_start", "global_start": 3488, "iter": 436, "wall": 1796749554.3694713}
+{"event": "step_end", "grad_norm": 1.3056710958480835, "iter": 436, "loss": 0.01133764535188675, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 437, "step_time_sec": 0.156377, "wall": 1796749554.531029}
+{"attempt": 408, "committed": 437, "event": "step_start", "global_start": 3496, "iter": 437, "wall": 1796749554.5427244}
+{"event": "step_end", "grad_norm": 2.0437400341033936, "iter": 437, "loss": 0.03734893351793289, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 438, "step_time_sec": 0.132808, "wall": 1796749554.68319}
+{"attempt": 409, "committed": 438, "event": "step_start", "global_start": 3504, "iter": 438, "wall": 1796749554.6866517}
+{"event": "step_end", "grad_norm": 1.8231040239334106, "iter": 438, "loss": 0.02543013170361519, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 439, "step_time_sec": 0.069857, "wall": 1796749554.7804122}
+{"attempt": 410, "committed": 439, "event": "step_start", "global_start": 3512, "iter": 439, "wall": 1796749554.7880168}
+{"event": "step_end", "grad_norm": 2.3913140296936035, "iter": 439, "loss": 0.18682436645030975, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 440, "step_time_sec": 0.043175, "wall": 1796749554.836586}
+{"attempt": 411, "committed": 440, "event": "step_start", "global_start": 3520, "iter": 440, "wall": 1796749554.8439353}
+{"event": "step_end", "grad_norm": 0.7463709115982056, "iter": 440, "loss": 0.12268971651792526, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 441, "step_time_sec": 0.031178, "wall": 1796749554.879651}
+{"attempt": 412, "committed": 441, "event": "step_start", "global_start": 3528, "iter": 441, "wall": 1796749554.8873904}
+{"event": "step_end", "grad_norm": 0.8425061106681824, "iter": 441, "loss": 0.04220537841320038, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 442, "step_time_sec": 0.144074, "wall": 1796749555.0361974}
+{"attempt": 413, "committed": 442, "event": "step_start", "global_start": 3536, "iter": 442, "wall": 1796749555.0528948}
+{"event": "step_end", "grad_norm": 1.5264428853988647, "iter": 442, "loss": 0.11384100466966629, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 443, "step_time_sec": 0.089984, "wall": 1796749555.1491337}
+{"attempt": 414, "committed": 443, "event": "step_start", "global_start": 3544, "iter": 443, "wall": 1796749555.1588318}
+{"event": "step_end", "grad_norm": 1.6554621458053589, "iter": 443, "loss": 0.017814021557569504, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 444, "step_time_sec": 0.061807, "wall": 1796749555.2229345}
+{"attempt": 415, "committed": 444, "event": "step_start", "global_start": 3552, "iter": 444, "wall": 1796749555.2363422}
+{"event": "step_end", "grad_norm": 0.9155134558677673, "iter": 444, "loss": 0.045802950859069824, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 445, "step_time_sec": 0.074485, "wall": 1796749555.3139546}
+{"attempt": 416, "committed": 445, "event": "step_start", "global_start": 3560, "iter": 445, "wall": 1796749555.3221726}
+{"event": "step_end", "grad_norm": 1.0531578063964844, "iter": 445, "loss": 0.260484904050827, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 446, "step_time_sec": 0.096839, "wall": 1796749555.4249785}
+{"attempt": 417, "committed": 446, "event": "step_start", "global_start": 3568, "iter": 446, "wall": 1796749555.4405012}
+{"event": "step_end", "grad_norm": 1.2975127696990967, "iter": 446, "loss": 0.5227143168449402, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 447, "step_time_sec": 0.044678, "wall": 1796749555.4899418}
+{"attempt": 418, "committed": 447, "event": "step_start", "global_start": 3576, "iter": 447, "wall": 1796749555.4994757}
+{"event": "step_end", "grad_norm": 2.65666127204895, "iter": 447, "loss": 0.03894294798374176, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 448, "step_time_sec": 0.035816, "wall": 1796749555.5389242}
+{"attempt": 419, "committed": 448, "event": "step_start", "global_start": 3584, "iter": 448, "wall": 1796749555.5511549}
+{"event": "step_end", "grad_norm": 0.6668821573257446, "iter": 448, "loss": 0.22976860404014587, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 449, "step_time_sec": 0.045195, "wall": 1796749555.6011157}
+{"attempt": 420, "committed": 449, "event": "step_start", "global_start": 3592, "iter": 449, "wall": 1796749555.6094074}
+{"event": "step_end", "grad_norm": 1.0664290189743042, "iter": 449, "loss": 0.012841497547924519, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 450, "step_time_sec": 0.075247, "wall": 1796749555.6870992}
+{"attempt": 421, "committed": 450, "event": "step_start", "global_start": 3600, "iter": 450, "wall": 1796749555.6914759}
+{"event": "step_end", "grad_norm": 1.4930671453475952, "iter": 450, "loss": 0.291105717420578, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 451, "step_time_sec": 0.136605, "wall": 1796749555.833754}
+{"attempt": 422, "committed": 451, "event": "step_start", "global_start": 3608, "iter": 451, "wall": 1796749555.839991}
+{"event": "step_end", "grad_norm": 0.949505627155304, "iter": 451, "loss": 0.18584729731082916, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 452, "step_time_sec": 0.045975, "wall": 1796749555.9025204}
+{"attempt": 423, "committed": 452, "event": "step_start", "global_start": 3616, "iter": 452, "wall": 1796749555.9123902}
+{"event": "step_end", "grad_norm": 1.3107959032058716, "iter": 452, "loss": 0.29422727227211, "rank": 0, "rss_kb": 367900, "scale": 1.0, "step": 453, "step_time_sec": 0.0201, "wall": 1796749555.9373043}
+{"attempt": 424, "committed": 453, "event": "step_start", "global_start": 3624, "iter": 453, "wall": 1796749555.9524279}
+{"event": "step_end", "grad_norm": 1.1995915174484253, "iter": 453, "loss": 0.11792111396789551, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 454, "step_time_sec": 0.148913, "wall": 1796749556.1053717}
+{"attempt": 425, "committed": 454, "event": "step_start", "global_start": 3632, "iter": 454, "wall": 1796749556.1176665}
+{"event": "step_end", "grad_norm": 1.4696333408355713, "iter": 454, "loss": 0.3439100682735443, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 455, "step_time_sec": 0.081419, "wall": 1796749556.2029371}
+{"attempt": 426, "committed": 455, "event": "step_start", "global_start": 3640, "iter": 455, "wall": 1796749556.2095308}
+{"event": "step_end", "grad_norm": 1.3330427408218384, "iter": 455, "loss": 0.09858289361000061, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 456, "step_time_sec": 0.08515, "wall": 1796749556.300596}
+{"attempt": 427, "committed": 456, "event": "step_start", "global_start": 3648, "iter": 456, "wall": 1796749556.3044226}
+{"event": "step_end", "grad_norm": 2.537229061126709, "iter": 456, "loss": 0.32847660779953003, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 457, "step_time_sec": 0.059485, "wall": 1796749556.3669305}
+{"attempt": 428, "committed": 457, "event": "step_start", "global_start": 3656, "iter": 457, "wall": 1796749556.373426}
+{"event": "step_end", "grad_norm": 1.9602174758911133, "iter": 457, "loss": 0.8529418706893921, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 458, "step_time_sec": 0.08273, "wall": 1796749556.459181}
+{"attempt": 429, "committed": 458, "event": "step_start", "global_start": 3664, "iter": 458, "wall": 1796749556.46817}
+{"event": "step_end", "grad_norm": 3.6494100093841553, "iter": 458, "loss": 1.1545966863632202, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 459, "step_time_sec": 0.088436, "wall": 1796749556.559716}
+{"attempt": 430, "committed": 459, "event": "step_start", "global_start": 3672, "iter": 459, "wall": 1796749556.5848637}
+{"event": "step_end", "grad_norm": 1.1348618268966675, "iter": 459, "loss": 0.19392868876457214, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 460, "step_time_sec": 0.058466, "wall": 1796749556.6459541}
+{"attempt": 431, "committed": 460, "event": "step_start", "global_start": 3680, "iter": 460, "wall": 1796749556.6564264}
+{"event": "step_end", "grad_norm": 0.9375805854797363, "iter": 460, "loss": 0.1674143224954605, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 461, "step_time_sec": 0.078865, "wall": 1796749556.738333}
+{"attempt": 432, "committed": 461, "event": "step_start", "global_start": 3688, "iter": 461, "wall": 1796749556.7423632}
+{"event": "step_end", "grad_norm": 1.677385926246643, "iter": 461, "loss": 0.23559166491031647, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 462, "step_time_sec": 0.03548, "wall": 1796749556.783536}
+{"attempt": 433, "committed": 462, "event": "step_start", "global_start": 3696, "iter": 462, "wall": 1796749556.7914987}
+{"event": "step_end", "grad_norm": 0.8429692387580872, "iter": 462, "loss": 0.0399160198867321, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 463, "step_time_sec": 0.063505, "wall": 1796749556.857623}
+{"attempt": 434, "committed": 463, "event": "step_start", "global_start": 3704, "iter": 463, "wall": 1796749556.8767145}
+{"event": "step_end", "grad_norm": 1.160850167274475, "iter": 463, "loss": 0.3542588949203491, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 464, "step_time_sec": 0.09142, "wall": 1796749556.9759192}
+{"attempt": 435, "committed": 464, "event": "step_start", "global_start": 3712, "iter": 464, "wall": 1796749556.9884229}
+{"event": "step_end", "grad_norm": 1.1428725719451904, "iter": 464, "loss": 0.01197608932852745, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 465, "step_time_sec": 0.075485, "wall": 1796749557.075993}
+{"attempt": 436, "committed": 465, "event": "step_start", "global_start": 3720, "iter": 465, "wall": 1796749557.0844376}
+{"event": "step_end", "grad_norm": 0.43863725662231445, "iter": 465, "loss": 0.08080624788999557, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 466, "step_time_sec": 0.051077, "wall": 1796749557.1400247}
+{"attempt": 437, "committed": 466, "event": "step_start", "global_start": 3728, "iter": 466, "wall": 1796749557.1504881}
+{"event": "step_end", "grad_norm": 1.485150933265686, "iter": 466, "loss": 0.09231838583946228, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 467, "step_time_sec": 0.044698, "wall": 1796749557.2021728}
+{"attempt": 438, "committed": 467, "event": "step_start", "global_start": 3736, "iter": 467, "wall": 1796749557.214426}
+{"event": "step_end", "grad_norm": 2.0321595668792725, "iter": 467, "loss": 0.5379353165626526, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 468, "step_time_sec": 0.078005, "wall": 1796749557.2954454}
+{"attempt": 439, "committed": 468, "event": "step_start", "global_start": 3744, "iter": 468, "wall": 1796749557.3055289}
+{"event": "step_end", "grad_norm": 0.32542121410369873, "iter": 468, "loss": 0.001105399802327156, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 469, "step_time_sec": 0.039373, "wall": 1796749557.351392}
+{"attempt": 440, "committed": 469, "event": "step_start", "global_start": 3752, "iter": 469, "wall": 1796749557.3589723}
+{"event": "step_end", "grad_norm": 1.300893783569336, "iter": 469, "loss": 0.23517203330993652, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 470, "step_time_sec": 0.098166, "wall": 1796749557.4647036}
+{"attempt": 441, "committed": 470, "event": "step_start", "global_start": 3760, "iter": 470, "wall": 1796749557.4857583}
+{"event": "step_end", "grad_norm": 0.42655307054519653, "iter": 470, "loss": 0.0065590073354542255, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 471, "step_time_sec": 0.059248, "wall": 1796749557.547135}
+{"attempt": 442, "committed": 471, "event": "step_start", "global_start": 3768, "iter": 471, "wall": 1796749557.5587404}
+{"event": "step_end", "grad_norm": 1.5769219398498535, "iter": 471, "loss": 0.051155395805835724, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 472, "step_time_sec": 0.102115, "wall": 1796749557.6665797}
+{"attempt": 443, "committed": 472, "event": "step_start", "global_start": 3776, "iter": 472, "wall": 1796749557.6694403}
+{"event": "step_end", "grad_norm": 1.8674596548080444, "iter": 472, "loss": 0.25358396768569946, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 473, "step_time_sec": 0.107817, "wall": 1796749557.7823384}
+{"attempt": 444, "committed": 473, "event": "step_start", "global_start": 3784, "iter": 473, "wall": 1796749557.7860568}
+{"event": "step_end", "grad_norm": 0.8431352376937866, "iter": 473, "loss": 0.15241016447544098, "rank": 0, "rss_kb": 367904, "scale": 1.0, "step": 474, "step_time_sec": 0.04779, "wall": 1796749557.8404315}
+{"attempt": 445, "committed": 474, "event": "step_start", "global_start": 3792, "iter": 474, "wall": 1796749557.847415}
+{"event": "step_end", "grad_norm": 2.4740424156188965, "iter": 474, "loss": 0.04548324644565582, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 475, "step_time_sec": 0.042996, "wall": 1796749557.8964007}
+{"attempt": 446, "committed": 475, "event": "step_start", "global_start": 3800, "iter": 475, "wall": 1796749557.9036422}
+{"event": "step_end", "grad_norm": 2.468594789505005, "iter": 475, "loss": 0.08311548829078674, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 476, "step_time_sec": 0.092551, "wall": 1796749558.0049958}
+{"attempt": 447, "committed": 476, "event": "step_start", "global_start": 3808, "iter": 476, "wall": 1796749558.0168273}
+{"event": "step_end", "grad_norm": 0.628614604473114, "iter": 476, "loss": 0.0036984391044825315, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 477, "step_time_sec": 0.05288, "wall": 1796749558.0754154}
+{"attempt": 448, "committed": 477, "event": "step_start", "global_start": 3816, "iter": 477, "wall": 1796749558.0795372}
+{"event": "step_end", "grad_norm": 2.6342198848724365, "iter": 477, "loss": 0.7414606213569641, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 478, "step_time_sec": 0.072032, "wall": 1796749558.1549175}
+{"attempt": 449, "committed": 478, "event": "step_start", "global_start": 3824, "iter": 478, "wall": 1796749558.1603858}
+{"event": "step_end", "grad_norm": 1.5740035772323608, "iter": 478, "loss": 0.32399582862854004, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 479, "step_time_sec": 0.029233, "wall": 1796749558.1926754}
+{"attempt": 450, "committed": 479, "event": "step_start", "global_start": 3832, "iter": 479, "wall": 1796749558.200424}
+{"event": "step_end", "grad_norm": 0.7237877249717712, "iter": 479, "loss": 0.05743579939007759, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 480, "step_time_sec": 0.103467, "wall": 1796749558.306922}
+{"attempt": 451, "committed": 480, "event": "step_start", "global_start": 3840, "iter": 480, "wall": 1796749558.3141143}
+{"event": "step_end", "grad_norm": 3.086555004119873, "iter": 480, "loss": 1.2325387001037598, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 481, "step_time_sec": 0.073433, "wall": 1796749558.3908334}
+{"attempt": 452, "committed": 481, "event": "step_start", "global_start": 3848, "iter": 481, "wall": 1796749558.3945403}
+{"event": "step_end", "grad_norm": 1.106976866722107, "iter": 481, "loss": 0.39502301812171936, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 482, "step_time_sec": 0.05884, "wall": 1796749558.4572582}
+{"attempt": 453, "committed": 482, "event": "step_start", "global_start": 3856, "iter": 482, "wall": 1796749558.4595194}
+{"event": "step_end", "grad_norm": 2.685914993286133, "iter": 482, "loss": 1.1235063076019287, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 483, "step_time_sec": 0.06465, "wall": 1796749558.5290244}
+{"attempt": 454, "committed": 483, "event": "step_start", "global_start": 3864, "iter": 483, "wall": 1796749558.5494845}
+{"event": "step_end", "grad_norm": 1.6591062545776367, "iter": 483, "loss": 0.011700673960149288, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 484, "step_time_sec": 0.06807, "wall": 1796749558.6727335}
+{"attempt": 455, "committed": 484, "event": "step_start", "global_start": 3872, "iter": 484, "wall": 1796749558.6779795}
+{"event": "step_end", "grad_norm": 2.0486514568328857, "iter": 484, "loss": 0.532686173915863, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 485, "step_time_sec": 0.064499, "wall": 1796749558.7450242}
+{"attempt": 456, "committed": 485, "event": "step_start", "global_start": 3880, "iter": 485, "wall": 1796749558.7502935}
+{"event": "step_end", "grad_norm": 1.388541579246521, "iter": 485, "loss": 0.14378952980041504, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 486, "step_time_sec": 0.189896, "wall": 1796749558.9439695}
+{"attempt": 457, "committed": 486, "event": "step_start", "global_start": 3888, "iter": 486, "wall": 1796749558.9619265}
+{"event": "step_end", "grad_norm": 1.467605710029602, "iter": 486, "loss": 0.01993398740887642, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 487, "step_time_sec": 0.074222, "wall": 1796749559.0398226}
+{"attempt": 458, "committed": 487, "event": "step_start", "global_start": 3896, "iter": 487, "wall": 1796749559.0554552}
+{"event": "step_end", "grad_norm": 2.7183737754821777, "iter": 487, "loss": 0.5893795490264893, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 488, "step_time_sec": 0.08156, "wall": 1796749559.1392365}
+{"attempt": 459, "committed": 488, "event": "step_start", "global_start": 3904, "iter": 488, "wall": 1796749559.1524394}
+{"event": "step_end", "grad_norm": 1.2692086696624756, "iter": 488, "loss": 0.313612699508667, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 489, "step_time_sec": 0.127187, "wall": 1796749559.2861867}
+{"attempt": 460, "committed": 489, "event": "step_start", "global_start": 3912, "iter": 489, "wall": 1796749559.2954369}
+{"event": "step_end", "grad_norm": 0.6982426047325134, "iter": 489, "loss": 0.019387489184737206, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 490, "step_time_sec": 0.043362, "wall": 1796749559.341864}
+{"attempt": 461, "committed": 490, "event": "step_start", "global_start": 3920, "iter": 490, "wall": 1796749559.3468626}
+{"event": "step_end", "grad_norm": 0.36465758085250854, "iter": 490, "loss": 0.05731966346502304, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 491, "step_time_sec": 0.075014, "wall": 1796749559.4289398}
+{"attempt": 462, "committed": 491, "event": "step_start", "global_start": 3928, "iter": 491, "wall": 1796749559.443526}
+{"event": "step_end", "grad_norm": 0.6422857642173767, "iter": 491, "loss": 0.04575459659099579, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 492, "step_time_sec": 0.039953, "wall": 1796749559.4885223}
+{"attempt": 463, "committed": 492, "event": "step_start", "global_start": 3936, "iter": 492, "wall": 1796749559.4918427}
+{"event": "step_end", "grad_norm": 2.6054277420043945, "iter": 492, "loss": 5.894668720429763e-05, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 493, "step_time_sec": 0.073883, "wall": 1796749559.5713375}
+{"attempt": 464, "committed": 493, "event": "step_start", "global_start": 3944, "iter": 493, "wall": 1796749559.5764475}
+{"event": "step_end", "grad_norm": 0.3007214069366455, "iter": 493, "loss": 0.006534002721309662, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 494, "step_time_sec": 0.064309, "wall": 1796749559.644795}
+{"attempt": 465, "committed": 494, "event": "step_start", "global_start": 3952, "iter": 494, "wall": 1796749559.656436}
+{"event": "step_end", "grad_norm": 3.263115167617798, "iter": 494, "loss": 1.1415988206863403, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 495, "step_time_sec": 0.032791, "wall": 1796749559.6917286}
+{"attempt": 466, "committed": 495, "event": "step_start", "global_start": 3960, "iter": 495, "wall": 1796749559.6953814}
+{"event": "step_end", "grad_norm": 1.2765402793884277, "iter": 495, "loss": 0.4376206398010254, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 496, "step_time_sec": 0.042966, "wall": 1796749559.7418113}
+{"attempt": 467, "committed": 496, "event": "step_start", "global_start": 3968, "iter": 496, "wall": 1796749559.7510467}
+{"event": "step_end", "grad_norm": 2.251378297805786, "iter": 496, "loss": 0.22119420766830444, "rank": 0, "rss_kb": 367912, "scale": 1.0, "step": 497, "step_time_sec": 0.089275, "wall": 1796749559.8447645}
+{"attempt": 468, "committed": 497, "event": "step_start", "global_start": 3976, "iter": 497, "wall": 1796749559.8595715}
+{"event": "step_end", "grad_norm": 0.5987319946289062, "iter": 497, "loss": 0.0824209600687027, "rank": 0, "rss_kb": 367916, "scale": 1.0, "step": 498, "step_time_sec": 0.041628, "wall": 1796749559.9050891}
+{"attempt": 469, "committed": 498, "event": "step_start", "global_start": 3984, "iter": 498, "wall": 1796749559.9117837}
+{"event": "step_end", "grad_norm": 1.0165024995803833, "iter": 498, "loss": 0.1686164140701294, "rank": 0, "rss_kb": 367916, "scale": 1.0, "step": 499, "step_time_sec": 0.038007, "wall": 1796749559.9542537}
+{"attempt": 470, "committed": 499, "event": "step_start", "global_start": 3992, "iter": 499, "wall": 1796749559.9614239}
+{"event": "step_end", "grad_norm": 3.5661652088165283, "iter": 499, "loss": 0.026195481419563293, "rank": 0, "rss_kb": 367916, "scale": 1.0, "step": 500, "step_time_sec": 0.043853, "wall": 1796749560.0102434}
+{"committed": 500, "event": "ckpt_start", "step": 500, "wall": 1796749560.023266}
+{"committed": 500, "event": "ckpt_end", "path": "ckpt-00000500.pt", "rss_kb": 367924, "sec": 0.014532, "step": 500, "wall": 1796749560.0467246}
+{"attempts": 470, "committed": 500, "event": "done", "overflow_steps": 0, "step": 500, "wall": 1796749560.0558486}

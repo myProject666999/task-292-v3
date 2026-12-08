@@ -4,3 +4,24 @@
 *.key
 secrets/
 *.token
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Local torch wheel cache (large, fetched by scripts/fetch_torch_wheel.sh)
+.wheels/
+
+# Training run artifacts (per-run logs/process trees are regenerable)
+checkpoints/
+verify/runs/
+
+# Large binary state artifacts (reports/*.json and SUMMARY.md are kept as
+# verification evidence; *.pt final state dicts are not committed)
+*.pt
+*.tmp
+*.whl

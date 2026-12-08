@@ -1,0 +1,17 @@
+{
+  "claim": "E8-long-run-memory-flat",
+  "steps": 800,
+  "rss_samples": 800,
+  "rss_first_window_median_mb": 301.9,
+  "rss_last_window_median_mb": 302.1,
+  "rss_growth_mb": 0.2,
+  "rss_peak_sampled_mb": 302.1,
+  "ru_maxrss_peak_mb": 301.5,
+  "tail_slope_mb_per_1k_steps": 0.0943,
+  "gate_slope_max_mb_per_1k": 5.0,
+  "gate_growth_max_mb": 256.0,
+  "slope_pass": true,
+  "growth_pass": true,
+  "pass": true,
+  "extrapolation_note": "Compressed screening run; verify/run_soak_24h.sh runs the literal 24h-duration soak with the same analysis."
+}

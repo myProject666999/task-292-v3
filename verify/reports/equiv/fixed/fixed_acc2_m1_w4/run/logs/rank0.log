@@ -1,0 +1,9 @@
+/home/admin1/tasks/task-292-v3/.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+[Gloo] Rank 0 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[workload] wrote result /home/admin1/tasks/task-292-v3/verify/reports/equiv/fixed/fixed_acc2_m1_w4.result.json
+/home/admin1/tasks/task-292-v3/.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+[Gloo] Rank 0 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[trainlib] rank 0: resumed from checkpoint step 30 (committed updates 30, cursor 240)
+[workload] wrote result /home/admin1/tasks/task-292-v3/verify/reports/equiv/fixed/fixed_acc2_m1_w4.result.json

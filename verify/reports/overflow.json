@@ -1,0 +1,442 @@
+{
+  "claim": "E3-fp16-overflow-recovery",
+  "w1_poison": {
+    "case": "fp16-poison-overflow-w1",
+    "poison_canonical_step": 5,
+    "poison_dataset_index": 949,
+    "run_result": {
+      "steps_target": 80,
+      "resumed_from": null,
+      "steps": 80,
+      "committed": 79,
+      "overflow_steps": 1,
+      "attempts": 80
+    },
+    "overflow_events": [
+      {
+        "iter": 5,
+        "attempt": 6,
+        "scale_after": 256.0,
+        "params_unchanged_at_event": true
+      }
+    ],
+    "step_losses": [
+      {
+        "committed_step": 1,
+        "loss": 1.4119551181793213,
+        "scale": 512.0
+      },
+      {
+        "committed_step": 2,
+        "loss": 1.450661063194275,
+        "scale": 512.0
+      },
+      {
+        "committed_step": 3,
+        "loss": 1.3797415494918823,
+        "scale": 512.0
+      },
+      {
+        "committed_step": 4,
+        "loss": 1.121606469154358,
+        "scale": 512.0
+      },
+      {
+        "committed_step": 5,
+        "loss": 1.6034226417541504,
+        "scale": 512.0
+      },
+      {
+        "committed_step": 6,
+        "loss": 1.4440834522247314,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 7,
+        "loss": 1.2625224590301514,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 8,
+        "loss": 1.3635309934616089,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 9,
+        "loss": 1.45065176486969,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 10,
+        "loss": 1.5121814012527466,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 11,
+        "loss": 1.8799034357070923,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 12,
+        "loss": 1.3583918809890747,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 13,
+        "loss": 1.2570810317993164,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 14,
+        "loss": 1.408596158027649,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 15,
+        "loss": 1.7341830730438232,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 16,
+        "loss": 1.5090179443359375,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 17,
+        "loss": 1.5506433248519897,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 18,
+        "loss": 1.4977586269378662,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 19,
+        "loss": 1.5671030282974243,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 20,
+        "loss": 1.297324776649475,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 21,
+        "loss": 0.9951782822608948,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 22,
+        "loss": 1.4788793325424194,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 23,
+        "loss": 1.5453720092773438,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 24,
+        "loss": 1.3888161182403564,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 25,
+        "loss": 1.2337294816970825,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 26,
+        "loss": 1.553584098815918,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 27,
+        "loss": 1.0900706052780151,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 28,
+        "loss": 1.5192530155181885,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 29,
+        "loss": 1.4111782312393188,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 30,
+        "loss": 1.273463487625122,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 31,
+        "loss": 1.70654296875,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 32,
+        "loss": 1.3399100303649902,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 33,
+        "loss": 1.5099215507507324,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 34,
+        "loss": 1.4777063131332397,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 35,
+        "loss": 1.5722603797912598,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 36,
+        "loss": 1.5195761919021606,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 37,
+        "loss": 1.4572428464889526,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 38,
+        "loss": 1.4249733686447144,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 39,
+        "loss": 1.3143177032470703,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 40,
+        "loss": 1.3554664850234985,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 41,
+        "loss": 1.6718329191207886,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 42,
+        "loss": 1.5047023296356201,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 43,
+        "loss": 1.402259349822998,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 44,
+        "loss": 1.509033203125,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 45,
+        "loss": 1.0893319845199585,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 46,
+        "loss": 1.0418190956115723,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 47,
+        "loss": 1.3672620058059692,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 48,
+        "loss": 1.2455179691314697,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 49,
+        "loss": 1.3432940244674683,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 50,
+        "loss": 1.1965402364730835,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 51,
+        "loss": 1.6730278730392456,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 52,
+        "loss": 1.270583987236023,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 53,
+        "loss": 1.0311886072158813,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 54,
+        "loss": 1.1440296173095703,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 55,
+        "loss": 1.6494088172912598,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 56,
+        "loss": 1.2555478811264038,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 57,
+        "loss": 0.9943430423736572,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 58,
+        "loss": 1.5635586977005005,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 59,
+        "loss": 0.9392797946929932,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 60,
+        "loss": 0.82933109998703,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 61,
+        "loss": 0.6458624005317688,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 62,
+        "loss": 1.5939967632293701,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 63,
+        "loss": 1.402561068534851,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 64,
+        "loss": 1.485131025314331,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 65,
+        "loss": 1.175044059753418,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 66,
+        "loss": 1.5414824485778809,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 67,
+        "loss": 0.5766753554344177,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 68,
+        "loss": 0.8499986529350281,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 69,
+        "loss": 2.034756898880005,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 70,
+        "loss": 0.8222343921661377,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 71,
+        "loss": 1.4634932279586792,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 72,
+        "loss": 1.3622223138809204,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 73,
+        "loss": 0.7343910932540894,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 74,
+        "loss": 1.261904239654541,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 75,
+        "loss": 0.6773043274879456,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 76,
+        "loss": 1.4823622703552246,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 77,
+        "loss": 1.0792696475982666,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 78,
+        "loss": 1.5903836488723755,
+        "scale": 256.0
+      },
+      {
+        "committed_step": 79,
+        "loss": 0.8343222141265869,
+        "scale": 256.0
+      }
+    ],
+    "loss_init_clean_eval": 1.3916737765073777,
+    "loss_trained_clean_eval": 1.0527385398745537,
+    "clean_eval_loss_drop_pct": 24.35,
+    "checks": {
+      "exactly_one_overflow_at_poison_iter": true,
+      "params_unchanged_at_overflow_event": true,
+      "final_params_all_finite": true,
+      "training_continued_after_skip": true,
+      "clean_eval_loss_dropped_5pct": true
+    },
+    "pass": true
+  },
+  "w4_combo": {
+    "case": "fp16-ddp-w4-combo",
+    "returncode": 0,
+    "final_exists": true,
+    "final_all_finite": true,
+    "overflow_events": 0,
+    "log_tail": "/home/admin1/tasks/task-292-v3/.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)\n  cpu = _conversion_method_template(device=torch.device(\"cpu\"))\n[trainlib-launcher] root pid=71875 run_id=launch-cebef9866827-1796751306 world_size=4 port=47793 script=/home/admin1/tasks/task-292-v3/verify/workload.py\n[trainlib-launcher] spawned rank 0 pid=71951 log=/home/admin1/tasks/task-292-v3/verify/runs/overflow/fp16_w4_run/logs/rank0.log\n[trainlib-launcher] spawned rank 1 pid=71953 log=/home/admin1/tasks/task-292-v3/verify/runs/overflow/fp16_w4_run/logs/rank1.log\n[trainlib-launcher] spawned rank 2 pid=71957 log=/home/admin1/tasks/task-292-v3/verify/runs/overflow/fp16_w4_run/logs/rank2.log\n[trainlib-launcher] spawned rank 3 pid=71958 log=/home/admin1/tasks/task-292-v3/verify/runs/overflow/fp16_w4_run/logs/rank3.log\n[trainlib-launcher] rank 0 (pid 71951) exited with code 0; waiting for remaining ranks (watchdog grace 25s)\n[trainlib-launcher] all workers exited; codes=[0, 0, 0, 0]\n",
+    "pass": true
+  },
+  "pass": true
+}

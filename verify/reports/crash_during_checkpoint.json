@@ -1,0 +1,31 @@
+{
+  "claim": "E2b-sigkill-during-checkpoint-write",
+  "pass": true,
+  "injection": {
+    "armed_at_steps": [
+      10,
+      20
+    ],
+    "saw_tmp": true,
+    "tmp_path": "ckpt-00000030.pt.tmp.91824",
+    "tmp_size": 23168,
+    "armed_complete_steps": [
+      10,
+      20
+    ],
+    "kill_sent": true
+  },
+  "kill_returncode": -9,
+  "complete_checkpoints_after_kill": [
+    10,
+    20
+  ],
+  "newest_complete_step": 20,
+  "partial_temp_files_left": [
+    "ckpt-00000030.pt.tmp.91824"
+  ],
+  "resume_event_step": 20,
+  "resume_matches_newest_complete": true,
+  "bitwise_identical_to_oracle": true,
+  "oracle_steps": 120
+}

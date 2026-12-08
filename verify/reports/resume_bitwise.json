@@ -1,0 +1,91 @@
+{
+  "claim": "E2-crash-resume-bitwise",
+  "steps": 500,
+  "seed": 1234,
+  "optimizer": "sgd-mom",
+  "cursor_unit_check": {
+    "micro_width_ok": true,
+    "prefix_consecutive_no_dup_no_gap": true,
+    "resume_suffix_exact": true,
+    "pass": true
+  },
+  "reference_w1": "/home/admin1/tasks/task-292-v3/verify/reports/resume/ref_w1.final.pt",
+  "reference_w4": "/home/admin1/tasks/task-292-v3/verify/reports/resume/ref_w4.final.pt",
+  "trials": [
+    {
+      "trial": "trial_w1_rand_0",
+      "kind": "w1-random-kill",
+      "kill_rc": -9,
+      "kill_delay_sec": 3.59,
+      "checkpoints_after_kill": [
+        78,
+        80,
+        82
+      ],
+      "newest_complete_step": 82,
+      "resume_event_step": 82,
+      "resume_matches_newest": true,
+      "bitwise_identical_to_oracle": true,
+      "completed_iterations_in_log": [
+        0,
+        499
+      ],
+      "pass": true
+    },
+    {
+      "trial": "trial_w1_rand_1",
+      "kind": "w1-random-kill",
+      "kill_rc": -9,
+      "kill_delay_sec": 7.916,
+      "checkpoints_after_kill": [
+        100,
+        102,
+        104
+      ],
+      "newest_complete_step": 104,
+      "resume_event_step": 104,
+      "resume_matches_newest": true,
+      "bitwise_identical_to_oracle": true,
+      "completed_iterations_in_log": [
+        0,
+        499
+      ],
+      "pass": true
+    },
+    {
+      "trial": "trial_w1_ckptkill",
+      "kind": "w1-kill-during-checkpoint-hook",
+      "nth_checkpoint": 2,
+      "kill_rc": -9,
+      "checkpoints_after_kill": [
+        2,
+        4
+      ],
+      "newest_complete_step": 4,
+      "resume_event_step": 4,
+      "resume_matches_newest": true,
+      "temp_files_left_after_kill": 0,
+      "bitwise_identical_to_oracle": true,
+      "pass": true
+    },
+    {
+      "trial": "trial_w4_kill_0",
+      "kind": "w4-sigkill-process-group",
+      "kill_rc": -9,
+      "kill_delay_sec": 7.12,
+      "checkpoints_after_kill": [
+        63,
+        66,
+        69
+      ],
+      "newest_complete_step": 69,
+      "resume_event_step": 69,
+      "resume_matches_newest": true,
+      "surviving_rank_pids_after_kill": [],
+      "bitwise_identical_to_oracle": true,
+      "pass": true
+    }
+  ],
+  "pass": true,
+  "note": "Bit-identical means torch.equal on every float32 tensor of the final state dict vs the uninterrupted reference."
+}
